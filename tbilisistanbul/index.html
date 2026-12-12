@@ -116,6 +116,8 @@ footer{border-top:1px solid var(--rule);padding:20px 0 30px;font-size:14px;color
 @keyframes rise{from{opacity:0;transform:translateY(24px)}}
 @keyframes spinin{from{opacity:0;transform:rotate(-50deg) scale(.7)}to{opacity:1;transform:rotate(-4deg)}}
 @keyframes pop{from{transform:rotate(10deg) scale(0)}to{transform:rotate(10deg) scale(1)}}
+.plate.hasph{padding:12px;box-shadow:none}.plate img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid var(--ink);display:block}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
@@ -132,7 +134,7 @@ footer{border-top:1px solid var(--rule);padding:20px 0 30px;font-size:14px;color
    <p class="lead" data-s="lead"></p>
    <div class="cta"><a class="btn" href="#menu" data-x="seeMenu"></a><a class="btn alt tel" href="#" data-u="call"></a><a class="btn alt map" href="#" data-u="dir"></a></div>
   </div>
-  <div class="plate" aria-hidden="true"><svg viewBox="0 0 400 380"><path d="M40 330 L140 110" fill="none"/><circle cx="62" cy="282" r="21" fill="var(--a1)"/><circle cx="84" cy="234" r="21" fill="var(--a2)"/><circle cx="106" cy="186" r="21" fill="var(--a1)"/><ellipse cx="216" cy="306" rx="90" ry="17" fill="var(--a2)"/><path d="M178 152 C182 184 201 190 201 218 C201 244 178 254 176 292 L256 292 C254 254 231 244 231 218 C231 190 250 184 254 152 Z" fill="var(--a1)" class="ns"/><path d="M176 120 C176 180 201 190 201 218 C201 244 176 254 176 292 L256 292 C256 254 231 244 231 218 C231 190 256 180 256 120 Z" fill="none"/><path d="M200 96 q-13 -16 0 -32 q13 -16 0 -32" fill="none" class="thin"/><path d="M232 96 q-13 -16 0 -32 q13 -16 0 -32" fill="none" class="thin"/><path d="M330 150 C350 180 384 204 384 238 C384 266 356 278 330 278 C304 278 276 266 276 238 C276 204 310 180 330 150 Z" fill="var(--paper)"/><path d="M330 160 L308 226 M330 160 L330 234 M330 160 L352 226" fill="none" class="thin"/><path d="M340 50 Q343.6 66.4 360 70 Q343.6 73.6 340 90 Q336.4 73.6 320 70 Q336.4 66.4 340 50Z" fill="var(--a1)"/></svg><a class="badge map" href="#"><span><b>4.1</b><small>Google ★</small></span></a></div>
+  <div class="plate hasph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1644364935906-792b2245a2c0?w=900&h=900&fit=crop&q=70&auto=format" alt="" loading="eager"><a class="badge map" href="#"><span><b>4.1</b><small>Google ★</small></span></a></div>
  </div>
  <div class="board" id="menu"><div class="wrap">
   <h2 data-s="svH"></h2><p class="note" id="menuNote"></p>
@@ -141,7 +143,7 @@ footer{border-top:1px solid var(--rule);padding:20px 0 30px;font-size:14px;color
  <section class="find">
   <h2 data-x="find"></h2>
   <div class="two">
-   <div class="mapbox"><div class="pin" aria-hidden="true"></div><p>Abano St 21, Tbilisi</p><a class="btn alt map" href="#" data-x="openMap"></a></div>
+   <div class="mapbox"><div class="pin" aria-hidden="true"></div><p>Abano St 21, Tbilisi</p><a class="btn alt map" href="#" data-x="openMap"></a><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=TbilisIstanbul+Restaurant+Cafe%2C+Abano+St+21%2C+Tbilisi&z=16&output=embed"></iframe></div>
    <div class="card">
     <p><b data-u="cA"></b><br>Abano St 21, Tbilisi</p>
     <p><b data-u="cP"></b><br><a class="tel" href="#">+995 598 37 52 59</a></p>
