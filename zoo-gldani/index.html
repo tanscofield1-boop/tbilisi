@@ -270,7 +270,7 @@ $$(".map").forEach(a=>{a.href=BIZ.map;a.target="_blank";a.rel="noopener"});
 $$(".tel").forEach(a=>a.href="tel:+"+BIZ.phone);
 {const w=$("#revWrite");w.href="https://search.google.com/local/writereview?placeid="+BIZ.pid;w.target="_blank";w.rel="noopener"}
 $("#y").textContent=new Date().getFullYear();
-const pref=(navigator.language||"").slice(0,2);render(ORDER.includes(pref)&&ORDER[0]!=="tr"?pref:ORDER[0]);
+const qp=new URLSearchParams(location.search).get("lang");render(ORDER.includes(qp)?qp:ORDER[0]);
 // nav
 const nav=$("#nav"),dm=$(".demo");const onS=()=>{nav.classList.toggle("solid",scrollY>60);nav.style.top=Math.max(0,dm.offsetHeight-scrollY)+"px"};addEventListener("scroll",onS,{passive:true});onS();
 // reveal + counters
