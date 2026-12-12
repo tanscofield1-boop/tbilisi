@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunkar Restaurant | Batumi</title>
+<meta name="description" content="Hunkar Restaurant, Lech and Maria Kaczynski St 1, Batumi.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/playfair-display@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/700.css">
+<style>
+:root{--bg:#F7F9FC;--card:#fff;--ink:#14213D;--mute:#5A6478;--a1:#C8321F;--a2:#1B3FA0;--rule:#D5DCE8;--dark:#0F192E;--light:#F7F4EE;
+ --display:"Playfair Display Variable","Noto Sans Georgian","Arial Narrow",sans-serif;
+ --body:"Onest Variable","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;overflow-x:clip}
+html{overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.demo{background:#000;color:#fff;font-size:12.5px;text-align:center;padding:6px 14px;position:relative;z-index:30}
+/* nav */
+.nav{position:fixed;left:0;right:0;top:0;z-index:20;transition:background .3s,box-shadow .3s,transform .3s;color:#fff}
+.nav.solid{background:var(--dark);box-shadow:0 6px 30px rgba(0,0,0,.25)}
+.navin{display:flex;align-items:center;gap:22px;height:68px}
+.brand{font-family:var(--display);font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.2px;white-space:nowrap}
+.brand b{color:var(--a1h,#C8321F)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:600}
+.links a{text-decoration:none;opacity:.85;position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--a1h,#C8321F);transition:right .25s}
+.links a:hover{opacity:1}.links a:hover::after{right:0}
+.langs{display:flex;gap:2px;background:rgba(255,255,255,.14);border-radius:999px;padding:3px;backdrop-filter:blur(6px)}
+.langs button{font:inherit;font-size:12.5px;font-weight:700;border:0;background:none;color:#fff;opacity:.75;padding:5px 10px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#fff;color:#111;opacity:1}
+.btn{font:inherit;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;padding:16px 28px;border-radius:999px;background:var(--a1);color:var(--on1,#ffffff);transition:transform .15s,box-shadow .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.28);filter:brightness(1.08)}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);backdrop-filter:blur(6px)}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.sm{padding:10px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--dark)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,.15) 30%,rgba(0,0,0,.55) 62%,rgba(0,0,0,.92) 100%)}
+.heroin{position:relative;z-index:2;width:100%;padding:150px 0 70px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;text-decoration:none}
+.dot{width:10px;height:10px;border-radius:50%;background:#aaa}
+.open .dot{background:#35D07F;animation:pulse 1.8s infinite}.closed .dot{background:#FF5A5F}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(44px,calc(15.2vw*.92),190px);line-height:.92;letter-spacing:-1.5px}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ln i{display:block;font-style:normal}
+h1 .l2 i{color:transparent;-webkit-text-stroke:2px #fff}
+@supports not (-webkit-text-stroke:2px #fff){h1 .l2 i{color:var(--a1h,#C8321F)}}
+.lead{font-size:clamp(18px,1.6vw,22px);max-width:52ch;margin:24px 0 30px;opacity:.92}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.spin{position:absolute;right:5vw;bottom:70px;z-index:2;width:150px;height:150px}
+.spin svg{width:100%;height:100%;animation:rot 22s linear infinite}
+.spin text{font-family:var(--body);font-weight:700;font-size:13.5px;letter-spacing:3px;fill:#fff;text-transform:uppercase}
+.spin .core{position:absolute;inset:38px;border-radius:50%;background:var(--a1);color:var(--on1,#ffffff);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:30px;text-decoration:none}
+/* marquee */
+.mq{background:var(--a1);color:var(--on1,#ffffff);overflow:hidden;padding:18px 0;transform:rotate(-1.2deg) scale(1.03);margin-top:-22px;position:relative;z-index:3;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.mq div{display:flex;gap:44px;width:max-content;animation:slide 30s linear infinite;font-family:var(--display);font-weight:700;font-size:clamp(22px,2.6vw,34px);white-space:nowrap}
+.mq span::after{content:"✦";margin-left:44px;opacity:.7}
+/* sections */
+section{padding:110px 0}
+.eyebrowless{}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(38px,5.6vw,76px);line-height:.98;letter-spacing:-1px;margin-bottom:14px}
+.sub{color:var(--mute);font-size:18px;max-width:56ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-block:1px solid var(--rule);margin-top:0}
+.stat{padding:44px 26px;border-right:1px solid var(--rule)}.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--a1t,#C8321F)}
+.stat b.sm{font-size:clamp(30px,3.7vw,54px);line-height:1.56;white-space:nowrap}
+.stat span{color:var(--mute);font-weight:600}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;margin-top:48px}
+.frame{position:sticky;top:96px}
+.frame .ph{border-radius:26px;overflow:hidden;aspect-ratio:9/11;position:relative;z-index:1}
+.frame .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.frame:hover .ph img{transform:scale(1.06)}
+.frame::before{content:"";position:absolute;inset:26px -22px -22px 26px;border:3px solid var(--a1);border-radius:26px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;border:2px solid var(--rule);background:none;color:var(--ink);cursor:pointer;transition:all .2s}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.items{min-height:230px}
+.item{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:clamp(19px,2vw,24px);font-weight:600;animation:up .45s both}
+.item:nth-child(2){animation-delay:.06s}.item:nth-child(3){animation-delay:.12s}
+.item i{flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-6px)}
+.item em{font-style:normal;font-family:var(--display);color:var(--a1t,#C8321F)}
+.note{color:var(--mute);font-size:14.5px;margin-top:18px}
+.cards{display:grid;gap:14px}
+.sv{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:20px 22px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.sv:hover{transform:translateX(8px);border-color:var(--a1);box-shadow:0 14px 34px rgba(0,0,0,.1)}
+.sv .ic{width:64px;height:64px;border-radius:16px;background:var(--a1);color:var(--on1,#ffffff);display:grid;place-items:center}
+.sv .ic svg{width:32px;height:32px}
+.sv b{font-size:20px;display:block}.sv p{color:var(--mute);font-size:15px}
+.sv em{font-style:normal;font-family:var(--display);font-weight:700;color:var(--a1t,#C8321F);font-size:18px;white-space:nowrap}
+.dark{background:var(--dark);color:var(--light)}
+.dark .sub{color:rgba(247,244,238,.7)}
+.grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:44px}
+.grid figure{border-radius:22px;overflow:hidden;position:relative}
+.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:2/4}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s}
+.grid figure:hover img{transform:scale(1.08)}
+.rev{background:var(--a1);color:var(--on1,#ffffff);padding:70px 0;position:relative;overflow:hidden}
+.rev::before{content:"★";position:absolute;right:-40px;top:-120px;font-size:520px;line-height:1;opacity:.1;animation:rot 60s linear infinite}
+.revin{display:flex;align-items:center;gap:30px;flex-wrap:wrap;position:relative}
+.rev .big{font-family:var(--display);font-weight:800;font-size:clamp(84px,13vw,170px);line-height:.85}
+.stars{font-size:34px;letter-spacing:5px}
+.stars span{display:inline-block;opacity:0;transform:scale(0) rotate(-90deg)}
+.in .stars span{animation:star .45s cubic-bezier(.3,1.6,.5,1) forwards}
+.in .stars span:nth-child(2){animation-delay:.1s}.in .stars span:nth-child(3){animation-delay:.2s}.in .stars span:nth-child(4){animation-delay:.3s}.in .stars span:nth-child(5){animation-delay:.4s}
+.rev p{font-size:19px;font-weight:600}
+.revbtns{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.rev .btn{background:var(--dark);color:#fff}.rev .btn.w{background:#fff;color:#111}
+.find{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;margin-top:44px;align-items:stretch}
+.mapbox{position:relative;min-height:440px;border-radius:26px;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;padding:20px;font-weight:700;color:var(--ink);
+ background:linear-gradient(115deg,transparent 46%,#fff 46% 50%,transparent 50%),linear-gradient(25deg,transparent 60%,#fff 60% 63%,transparent 63%),repeating-linear-gradient(0deg,transparent 0 86px,#fff 86px 96px),repeating-linear-gradient(90deg,transparent 0 120px,#fff 120px 132px),#E4DED2}
+.mapbox{color:#111}.mapbox .btn.line{color:#111;box-shadow:inset 0 0 0 2px #111}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.info{background:var(--card);border:1px solid var(--rule);border-radius:26px;padding:30px}
+.info p{margin-bottom:12px}.info a.tel{color:var(--a1t,#C8321F);font-weight:800;font-size:22px;text-decoration:none}
+.hours{list-style:none;padding:0;margin:0 0 18px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.hours li.now{font-weight:800;color:var(--a1t,#C8321F)}
+.end{text-align:center;padding:120px 0 110px}
+.end h2{font-size:clamp(46px,9vw,130px)}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;text-align:left}
+.way{display:block;text-decoration:none;border:1px solid rgba(247,244,238,.25);border-radius:22px;padding:28px;transition:background .25s,transform .25s,color .25s}
+.way:hover{background:var(--a1);color:var(--on1,#ffffff);transform:translateY(-6px)}
+.way b{display:block;font-family:var(--display);font-size:28px;line-height:1.1;margin-bottom:6px}.way span{opacity:.75}
+footer{background:var(--dark);color:rgba(247,244,238,.6);border-top:1px solid rgba(247,244,238,.14);padding:22px 0 28px;font-size:14px}
+.mbar{display:none}
+/* motion */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+.hero .bg{animation:ken 20s ease-in-out infinite alternate}
+h1 .ln i{animation:lift .9s cubic-bezier(.2,.8,.2,1) both}h1 .l2 i{animation-delay:.12s}
+.pills,.lead,.cta{animation:up .8s .35s both}.cta{animation-delay:.5s}.spin{animation:up .8s .7s both}
+@keyframes ken{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+@keyframes lift{from{transform:translateY(110%)}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+@keyframes rot{to{transform:rotate(360deg)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(53,208,127,.6)}100%{box-shadow:0 0 0 12px rgba(53,208,127,0)}}
+@keyframes star{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.stars span{opacity:1;transform:none}}
+@media(max-width:1100px){.links{display:none}.langs{margin-left:auto}}
+@media(max-width:860px){
+ .links{display:none}.navin{height:58px;gap:10px}.langs{margin-left:auto}.nav .btn{display:none}
+ .heroin{padding:120px 0 96px}.cta .map{display:none}.spin{width:104px;height:104px;right:16px;bottom:auto;top:92px}.spin .core{inset:26px;font-size:21px}.spin text{font-size:15px}
+ h1{font-size:clamp(40px,calc(15.2vw*.8),120px)}h1 .l2 i{-webkit-text-stroke-width:1.5px}
+ section{padding:70px 0}.split,.find{grid-template-columns:1fr;gap:34px}.frame{position:relative;top:0;margin-right:22px}
+ .stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--rule);padding:26px 6px}.stat:last-child{border-bottom:0}
+ .grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:1/3}
+ .ways{grid-template-columns:1fr}.revbtns{margin-left:0}.sv{grid-template-columns:52px 1fr}.sv em{display:none}.sv .ic{width:52px;height:52px}
+ .mapbox{min-height:320px}.end{padding:80px 0}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 12px;background:var(--dark)}
+ .mbar .btn{justify-content:center;padding:13px 10px}body{padding-bottom:72px}
+}
+</style>
+</head>
+<body>
+<div class="demo" data-u="demo"></div>
+<nav class="nav" id="nav"><div class="wrap navin">
+ <a class="brand" href="#top">Hünkar <b>Restaurant</b></a>
+ <div class="links"><a href="#main" data-s="svH"></a><a href="#gallery" data-p="nav2"></a><a href="#reviews" data-p="nav3"></a><a href="#find" data-p="nav4"></a></div>
+ <div class="langs" role="group" aria-label="Language" id="langs"></div>
+ <a class="btn sm tel" href="#" data-u="call"></a>
+</div></nav>
+<header class="hero" id="top">
+ <img class="bg" src="https://images.unsplash.com/photo-1644364935906-792b2245a2c0?w=1800&fit=crop&q=70&auto=format" alt="" fetchpriority="high">
+ <div class="heroin"><div class="wrap">
+  <div class="pills"><span class="pill" id="status"><i class="dot"></i><span id="statusText"></span></span><a class="pill map" href="#">★ 4.6 · 136 <span data-p="stReviews"></span></a></div>
+  <h1><span class="ln"><i>Hünkar</i></span><span class="ln l2"><i>Restaurant</i></span></h1>
+  <p class="lead" data-s="lead"></p>
+  <div class="cta"><a class="btn" href="#main" id="cta1"></a><a class="btn ghost tel" href="#" data-u="call"></a><a class="btn ghost map" href="#" data-u="dir"></a></div>
+ </div></div>
+ <div class="spin" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#c" textLength="508">HÜNKAR RESTAURANT ✦ BATUMI ✦ HÜNKAR RESTAURANT ✦ BATUMI ✦ </textPath></text></svg><a class="core map" href="#" tabindex="-1">4.6</a></div>
+</header>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<div class="wrap"><div class="stats">
+ <div class="stat rv"><b data-count="4.6" data-dec="1">4.6</b><span data-p="stRating"></span></div>
+ <div class="stat rv d1"><b data-count="136" data-dec="0">136</b><span data-p="stReviews"></span></div>
+ <div class="stat rv d2"><b id="stH"></b><span id="stHL"></span></div>
+</div></div>
+<section id="main"><div class="wrap">
+ <h2 class="rv" data-s="svH"></h2><p class="sub rv d1" id="mainSub"></p>
+ <div class="split">
+  <div class="frame rv"><div class="ph"><img src="https://images.unsplash.com/photo-1730082460730-573793ec7c8f?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></div></div>
+  <div class="rv d1" id="mainBody"></div>
+ </div>
+</div></section>
+<section class="dark" id="gallery"><div class="wrap">
+ <h2 class="rv" data-p="gal"></h2><p class="sub rv d1" data-p="galNote"></p>
+ <div class="grid"><figure class="rv d0"><img src="https://images.unsplash.com/photo-1730082460730-573793ec7c8f?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d1"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d2"><img src="https://images.unsplash.com/photo-1730082311711-8c8ad53eebfb?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d0"><img src="https://images.unsplash.com/photo-1530469912745-a215c6b256ea?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure></div>
+</div></section>
+<div class="rev" id="reviews"><div class="wrap revin rv">
+ <div class="big" data-count="4.6" data-dec="1">4.6</div>
+ <div><div class="stars" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p><b>136</b> <span data-p="stReviews"></span></p></div>
+ <div class="revbtns"><a class="btn map" href="#" data-x="revRead"></a><a class="btn w" id="revWrite" href="#" data-x="revWrite"></a></div>
+</div></div>
+<section id="find"><div class="wrap">
+ <h2 class="rv" data-x="find"></h2>
+ <div class="find">
+  <div class="mapbox rv"><p>Lech and Maria Kaczynski St 1, Batumi</p><a class="btn line map" href="#" data-x="openMap"></a><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Hunkar+Restaurant%2C+Lech+and+Maria+Kaczynski+St+1%2C+Batumi&z=16&output=embed"></iframe></div>
+  <div class="info rv d1">
+   <p><b data-u="cA"></b><br>Lech and Maria Kaczynski St 1, Batumi</p>
+   <p><b data-u="cP"></b><br><a class="tel" href="#">+995 593 80 08 08</a></p>
+   <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul>
+   <a class="btn map" href="#" data-u="dir"></a>
+  </div>
+ </div>
+</div></section>
+<section class="dark end"><div class="wrap">
+ <h2 class="rv" id="endH"></h2>
+ <div class="ways">
+  <a class="way tel rv" href="#"><b data-x="wCall"></b><span>+995 593 80 08 08</span></a>
+  <a class="way wa rv d1" href="#"><b data-x="wWa"></b><span>WhatsApp</span></a>
+  <a class="way map rv d2" href="#"><b data-x="wCome"></b><span>Kaczynski St 1</span></a>
+ </div>
+</div></section>
+<footer><div class="wrap">© <span id="y"></span> Hunkar Restaurant, Batumi</div></footer>
+<div class="mbar"><a class="btn tel" href="#" data-u="call"></a><a class="btn ghost wa" href="#">WhatsApp</a></div>
+<script>
+const BIZ={"phone": "995593800808", "phoneShow": "+995 593 80 08 08", "open": 8.0, "close": 24.0, "h24": false, "pid": "ChIJVQPOMACFZ0ARvtFcblsz4D4", "reviews": 136, "rating": 4.6, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=Hunkar+Restaurant+Batumi&query_place_id=ChIJVQPOMACFZ0ARvtFcblsz4D4"}, UI={"tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}, "en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}}, S={"form": "table", "tr": {"lead": "Batum'da Türk mutfağı: kebap, pide, döner ve tatlı. Masa ayırtmak için aramanız yeterli.", "cta": "WhatsApp'tan masa ayırt", "svH": "Menüden", "svL": "Menünün tamamı ve fiyatlar için WhatsApp'tan yazın.", "bH": "Rezervasyon", "bL": "Formu doldurun, mesajınız WhatsApp'ta hazır açılsın.", "pick": "", "sv": [["İskender ve kebaplar", "Izgarada, günlük"], ["Pide ve lahmacun", "Taş fırından"], ["Hinkali ve haçapuri", "Gürcü mutfağının klasikleri"], ["Baklava ve tatlılar", "Türk çayı ile"], ["Kahvaltı", "Sabah erken saatten itibaren"]]}, "en": {"lead": "Turkish food in Batumi: kebabs, pide, doner and dessert. Call us to reserve a table.", "cta": "Reserve on WhatsApp", "svH": "From the menu", "svL": "Message us on WhatsApp for the full menu and prices.", "bH": "Reservations", "bL": "Fill in the form and your message opens in WhatsApp, ready to send.", "pick": "", "sv": [["Iskender and kebabs", "From the grill, made daily"], ["Pide and lahmacun", "From the stone oven"], ["Khinkali and khachapuri", "Georgian classics"], ["Baklava and desserts", "With Turkish tea"], ["Breakfast", "From early morning"]]}, "ru": {"lead": "Турецкая кухня в Батуми: кебабы, пиде, донер и десерты. Позвоните, чтобы забронировать стол.", "cta": "Забронировать в WhatsApp", "svH": "Из меню", "svL": "Полное меню и цены уточняйте в WhatsApp.", "bH": "Бронирование", "bL": "Заполните форму, и готовое сообщение откроется в WhatsApp.", "pick": "", "sv": [["Искендер и кебабы", "На гриле, каждый день"], ["Пиде и лахмаджун", "Из каменной печи"], ["Хинкали и хачапури", "Грузинская классика"], ["Пахлава и десерты", "С турецким чаем"], ["Завтрак", "С раннего утра"]]}, "ka": {"lead": "თურქული სამზარეულო ბათუმში: ქაბაბი, ფიდე, დონერი და დესერტი. მაგიდის დასაჯავშნად დაგვირეკეთ.", "cta": "დაჯავშნა WhatsApp-ით", "svH": "მენიუდან", "svL": "სრული მენიუსა და ფასებისთვის მოგვწერეთ WhatsApp-ზე.", "bH": "ჯავშანი", "bL": "შეავსეთ ფორმა და შეტყობინება WhatsApp-ში მზად გაიხსნება.", "pick": "", "sv": [["ისქენდერი და ქაბაბები", "გრილზე, ყოველდღე"], ["ფიდე და ლაჰმაჯუნი", "ქვის ღუმელიდან"], ["ხინკალი და ხაჭაპური", "ქართული კლასიკა"], ["ფახლავა და დესერტები", "თურქულ ჩაისთან ერთად"], ["საუზმე", "დილიდანვე"]]}}, ORDER=["tr", "en", "ru", "ka"], MENU={"tr": [["Kebaplar", ["Adana kebap", "Urfa kebap", "Kuzu şiş"]], ["Döner ve İskender", ["İskender", "Et döner porsiyon", "Tavuk döner porsiyon"]], ["Fırından", ["Kıymalı pide", "Lahmacun", "Kaşarlı pide"]], ["Tatlı ve çay", ["Baklava", "Künefe", "Türk çayı"]]], "en": [["Kebabs", ["Adana kebab", "Urfa kebab", "Lamb shish"]], ["Doner and Iskender", ["Iskender", "Beef doner plate", "Chicken doner plate"]], ["From the oven", ["Minced meat pide", "Lahmacun", "Cheese pide"]], ["Dessert and tea", ["Baklava", "Kunefe", "Turkish tea"]]], "ru": [["Кебабы", ["Адана-кебаб", "Урфа-кебаб", "Шиш из баранины"]], ["Донер и искендер", ["Искендер", "Донер из говядины, порция", "Донер из курицы, порция"]], ["Из печи", ["Пиде с фаршем", "Лахмаджун", "Пиде с сыром"]], ["Десерт и чай", ["Пахлава", "Кюнефе", "Турецкий чай"]]], "ka": [["ქაბაბები", ["ადანა ქაბაბი", "ურფა ქაბაბი", "ცხვრის შიში"]], ["დონერი და ისქენდერი", ["ისქენდერი", "საქონლის დონერი, ულუფა", "ქათმის დონერი, ულუფა"]], ["ღუმელიდან", ["ფიდე ფარშით", "ლაჰმაჯუნი", "ფიდე ყველით"]], ["დესერტი და ჩაი", ["ფახლავა", "ქუნეფე", "თურქული ჩაი"]]]}, NOTE={"tr": "Menü örnektir, ürünleri ve fiyatları siz belirlersiniz.", "en": "The menu is an example, you decide the items and prices.", "ru": "Меню приведено для примера, блюда и цены задаёте вы.", "ka": "მენიუ მაგალითია, კერძებსა და ფასებს თქვენ ადგენთ."}, FX={"tr": {"openMap": "Haritada aç", "seeMenu": "Menüyü gör", "find": "Bizi bulun", "revN": "Google yorumu", "revRead": "Yorumları oku", "revWrite": "Yorum yaz", "waysOrder": "Sipariş vermek için", "waysTable": "Masa ayırtmak için", "wCall": "Arayın", "wWa": "Yazın", "wCome": "Uğrayın", "deliv": "Wolt, Glovo ve Bolt Food linkleriniz buraya eklenir."}, "en": {"openMap": "Open in Maps", "seeMenu": "See the menu", "find": "Find us", "revN": "reviews on Google", "revRead": "Read reviews", "revWrite": "Write a review", "waysOrder": "To order", "waysTable": "To reserve a table", "wCall": "Call us", "wWa": "Message us", "wCome": "Drop by", "deliv": "Your Wolt, Glovo and Bolt Food links go here."}, "ru": {"openMap": "Открыть на карте", "seeMenu": "Смотреть меню", "find": "Как нас найти", "revN": "отзывов в Google", "revRead": "Читать отзывы", "revWrite": "Оставить отзыв", "waysOrder": "Чтобы заказать", "waysTable": "Чтобы забронировать стол", "wCall": "Позвоните", "wWa": "Напишите", "wCome": "Заходите", "deliv": "Сюда добавим ваши ссылки на Wolt, Glovo и Bolt Food."}, "ka": {"openMap": "რუკაზე გახსნა", "seeMenu": "მენიუს ნახვა", "find": "როგორ მოგვაგნოთ", "revN": "შეფასება Google-ზე", "revRead": "შეფასებების ნახვა", "revWrite": "შეფასების დაწერა", "waysOrder": "შესაკვეთად", "waysTable": "მაგიდის დასაჯავშნად", "wCall": "დაგვირეკეთ", "wWa": "მოგვწერეთ", "wCome": "გვეწვიეთ", "deliv": "აქ დაემატება თქვენი Wolt, Glovo და Bolt Food ბმულები."}}, PX={"tr": {"svNote": "Liste örnektir; hizmetleri ve fiyatları siz belirlersiniz.", "stRating": "Google puanı", "stReviews": "Google yorumu", "stHours": "Çalışma saatleri", "stOpen": "Haftanın 7 günü", "gal": "Galeri", "galNote": "Fotoğraflar örnektir. Asıl sitede sizin fotoğraflarınız yer alır.", "contact": "Bize ulaşın", "book": "WhatsApp'tan yazın", "scroll": "Aşağı kaydır", "nav2": "Galeri", "nav3": "Yorumlar", "nav4": "İletişim"}, "en": {"svNote": "The list is an example, you decide the services and prices.", "stRating": "Google rating", "stReviews": "Google reviews", "stHours": "Opening hours", "stOpen": "7 days a week", "gal": "Gallery", "galNote": "Sample photos. The real site uses your own.", "contact": "Get in touch", "book": "Message on WhatsApp", "scroll": "Scroll down", "nav2": "Gallery", "nav3": "Reviews", "nav4": "Contact"}, "ru": {"svNote": "Список приведён для примера, услуги и цены задаёте вы.", "stRating": "Рейтинг в Google", "stReviews": "отзывов в Google", "stHours": "Часы работы", "stOpen": "7 дней в неделю", "gal": "Галерея", "galNote": "Фото для примера. На настоящем сайте будут ваши.", "contact": "Свяжитесь с нами", "book": "Написать в WhatsApp", "scroll": "Листайте вниз", "nav2": "Галерея", "nav3": "Отзывы", "nav4": "Контакты"}, "ka": {"svNote": "სია მაგალითია, მომსახურებასა და ფასებს თქვენ ადგენთ.", "stRating": "Google რეიტინგი", "stReviews": "შეფასება Google-ზე", "stHours": "სამუშაო საათები", "stOpen": "კვირაში 7 დღე", "gal": "გალერეა", "galNote": "ფოტოები მაგალითია. ნამდვილ საიტზე თქვენი ფოტოები იქნება.", "contact": "დაგვიკავშირდით", "book": "მოგვწერეთ WhatsApp-ზე", "scroll": "ჩამოსქროლეთ", "nav2": "გალერეა", "nav3": "შეფასებები", "nav4": "კონტაქტი"}}, ICONS=["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,144a80,80,0,0,1-160,0c0-30.57,14.42-58.26,31-80l33,32,26.27-72C159.86,41.92,208,88.15,208,144Z\" opacity=\"0.2\"/><path d=\"M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M218,91.76,187.13,142.4A32,32,0,1,0,154,196.78l-19.13,31.38a8,8,0,0,1-13.7,0L84.3,167.71a32,32,0,1,0-30.48-50L38,91.76a159.77,159.77,0,0,1,180,0Z\" opacity=\"0.2\"/><path d=\"M239.54,63a15.91,15.91,0,0,0-7.25-9.9,201.49,201.49,0,0,0-208.58,0,16,16,0,0,0-5.37,22l96,157.27a16,16,0,0,0,27.36,0L194,146.53v0l43.61-71.45A15.82,15.82,0,0,0,239.54,63ZM63.59,118.5a24,24,0,1,1,24.47,40.09Zm87.92,66.95A24,24,0,0,1,176,145.37Zm32.93-53.93a40,40,0,0,0-41.38,67.77L128,224,96.5,172.43a40,40,0,1,0-41.35-67.76L48.8,94.26a152,152,0,0,1,158.39,0Zm31.1-50.93a168.12,168.12,0,0,0-175.08,0L32,66.77a185.6,185.6,0,0,1,192,0Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,120a96,96,0,0,1-56,87.3V216a8,8,0,0,1-8,8H96a8,8,0,0,1-8-8v-8.7A96,96,0,0,1,32,120Z\" opacity=\"0.2\"/><path d=\"M81.77,55c5.35-6.66,6.67-11.16,6.12-13.14-.42-1.49-2.41-2.26-2.43-2.26A8,8,0,0,1,88,24a8.11,8.11,0,0,1,2.38.36c1,.31,9.91,3.33,12.79,12.76,2.46,8.07-.55,17.45-8.94,27.89-5.35,6.66-6.67,11.16-6.12,13.14.42,1.49,2.37,2.24,2.39,2.25A8,8,0,0,1,88,96a8.11,8.11,0,0,1-2.38-.36c-1-.31-9.91-3.33-12.79-12.76C70.37,74.81,73.38,65.43,81.77,55Zm31.06,27.89c2.88,9.43,11.79,12.45,12.79,12.76A8.11,8.11,0,0,0,128,96a8,8,0,0,0,2.5-15.6s-2-.76-2.39-2.25c-.55-2,.77-6.48,6.12-13.14,8.39-10.44,11.4-19.82,8.94-27.89-2.88-9.43-11.78-12.45-12.79-12.76A8.11,8.11,0,0,0,128,24a8,8,0,0,0-2.54,15.59s2,.77,2.43,2.26c.55,2-.77,6.48-6.12,13.14C113.38,65.43,110.37,74.81,112.83,82.88Zm40,0c2.88,9.43,11.79,12.45,12.79,12.76A8.11,8.11,0,0,0,168,96a8,8,0,0,0,2.5-15.6s-2-.76-2.39-2.25c-.55-2,.77-6.48,6.12-13.14,8.39-10.44,11.4-19.82,8.94-27.89-2.88-9.43-11.78-12.45-12.79-12.76A8.11,8.11,0,0,0,168,24a8,8,0,0,0-2.54,15.59s2,.77,2.43,2.26c.55,2-.77,6.48-6.12,13.14C153.38,65.43,150.37,74.81,152.83,82.88ZM232,120a104.35,104.35,0,0,1-56,92.28V216a16,16,0,0,1-16,16H96a16,16,0,0,1-16-16v-3.72A104.35,104.35,0,0,1,24,120a8,8,0,0,1,8-8H224A8,8,0,0,1,232,120Zm-16.37,8H40.37a88.29,88.29,0,0,0,51,72A8,8,0,0,1,96,207.29V216h64v-8.71a8,8,0,0,1,4.66-7.27A88.29,88.29,0,0,0,215.63,128Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M104,48c0-24,24-40,24-40s24,16,24,40a24,24,0,0,1-48,0ZM208,96H48a16,16,0,0,0-16,16v23.33c0,17.44,13.67,32.18,31.1,32.66A32,32,0,0,0,96,136a32,32,0,0,0,64,0,32,32,0,0,0,32.9,32c17.43-.48,31.1-15.22,31.1-32.66V112A16,16,0,0,0,208,96Z\" opacity=\"0.2\"/><path d=\"M232,112a24,24,0,0,0-24-24H136V79a32.06,32.06,0,0,0,24-31c0-28-26.44-45.91-27.56-46.66a8,8,0,0,0-8.88,0C122.44,2.09,96,20,96,48a32.06,32.06,0,0,0,24,31v9H48a24,24,0,0,0-24,24v23.33a40.84,40.84,0,0,0,8,24.24V200a24,24,0,0,0,24,24H200a24,24,0,0,0,24-24V159.57a40.84,40.84,0,0,0,8-24.24ZM112,48c0-13.57,10-24.46,16-29.79,6,5.33,16,16.22,16,29.79a16,16,0,0,1-32,0ZM40,112a8,8,0,0,1,8-8H208a8,8,0,0,1,8,8v23.33c0,13.25-10.46,24.31-23.32,24.66A24,24,0,0,1,168,136a8,8,0,0,0-16,0,24,24,0,0,1-48,0,8,8,0,0,0-16,0,24,24,0,0,1-24.68,24C50.46,159.64,40,148.58,40,135.33Zm160,96H56a8,8,0,0,1-8-8V172.56A38.77,38.77,0,0,0,62.88,176a39.69,39.69,0,0,0,29-11.31A40.36,40.36,0,0,0,96,160a40,40,0,0,0,64,0,40.36,40.36,0,0,0,4.13,4.67A39.67,39.67,0,0,0,192,176c.38,0,.76,0,1.14,0A38.77,38.77,0,0,0,208,172.56V200A8,8,0,0,1,200,208Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,88v48a88,88,0,0,1-51.3,80H83.3A88,88,0,0,1,32,136V88Z\" opacity=\"0.2\"/><path d=\"M80,56V24a8,8,0,0,1,16,0V56a8,8,0,0,1-16,0Zm40,8a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,120,64Zm32,0a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,152,64Zm96,56v8a40,40,0,0,1-37.51,39.91,96.59,96.59,0,0,1-27,40.09H208a8,8,0,0,1,0,16H32a8,8,0,0,1,0-16H56.54A96.3,96.3,0,0,1,24,136V88a8,8,0,0,1,8-8H208A40,40,0,0,1,248,120ZM200,96H40v40a80.27,80.27,0,0,0,45.12,72h69.76A80.27,80.27,0,0,0,200,136Zm32,24a24,24,0,0,0-16-22.62V136a95.78,95.78,0,0,1-1.2,15A24,24,0,0,0,232,128Z\"/></svg>"], KIND="food";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wa=m=>"https://wa.me/"+BIZ.phone+"?text="+encodeURIComponent(m);
+const hm=x=>{const h=Math.floor(x)%24,m=Math.round((x-Math.floor(x))*60);return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")};
+let lang=ORDER[0],tab=0;
+function items(){const c=MENU[lang][tab];$("#items").innerHTML=c[1].map(n=>`<div class="item"><span>${n}</span><i></i><em>₾ ··</em></div>`).join("")}
+function render(l){
+ lang=l;const u=UI[l],s=S[l],x=FX[l],p=PX[l];document.documentElement.lang=l;
+ $$("[data-u]").forEach(e=>e.textContent=u[e.dataset.u]);
+ $$("[data-s]").forEach(e=>e.textContent=s[e.dataset.s]);
+ $$("[data-x]").forEach(e=>e.textContent=x[e.dataset.x]);
+ $$("[data-p]").forEach(e=>e.textContent=p[e.dataset.p]);
+ $$("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+ const span=BIZ.h24?"24/7":(BIZ.open==null?"":hm(BIZ.open)+" – "+hm(BIZ.close));
+ $("#stH").textContent=span||"7/7";$("#stH").classList.toggle("sm",span.length>5);$("#stHL").textContent=span?p.stHours:p.stOpen;
+ let names;
+ if(KIND==="food"){
+  $("#cta1").textContent=x.seeMenu;$("#mainSub").textContent=NOTE[l];
+  $("#mainBody").innerHTML=`<div class="tabs" role="tablist">${MENU[l].map((c,i)=>`<button role="tab" aria-selected="${i===tab}" data-i="${i}">${c[0]}</button>`).join("")}</div><div class="items" id="items"></div>`;
+  items();$$(".tabs button").forEach(b=>b.addEventListener("click",()=>{tab=+b.dataset.i;$$(".tabs button").forEach(o=>o.setAttribute("aria-selected",o===b));items()}));
+  names=MENU[l].flatMap(c=>c[1]);$("#endH").textContent=S.form==="order"?x.waysOrder:x.waysTable;
+ }else{
+  $("#cta1").textContent=s.svH;$("#mainSub").textContent=s.svL;
+  $("#mainBody").innerHTML=`<div class="cards">${s.sv.map((v,i)=>`<div class="sv"><div class="ic">${ICONS[i%ICONS.length]}</div><div><b>${v[0]}</b><p>${v[1]}</p></div><em>${BIZ.prices&&BIZ.prices[i]?BIZ.prices[i]:"₾ ··"}</em></div>`).join("")}</div><p class="note">${NOTE[l]}</p>`;
+  names=s.sv.map(v=>v[0]);$("#endH").textContent=p.contact;
+ }
+ const m=names.map(n=>`<span>${n}</span>`).join("");$("#mq").innerHTML=m+m+m+m;
+ $$(".wa").forEach(a=>{a.href=wa(u.hi);a.target="_blank";a.rel="noopener"});
+ const sEl=$("#status");
+ if(BIZ.h24){sEl.className="pill open";$("#statusText").textContent=u.open+" · 24/7"}
+ else if(BIZ.open==null){sEl.style.display="none"}
+ else{const t=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
+  const now=(+t[0])+(+t[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
+  sEl.className="pill "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
+ {const fmt=new Intl.DateTimeFormat(l,{weekday:"long",timeZone:"UTC"});const today=new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Asia/Tbilisi"}).format(new Date());const keys=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  $("#hoursList").innerHTML=keys.map((k,i)=>{const d=fmt.format(new Date(Date.UTC(2024,0,1+i)));return `<li class="${k===today?"now":""}"><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span><span>${span||"–"}</span></li>`}).join("")}
+}
+$("#langs").innerHTML=ORDER.map(l=>`<button data-l="${l}">${UI[l].lang}</button>`).join("");
+$$("#langs button").forEach(b=>b.addEventListener("click",()=>render(b.dataset.l)));
+$$(".map").forEach(a=>{a.href=BIZ.map;a.target="_blank";a.rel="noopener"});
+$$(".tel").forEach(a=>a.href="tel:+"+BIZ.phone);
+{const w=$("#revWrite");w.href="https://search.google.com/local/writereview?placeid="+BIZ.pid;w.target="_blank";w.rel="noopener"}
+$("#y").textContent=new Date().getFullYear();
+const pref=(navigator.language||"").slice(0,2);render(ORDER.includes(pref)&&ORDER[0]!=="tr"?pref:ORDER[0]);
+// nav
+const nav=$("#nav"),dm=$(".demo");const onS=()=>{nav.classList.toggle("solid",scrollY>60);nav.style.top=Math.max(0,dm.offsetHeight-scrollY)+"px"};addEventListener("scroll",onS,{passive:true});onS();
+// reveal + counters
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function count(el){const to=parseFloat(el.dataset.count),dec=+el.dataset.dec;if(still||!isFinite(to))return;const t0=performance.now(),d=1400;
+ (function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(f);else el.textContent=dec?to.toFixed(dec):String(to)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-count]").forEach(count);if(e.target.matches("[data-count]"))count(e.target);io.unobserve(e.target)}}),{threshold:.15});
+$$(".rv").forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
