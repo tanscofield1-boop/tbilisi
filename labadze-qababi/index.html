@@ -6,191 +6,257 @@
 <title>Labadzis Dzmis Qababi | Tbilisi</title>
 <meta name="description" content="Labadzis Dzmis Qababi, Sulkhan Tsintsadze St 54d, Tbilisi.">
 <meta name="robots" content="noindex">
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/oswald@5/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/700.css">
 <style>
-:root{--paper:#fff;--bg:#FBF3F1;--white:#fff;--solid:#2A1215;--onsolid:#fff;--ink:#2A1215;--mute:#6B5356;--a1:#C8102E;--a2:#1B5E7A;--rule:#E6D3D0;
+:root{--bg:#FBF3F1;--card:#fff;--ink:#2A1215;--mute:#6B5356;--a1:#C8102E;--a2:#1B5E7A;--rule:#E6D3D0;--dark:#200E10;--light:#F7F4EE;
  --display:"Oswald Variable","Noto Sans Georgian","Arial Narrow",sans-serif;
  --body:"Onest Variable","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55}
-a{color:inherit}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--a1);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 26px}
-.demo{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
-/* shop-front awning */
-.awning{height:74px;background:repeating-linear-gradient(90deg,var(--a1) 0 54px,var(--paper) 54px 108px);position:relative;border-bottom:4px solid var(--ink)}
-.awning::after{content:"";position:absolute;left:0;right:0;top:100%;height:30px;background:radial-gradient(circle at 27px 0,var(--a1) 25px,transparent 26px) 0 0/108px 30px,radial-gradient(circle at 81px 0,var(--paper) 25px,transparent 26px) 0 0/108px 30px;filter:drop-shadow(0 4px 0 var(--ink))}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:58px 0 0;flex-wrap:wrap}
-.status{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:700}
-.dot{width:11px;height:11px;border-radius:50%;background:var(--mute)}
-.status.open .dot{background:#1E9E57;box-shadow:0 0 0 4px rgba(30,158,87,.2)}
-.status.closed .dot{background:#C3272B}
-.langs{display:flex;gap:2px;background:var(--white);border:1px solid var(--rule);border-radius:999px;padding:3px}
-.langs button{font:inherit;font-size:13px;font-weight:700;border:0;background:none;color:var(--mute);padding:5px 11px;border-radius:999px;cursor:pointer}
-.langs button[aria-pressed="true"]{background:var(--solid);color:var(--onsolid)}
-.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(250px,.75fr);gap:30px;align-items:center;padding:26px 0 50px}
-h1{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(30px,calc(10.0vw*.82),calc(76px*.82));line-height:.95;letter-spacing:-1px}
-h1 span{display:block}h1 .l2{color:var(--a1)}
-.lead{font-size:20px;color:var(--mute);max-width:44ch;margin:22px 0 26px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.demo{background:#000;color:#fff;font-size:12.5px;text-align:center;padding:6px 14px;position:relative;z-index:30}
+/* nav */
+.nav{position:fixed;left:0;right:0;top:0;z-index:20;transition:background .3s,box-shadow .3s,transform .3s;color:#fff}
+.nav.solid{background:var(--dark);box-shadow:0 6px 30px rgba(0,0,0,.25)}
+.navin{display:flex;align-items:center;gap:22px;height:68px}
+.brand{font-family:var(--display);font-weight:700;font-size:22px;text-decoration:none;text-transform:uppercase;letter-spacing:.2px;white-space:nowrap}
+.brand b{color:var(--a1h,#E17C8C)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:600}
+.links a{text-decoration:none;opacity:.85;position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--a1h,#E17C8C);transition:right .25s}
+.links a:hover{opacity:1}.links a:hover::after{right:0}
+.langs{display:flex;gap:2px;background:rgba(255,255,255,.14);border-radius:999px;padding:3px;backdrop-filter:blur(6px)}
+.langs button{font:inherit;font-size:12.5px;font-weight:700;border:0;background:none;color:#fff;opacity:.75;padding:5px 10px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#fff;color:#111;opacity:1}
+.btn{font:inherit;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;padding:16px 28px;border-radius:999px;background:var(--a1);color:var(--on1,#ffffff);transition:transform .15s,box-shadow .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.28);filter:brightness(1.08)}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);backdrop-filter:blur(6px)}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.sm{padding:10px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--dark)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,.15) 30%,rgba(0,0,0,.55) 62%,rgba(0,0,0,.92) 100%)}
+.heroin{position:relative;z-index:2;width:100%;padding:150px 0 70px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;text-decoration:none}
+.dot{width:10px;height:10px;border-radius:50%;background:#aaa}
+.open .dot{background:#35D07F;animation:pulse 1.8s infinite}.closed .dot{background:#FF5A5F}
+h1{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(44px,calc(10.0vw*.92),190px);line-height:.92;letter-spacing:-1.5px}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ln i{display:block;font-style:normal}
+h1 .l2 i{color:transparent;-webkit-text-stroke:2px #fff}
+@supports not (-webkit-text-stroke:2px #fff){h1 .l2 i{color:var(--a1h,#E17C8C)}}
+.lead{font-size:clamp(18px,1.6vw,22px);max-width:52ch;margin:24px 0 30px;opacity:.92}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{font:inherit;font-weight:800;text-decoration:none;display:inline-block;border:0;cursor:pointer;padding:16px 26px;border-radius:999px;background:var(--solid);color:var(--onsolid)}
-.btn:hover{filter:brightness(1.15)}
-.btn.alt{background:var(--white);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.plate{position:relative;aspect-ratio:1;border-radius:50%;background:var(--white);border:4px solid var(--ink);box-shadow:inset 0 0 0 16px var(--white),inset 0 0 0 19px var(--rule);display:grid;place-items:center;transform:rotate(-4deg)}
-.plate svg{width:74%;height:auto;overflow:visible}
-.plate svg *{stroke:var(--ink);stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
-.plate svg .ns{stroke:none}.plate svg .thin{stroke-width:4}
-.badge{position:absolute;right:-6px;bottom:6%;background:var(--a1);color:var(--paper);border:4px solid var(--ink);border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:700;line-height:1;transform:rotate(10deg);text-decoration:none}
-.badge b{font-size:34px;display:block}.badge small{font-family:var(--body);font-size:11px;font-weight:700}
-/* menu board */
-.board{background:var(--ink);color:var(--bg);margin:0 calc(50% - 50vw);padding:64px 0 70px}
-.board h2{color:var(--bg)}
-h2{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(32px,5vw,56px);line-height:1.02;margin-bottom:8px}
-.note{opacity:.7;font-size:15px;margin-bottom:34px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:38px 64px}
-.cat h3{font-family:var(--display);font-size:26px;font-weight:700;color:var(--a1);margin-bottom:12px;text-transform:uppercase;}
-.board .cat h3{color:var(--bg);border-bottom:3px solid var(--a1);display:inline-block;padding-bottom:4px}
-.item{display:flex;align-items:baseline;gap:10px;padding:9px 0;font-size:19px}
-.item i{flex:1;border-bottom:2px dotted currentColor;opacity:.35;transform:translateY(-5px)}
-.item em{font-style:normal;font-family:var(--display);font-weight:600;opacity:.8}
-section{padding:76px 0 0}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px;counter-reset:s}
-.step{background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:26px;position:relative}
-.step::before{counter-increment:s;content:counter(s);font-family:var(--display);font-weight:700;font-size:26px;width:52px;height:52px;border-radius:50%;background:var(--a1);color:var(--paper);display:grid;place-items:center;margin-bottom:14px;border:3px solid var(--ink)}
-.step b{font-size:20px;display:block;margin-bottom:4px}.step p{color:var(--mute)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;padding-bottom:90px}
-.card{background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:28px}
-.card p{margin-bottom:10px}.card a{color:var(--a2);font-weight:700}
-.hours{list-style:none;padding:0;margin:0 0 14px}
-.hours li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px dashed var(--rule);font-size:15px}
-.hours li.now{font-weight:800}
-form{display:grid;gap:14px}
-label{display:grid;gap:6px;font-size:14px;font-weight:700}
-select,input{font:inherit;padding:13px;border:1px solid var(--rule);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-footer{border-top:1px solid var(--rule);padding:20px 0 30px;font-size:14px;color:var(--mute)}
-.mbar{display:none}
-@media(max-width:820px){
- .hero,.two,.cols,.steps{grid-template-columns:1fr}
- .hero{gap:18px}.plate{max-width:250px;margin:0 auto;order:-1}
- h1{font-size:min(76px,calc(10.0vw*.8));overflow-wrap:anywhere}
- .badge{width:92px;height:92px}.badge b{font-size:27px}
- .awning{height:54px}.top{padding-top:48px}
- .cols{gap:26px}.board{padding:48px 0}
- .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 12px;background:var(--bg);border-top:1px solid var(--rule)}
- .mbar .btn{text-align:center;padding:13px 10px}body{padding-bottom:74px}
-}
-.find{padding-top:76px}.find .two{padding-bottom:0;margin-top:26px;grid-template-columns:1.15fr .85fr;align-items:stretch}
-.mapbox{position:relative;min-height:420px;border:2px solid var(--ink);border-radius:22px;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;padding:20px;font-weight:700;
- background:linear-gradient(115deg,transparent 46%,var(--white) 46% 50%,transparent 50%),linear-gradient(25deg,transparent 60%,var(--white) 60% 63%,transparent 63%),repeating-linear-gradient(0deg,transparent 0 86px,var(--white) 86px 96px),repeating-linear-gradient(90deg,transparent 0 120px,var(--white) 120px 132px),var(--rule)}
-.mapbox p{background:var(--white);border:2px solid var(--ink);border-radius:999px;padding:6px 14px}
-.pin{width:44px;height:44px;border-radius:50% 50% 50% 0;background:var(--a1);border:3px solid var(--ink);transform:rotate(-45deg)}
-.find .card .btn{margin-top:6px;color:var(--onsolid)}
-.rev{background:var(--a1);color:var(--paper);margin:76px calc(50% - 50vw) 0;padding:46px 0;border-block:4px solid var(--ink)}
-.revin{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
-.rev .big{font-family:var(--display);font-weight:700;font-size:clamp(64px,10vw,120px);line-height:.9}
-.stars{font-size:30px;letter-spacing:4px}.rev p{font-size:18px}
+.spin{position:absolute;right:5vw;bottom:70px;z-index:2;width:150px;height:150px}
+.spin svg{width:100%;height:100%;animation:rot 22s linear infinite}
+.spin text{font-family:var(--body);font-weight:700;font-size:13.5px;letter-spacing:3px;fill:#fff;text-transform:uppercase}
+.spin .core{position:absolute;inset:38px;border-radius:50%;background:var(--a1);color:var(--on1,#ffffff);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:30px;text-decoration:none}
+/* marquee */
+.mq{background:var(--a1);color:var(--on1,#ffffff);overflow:hidden;padding:18px 0;transform:rotate(-1.2deg) scale(1.03);margin-top:-22px;position:relative;z-index:3;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.mq div{display:flex;gap:44px;width:max-content;animation:slide 30s linear infinite;font-family:var(--display);font-weight:700;font-size:clamp(22px,2.6vw,34px);text-transform:uppercase;white-space:nowrap}
+.mq span::after{content:"✦";margin-left:44px;opacity:.7}
+/* sections */
+section{padding:110px 0}
+.eyebrowless{}
+h2{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(38px,5.6vw,76px);line-height:.98;letter-spacing:-1px;margin-bottom:14px}
+.sub{color:var(--mute);font-size:18px;max-width:56ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-block:1px solid var(--rule);margin-top:0}
+.stat{padding:44px 26px;border-right:1px solid var(--rule)}.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--a1t,#C8102E)}
+.stat span{color:var(--mute);font-weight:600}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;margin-top:48px}
+.frame{position:sticky;top:96px}
+.frame .ph{border-radius:26px;overflow:hidden;aspect-ratio:9/11;position:relative;z-index:1}
+.frame .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.frame:hover .ph img{transform:scale(1.06)}
+.frame::before{content:"";position:absolute;inset:26px -22px -22px 26px;border:3px solid var(--a1);border-radius:26px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;border:2px solid var(--rule);background:none;color:var(--ink);cursor:pointer;transition:all .2s}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.items{min-height:230px}
+.item{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:clamp(19px,2vw,24px);font-weight:600;animation:up .45s both}
+.item:nth-child(2){animation-delay:.06s}.item:nth-child(3){animation-delay:.12s}
+.item i{flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-6px)}
+.item em{font-style:normal;font-family:var(--display);color:var(--a1t,#C8102E)}
+.note{color:var(--mute);font-size:14.5px;margin-top:18px}
+.cards{display:grid;gap:14px}
+.sv{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:20px 22px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.sv:hover{transform:translateX(8px);border-color:var(--a1);box-shadow:0 14px 34px rgba(0,0,0,.1)}
+.sv .ic{width:64px;height:64px;border-radius:16px;background:var(--a1);color:var(--on1,#ffffff);display:grid;place-items:center}
+.sv .ic svg{width:32px;height:32px}
+.sv b{font-size:20px;display:block}.sv p{color:var(--mute);font-size:15px}
+.sv em{font-style:normal;font-family:var(--display);font-weight:700;color:var(--a1t,#C8102E);font-size:18px;white-space:nowrap}
+.dark{background:var(--dark);color:var(--light)}
+.dark .sub{color:rgba(247,244,238,.7)}
+.grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:44px}
+.grid figure{border-radius:22px;overflow:hidden;position:relative}
+.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:2/4}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s}
+.grid figure:hover img{transform:scale(1.08)}
+.rev{background:var(--a1);color:var(--on1,#ffffff);padding:70px 0;position:relative;overflow:hidden}
+.rev::before{content:"★";position:absolute;right:-40px;top:-120px;font-size:520px;line-height:1;opacity:.1;animation:rot 60s linear infinite}
+.revin{display:flex;align-items:center;gap:30px;flex-wrap:wrap;position:relative}
+.rev .big{font-family:var(--display);font-weight:700;font-size:clamp(84px,13vw,170px);line-height:.85}
+.stars{font-size:34px;letter-spacing:5px}
+.stars span{display:inline-block;opacity:0;transform:scale(0) rotate(-90deg)}
+.in .stars span{animation:star .45s cubic-bezier(.3,1.6,.5,1) forwards}
+.in .stars span:nth-child(2){animation-delay:.1s}.in .stars span:nth-child(3){animation-delay:.2s}.in .stars span:nth-child(4){animation-delay:.3s}.in .stars span:nth-child(5){animation-delay:.4s}
+.rev p{font-size:19px;font-weight:600}
 .revbtns{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
-.rev .btn{background:var(--ink);color:var(--bg)}.rev .btn.alt{background:var(--paper);color:#1a1a1a;box-shadow:none}
-.ways{padding-bottom:84px}
-.waygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
-.way{display:block;text-decoration:none;background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:26px;box-shadow:6px 6px 0 var(--ink);transition:transform .12s,box-shadow .12s}
-.way:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
-.way b{display:block;font-family:var(--display);font-size:26px;line-height:1.1;margin-bottom:6px}.way span{color:var(--mute)}
-.deliv{margin-top:18px;color:var(--mute);font-size:15px}
-@media(max-width:820px){.find .two,.waygrid{grid-template-columns:1fr}.mapbox{min-height:300px}.revbtns{margin-left:0}}
-@media(prefers-reduced-motion:reduce){.way{transition:none}}
-@media(prefers-reduced-motion:no-preference){
- .awning{animation:drop .5s cubic-bezier(.2,.9,.3,1.15) both}
- h1 span{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}h1 .l2{animation-delay:.08s}
- .lead,.cta{animation:rise .5s .2s both}
- .plate{animation:spinin .7s .1s cubic-bezier(.2,.8,.2,1) both}
- .badge{animation:pop .35s .5s cubic-bezier(.3,1.6,.5,1) both}
- .badge:hover{rotate:-8deg;transition:rotate .2s}
-}
-@keyframes drop{from{transform:translateY(-140%)}}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
-@keyframes spinin{from{opacity:0;transform:rotate(-50deg) scale(.7)}to{opacity:1;transform:rotate(-4deg)}}
-@keyframes pop{from{transform:rotate(10deg) scale(0)}to{transform:rotate(10deg) scale(1)}}
-.plate.hasph{padding:12px;box-shadow:none}.plate img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid var(--ink);display:block}
+.rev .btn{background:var(--dark);color:#fff}.rev .btn.w{background:#fff;color:#111}
+.find{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;margin-top:44px;align-items:stretch}
+.mapbox{position:relative;min-height:440px;border-radius:26px;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;padding:20px;font-weight:700;color:var(--ink);
+ background:linear-gradient(115deg,transparent 46%,#fff 46% 50%,transparent 50%),linear-gradient(25deg,transparent 60%,#fff 60% 63%,transparent 63%),repeating-linear-gradient(0deg,transparent 0 86px,#fff 86px 96px),repeating-linear-gradient(90deg,transparent 0 120px,#fff 120px 132px),#E4DED2}
+.mapbox{color:#111}.mapbox .btn.line{color:#111;box-shadow:inset 0 0 0 2px #111}
 .mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.info{background:var(--card);border:1px solid var(--rule);border-radius:26px;padding:30px}
+.info p{margin-bottom:12px}.info a.tel{color:var(--a1t,#C8102E);font-weight:800;font-size:22px;text-decoration:none}
+.hours{list-style:none;padding:0;margin:0 0 18px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.hours li.now{font-weight:800;color:var(--a1t,#C8102E)}
+.end{text-align:center;padding:120px 0 110px}
+.end h2{font-size:clamp(46px,9vw,130px)}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;text-align:left}
+.way{display:block;text-decoration:none;border:1px solid rgba(247,244,238,.25);border-radius:22px;padding:28px;transition:background .25s,transform .25s,color .25s}
+.way:hover{background:var(--a1);color:var(--on1,#ffffff);transform:translateY(-6px)}
+.way b{display:block;font-family:var(--display);font-size:28px;line-height:1.1;margin-bottom:6px}.way span{opacity:.75}
+footer{background:var(--dark);color:rgba(247,244,238,.6);border-top:1px solid rgba(247,244,238,.14);padding:22px 0 28px;font-size:14px}
+.mbar{display:none}
+/* motion */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+.hero .bg{animation:ken 20s ease-in-out infinite alternate}
+h1 .ln i{animation:lift .9s cubic-bezier(.2,.8,.2,1) both}h1 .l2 i{animation-delay:.12s}
+.pills,.lead,.cta{animation:up .8s .35s both}.cta{animation-delay:.5s}.spin{animation:up .8s .7s both}
+@keyframes ken{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+@keyframes lift{from{transform:translateY(110%)}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+@keyframes rot{to{transform:rotate(360deg)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(53,208,127,.6)}100%{box-shadow:0 0 0 12px rgba(53,208,127,0)}}
+@keyframes star{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.stars span{opacity:1;transform:none}}
+@media(max-width:860px){
+ .links{display:none}.navin{height:58px;gap:10px}.langs{margin-left:auto}.nav .btn{display:none}
+ .heroin{padding:120px 0 96px}.spin{width:104px;height:104px;right:16px;bottom:auto;top:92px}.spin .core{inset:26px;font-size:21px}.spin text{font-size:15px}
+ h1{font-size:clamp(40px,calc(10.0vw*.8),120px)}h1 .l2 i{-webkit-text-stroke-width:1.5px}
+ section{padding:70px 0}.split,.find{grid-template-columns:1fr;gap:34px}.frame{position:relative;top:0;margin-right:22px}
+ .stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--rule);padding:26px 6px}.stat:last-child{border-bottom:0}
+ .grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:1/3}
+ .ways{grid-template-columns:1fr}.revbtns{margin-left:0}.sv{grid-template-columns:52px 1fr}.sv em{display:none}.sv .ic{width:52px;height:52px}
+ .mapbox{min-height:320px}.end{padding:80px 0}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 12px;background:var(--dark)}
+ .mbar .btn{justify-content:center;padding:13px 10px}body{padding-bottom:72px}
+}
 </style>
 </head>
 <body>
 <div class="demo" data-u="demo"></div>
-<div class="awning" aria-hidden="true"></div>
-<div class="wrap">
- <header class="top">
-  <div class="status" id="status"><i class="dot"></i><span id="statusText"></span></div>
-  <div class="langs" role="group" aria-label="Language" id="langs"></div>
- </header>
- <div class="hero">
-  <div>
-   <h1><span>Labadzis Dzmis</span><span class="l2">Qababi</span></h1>
-   <p class="lead" data-s="lead"></p>
-   <div class="cta"><a class="btn" href="#menu" data-x="seeMenu"></a><a class="btn alt tel" href="#" data-u="call"></a><a class="btn alt map" href="#" data-u="dir"></a></div>
-  </div>
-  <div class="plate hasph" aria-hidden="true"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&h=900&fit=crop&q=70&auto=format" alt="" loading="eager"><a class="badge map" href="#"><span><b>4.8</b><small>Google ★</small></span></a></div>
+<nav class="nav" id="nav"><div class="wrap navin">
+ <a class="brand" href="#top">Labadzis Dzmis <b>Qababi</b></a>
+ <div class="links"><a href="#main" data-s="svH"></a><a href="#gallery" data-p="nav2"></a><a href="#reviews" data-p="nav3"></a><a href="#find" data-p="nav4"></a></div>
+ <div class="langs" role="group" aria-label="Language" id="langs"></div>
+ <a class="btn sm tel" href="#" data-u="call"></a>
+</div></nav>
+<header class="hero" id="top">
+ <img class="bg" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1800&fit=crop&q=70&auto=format" alt="" fetchpriority="high">
+ <div class="heroin"><div class="wrap">
+  <div class="pills"><span class="pill" id="status"><i class="dot"></i><span id="statusText"></span></span><a class="pill map" href="#">★ 4.8 · 572 <span data-p="stReviews"></span></a></div>
+  <h1><span class="ln"><i>Labadzis Dzmis</i></span><span class="ln l2"><i>Qababi</i></span></h1>
+  <p class="lead" data-s="lead"></p>
+  <div class="cta"><a class="btn" href="#main" id="cta1"></a><a class="btn ghost tel" href="#" data-u="call"></a><a class="btn ghost map" href="#" data-u="dir"></a></div>
+ </div></div>
+ <div class="spin" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#c" textLength="508">LABADZIS DZMIS QABABI ✦ TBILISI ✦ </textPath></text></svg><a class="core map" href="#" tabindex="-1">4.8</a></div>
+</header>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<div class="wrap"><div class="stats">
+ <div class="stat rv"><b data-count="4.8" data-dec="1">4.8</b><span data-p="stRating"></span></div>
+ <div class="stat rv d1"><b data-count="572" data-dec="0">572</b><span data-p="stReviews"></span></div>
+ <div class="stat rv d2"><b id="stH"></b><span id="stHL"></span></div>
+</div></div>
+<section id="main"><div class="wrap">
+ <h2 class="rv" data-s="svH"></h2><p class="sub rv d1" id="mainSub"></p>
+ <div class="split">
+  <div class="frame rv"><div class="ph"><img src="https://images.unsplash.com/photo-1730082460730-573793ec7c8f?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></div></div>
+  <div class="rv d1" id="mainBody"></div>
  </div>
- <div class="board" id="menu"><div class="wrap">
-  <h2 data-s="svH"></h2><p class="note" id="menuNote"></p>
-  <div class="cols" id="menuCols"></div>
- </div></div>
- <section class="find">
-  <h2 data-x="find"></h2>
-  <div class="two">
-   <div class="mapbox"><div class="pin" aria-hidden="true"></div><p>Sulkhan Tsintsadze St 54d, Tbilisi</p><a class="btn alt map" href="#" data-x="openMap"></a><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Labadzis+Dzmis+Qababi%2C+Sulkhan+Tsintsadze+St+54d%2C+Tbilisi&z=16&output=embed"></iframe></div>
-   <div class="card">
-    <p><b data-u="cA"></b><br>Sulkhan Tsintsadze St 54d, Tbilisi</p>
-    <p><b data-u="cP"></b><br><a class="tel" href="#">+995 504 22 44 55</a></p>
-    <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul>
-    <a class="btn map" href="#" data-u="dir"></a>
-   </div>
+</div></section>
+<section class="dark" id="gallery"><div class="wrap">
+ <h2 class="rv" data-p="gal"></h2><p class="sub rv d1" data-p="galNote"></p>
+ <div class="grid"><figure class="rv d0"><img src="https://images.unsplash.com/photo-1730082460730-573793ec7c8f?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d1"><img src="https://images.unsplash.com/photo-1644364935906-792b2245a2c0?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d2"><img src="https://images.unsplash.com/photo-1730082311711-8c8ad53eebfb?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d0"><img src="https://images.unsplash.com/photo-1730082311706-b6525f2febfd?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure></div>
+</div></section>
+<div class="rev" id="reviews"><div class="wrap revin rv">
+ <div class="big" data-count="4.8" data-dec="1">4.8</div>
+ <div><div class="stars" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p><b>572</b> <span data-p="stReviews"></span></p></div>
+ <div class="revbtns"><a class="btn map" href="#" data-x="revRead"></a><a class="btn w" id="revWrite" href="#" data-x="revWrite"></a></div>
+</div></div>
+<section id="find"><div class="wrap">
+ <h2 class="rv" data-x="find"></h2>
+ <div class="find">
+  <div class="mapbox rv"><p>Sulkhan Tsintsadze St 54d, Tbilisi</p><a class="btn line map" href="#" data-x="openMap"></a><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Labadzis+Dzmis+Qababi%2C+Sulkhan+Tsintsadze+St+54d%2C+Tbilisi&z=16&output=embed"></iframe></div>
+  <div class="info rv d1">
+   <p><b data-u="cA"></b><br>Sulkhan Tsintsadze St 54d, Tbilisi</p>
+   <p><b data-u="cP"></b><br><a class="tel" href="#">+995 504 22 44 55</a></p>
+   <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul>
+   <a class="btn map" href="#" data-u="dir"></a>
   </div>
- </section>
- <div class="rev"><div class="wrap revin">
-  <div class="big">4.8</div>
-  <div><div class="stars" aria-hidden="true">★★★★★</div><p><b>572</b> <span data-x="revN"></span></p></div>
-  <div class="revbtns"><a class="btn map" href="#" data-x="revRead"></a><a class="btn alt" id="revWrite" href="#" data-x="revWrite"></a></div>
- </div></div>
- <section class="ways">
-  <h2 id="waysH"></h2>
-  <div class="waygrid">
-   <a class="way tel" href="#"><b data-x="wCall"></b><span>+995 504 22 44 55</span></a>
-   <a class="way wa" href="#"><b data-x="wWa"></b><span>WhatsApp</span></a>
-   <a class="way map" href="#"><b data-x="wCome"></b><span>Tsintsadze 54d</span></a>
-  </div>
-  <p class="deliv" id="deliv"></p>
- </section>
- <div class="mbar"><a class="btn tel" href="#" data-u="call"></a><a class="btn alt map" href="#" data-u="dir"></a></div>
- <footer>© <span id="y"></span> Labadzis Dzmis Qababi, Tbilisi</footer>
-</div>
+ </div>
+</div></section>
+<section class="dark end"><div class="wrap">
+ <h2 class="rv" id="endH"></h2>
+ <div class="ways">
+  <a class="way tel rv" href="#"><b data-x="wCall"></b><span>+995 504 22 44 55</span></a>
+  <a class="way wa rv d1" href="#"><b data-x="wWa"></b><span>WhatsApp</span></a>
+  <a class="way map rv d2" href="#"><b data-x="wCome"></b><span>Tsintsadze 54d</span></a>
+ </div>
+</div></section>
+<footer><div class="wrap">© <span id="y"></span> Labadzis Dzmis Qababi, Tbilisi</div></footer>
+<div class="mbar"><a class="btn tel" href="#" data-u="call"></a><a class="btn ghost wa" href="#">WhatsApp</a></div>
 <script>
-const BIZ={"phone": "995504224455", "phoneShow": "+995 504 22 44 55", "open": 12, "close": 22, "h24": false, "pid": "ChIJVZWAl-xzREARvHeyNnP6vrQ", "reviews": 572, "rating": 4.8, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=Labadzis+Dzmis+Qababi+Tbilisi&query_place_id=ChIJVZWAl-xzREARvHeyNnP6vrQ"}, UI={"ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}, "en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}}, S={"form": "order", "tr": {"lead": "Közde pişen kebap, sıcak lavaşta. Paket sipariş için yazmanız yeterli.", "cta": "WhatsApp'tan sipariş ver", "svH": "Menüden", "svL": "Menünün tamamı ve fiyatlar için WhatsApp'tan yazın.", "bH": "Sipariş", "bL": "Ne istediğinizi yazın, mesajınız WhatsApp'ta hazır açılsın.", "pick": "Ürün", "sv": [["Et döner", "Porsiyon ya da ekmek arası"], ["Tavuk döner", "Porsiyon ya da ekmek arası"], ["Dürüm", "Lavaşta, soslu"], ["Lahmacun ve pide", "Fırından"], ["Ayran ve tatlı", "Yanına"]]}, "en": {"lead": "Kebab off the coals, wrapped in warm lavash. Message us to order for pickup.", "cta": "Order on WhatsApp", "svH": "From the menu", "svL": "Message us on WhatsApp for the full menu and prices.", "bH": "Order", "bL": "Tell us what you would like and your message opens in WhatsApp, ready to send.", "pick": "Item", "sv": [["Beef doner", "Plate or in bread"], ["Chicken doner", "Plate or in bread"], ["Wrap", "In lavash, with sauce"], ["Lahmacun and pide", "From the oven"], ["Ayran and dessert", "On the side"]]}, "ru": {"lead": "Кебаб с углей в тёплом лаваше. Напишите, чтобы заказать с собой.", "cta": "Заказать в WhatsApp", "svH": "Из меню", "svL": "Полное меню и цены уточняйте в WhatsApp.", "bH": "Заказ", "bL": "Напишите, что хотите заказать, и готовое сообщение откроется в WhatsApp.", "pick": "Блюдо", "sv": [["Донер из говядины", "Порция или в хлебе"], ["Донер из курицы", "Порция или в хлебе"], ["Ролл", "В лаваше, с соусом"], ["Лахмаджун и пиде", "Из печи"], ["Айран и десерт", "К заказу"]]}, "ka": {"lead": "ნახშირზე შემწვარი ქაბაბი თბილ ლავაშში. შეკვეთისთვის მოგვწერეთ.", "cta": "შეკვეთა WhatsApp-ით", "svH": "მენიუდან", "svL": "სრული მენიუსა და ფასებისთვის მოგვწერეთ WhatsApp-ზე.", "bH": "შეკვეთა", "bL": "დაწერეთ, რა გსურთ და შეტყობინება WhatsApp-ში მზად გაიხსნება.", "pick": "კერძი", "sv": [["საქონლის დონერი", "ულუფა ან პურში"], ["ქათმის დონერი", "ულუფა ან პურში"], ["შაურმა", "ლავაშში, სოუსით"], ["ლაჰმაჯუნი და ფიდე", "ღუმელიდან"], ["აირანი და დესერტი", "კერძთან ერთად"]]}}, ORDER=["ka", "en", "ru", "tr"], MENU={"ka": [["ქაბაბი", ["ქაბაბი ლავაშში", "ქაბაბი, ულუფა", "ცხარე ქაბაბი"]], ["მაყალზე", ["მწვადი", "ქათმის მწვადი", "შემწვარი ბოსტნეული"]], ["დამატებით", ["კარტოფილი ფრი", "ტყემალი", "ხახვი და მწვანილი"]], ["სასმელი", ["ლიმონათი", "კოლა", "მინერალური წყალი"]]], "en": [["Kebab", ["Kebab in lavash", "Kebab plate", "Spicy kebab"]], ["From the grill", ["Mtsvadi", "Chicken skewer", "Grilled vegetables"]], ["On the side", ["French fries", "Tkemali sauce", "Onion and herbs"]], ["Drinks", ["Lemonade", "Cola", "Mineral water"]]], "ru": [["Кебаб", ["Кебаб в лаваше", "Кебаб, порция", "Острый кебаб"]], ["С мангала", ["Мцвади", "Шашлык из курицы", "Овощи на гриле"]], ["К заказу", ["Картофель фри", "Соус ткемали", "Лук и зелень"]], ["Напитки", ["Лимонад", "Кола", "Минеральная вода"]]], "tr": [["Kebap", ["Lavaşta kebap", "Porsiyon kebap", "Acılı kebap"]], ["Izgara", ["Mtsvadi", "Tavuk şiş", "Izgara sebze"]], ["Yanında", ["Patates kızartması", "Tkemali sos", "Soğan ve yeşillik"]], ["İçecek", ["Limonata", "Kola", "Maden suyu"]]]}, STEPS={"ka": ["როგორ შევუკვეთოთ", ["მოგვწერეთ WhatsApp-ზე", "დაწერეთ, რა გსურთ და როდის წაიღებთ."], ["ჩვენ მოვამზადებთ", "შეკვეთას ცხელს შეგიფუთავთ."], ["მოდით და წაიღეთ", "მისამართი ქვემოთაა, მარშრუტი ერთი შეხებით."], "რაოდენობა", "წაღების დრო", "მენიუ მაგალითია, კერძებსა და ფასებს თქვენ ადგენთ."], "en": ["How to order", ["Message us on WhatsApp", "Tell us what you want and when you will pick it up."], ["We get it ready", "Your order is packed hot."], ["Come and collect", "The address is below, directions are one tap away."], "Quantity", "Pickup time", "The menu is an example, you decide the items and prices."], "ru": ["Как заказать", ["Напишите в WhatsApp", "Что хотите заказать и во сколько заберёте."], ["Мы всё приготовим", "Заказ упакуем горячим."], ["Заберите заказ", "Адрес ниже, маршрут в одно касание."], "Количество", "Время самовывоза", "Меню приведено для примера, блюда и цены задаёте вы."], "tr": ["Nasıl sipariş verilir", ["WhatsApp'tan yazın", "Ne istediğinizi ve kaçta alacağınızı yazın."], ["Biz hazırlayalım", "Siparişiniz sıcak sıcak paketlenir."], ["Gelin alın", "Adres aşağıda, yol tarifi tek dokunuş."], "Adet", "Alış saati", "Menü örnektir, ürünleri ve fiyatları siz belirlersiniz."]}, FX={"ka": {"openMap": "რუკაზე გახსნა", "seeMenu": "მენიუს ნახვა", "find": "როგორ მოგვაგნოთ", "revN": "შეფასება Google-ზე", "revRead": "შეფასებების ნახვა", "revWrite": "შეფასების დაწერა", "waysOrder": "შესაკვეთად", "waysTable": "მაგიდის დასაჯავშნად", "wCall": "დაგვირეკეთ", "wWa": "მოგვწერეთ", "wCome": "გვეწვიეთ", "deliv": "აქ დაემატება თქვენი Wolt, Glovo და Bolt Food ბმულები."}, "en": {"openMap": "Open in Maps", "seeMenu": "See the menu", "find": "Find us", "revN": "reviews on Google", "revRead": "Read reviews", "revWrite": "Write a review", "waysOrder": "To order", "waysTable": "To reserve a table", "wCall": "Call us", "wWa": "Message us", "wCome": "Drop by", "deliv": "Your Wolt, Glovo and Bolt Food links go here."}, "ru": {"openMap": "Открыть на карте", "seeMenu": "Смотреть меню", "find": "Как нас найти", "revN": "отзывов в Google", "revRead": "Читать отзывы", "revWrite": "Оставить отзыв", "waysOrder": "Чтобы заказать", "waysTable": "Чтобы забронировать стол", "wCall": "Позвоните", "wWa": "Напишите", "wCome": "Заходите", "deliv": "Сюда добавим ваши ссылки на Wolt, Glovo и Bolt Food."}, "tr": {"openMap": "Haritada aç", "seeMenu": "Menüyü gör", "find": "Bizi bulun", "revN": "Google yorumu", "revRead": "Yorumları oku", "revWrite": "Yorum yaz", "waysOrder": "Sipariş vermek için", "waysTable": "Masa ayırtmak için", "wCall": "Arayın", "wWa": "Yazın", "wCome": "Uğrayın", "deliv": "Wolt, Glovo ve Bolt Food linkleriniz buraya eklenir."}};
+const BIZ={"phone": "995504224455", "phoneShow": "+995 504 22 44 55", "open": 12, "close": 22, "h24": false, "pid": "ChIJVZWAl-xzREARvHeyNnP6vrQ", "reviews": 572, "rating": 4.8, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=Labadzis+Dzmis+Qababi+Tbilisi&query_place_id=ChIJVZWAl-xzREARvHeyNnP6vrQ"}, UI={"ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}, "en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}}, S={"form": "order", "tr": {"lead": "Közde pişen kebap, sıcak lavaşta. Paket sipariş için yazmanız yeterli.", "cta": "WhatsApp'tan sipariş ver", "svH": "Menüden", "svL": "Menünün tamamı ve fiyatlar için WhatsApp'tan yazın.", "bH": "Sipariş", "bL": "Ne istediğinizi yazın, mesajınız WhatsApp'ta hazır açılsın.", "pick": "Ürün", "sv": [["Et döner", "Porsiyon ya da ekmek arası"], ["Tavuk döner", "Porsiyon ya da ekmek arası"], ["Dürüm", "Lavaşta, soslu"], ["Lahmacun ve pide", "Fırından"], ["Ayran ve tatlı", "Yanına"]]}, "en": {"lead": "Kebab off the coals, wrapped in warm lavash. Message us to order for pickup.", "cta": "Order on WhatsApp", "svH": "From the menu", "svL": "Message us on WhatsApp for the full menu and prices.", "bH": "Order", "bL": "Tell us what you would like and your message opens in WhatsApp, ready to send.", "pick": "Item", "sv": [["Beef doner", "Plate or in bread"], ["Chicken doner", "Plate or in bread"], ["Wrap", "In lavash, with sauce"], ["Lahmacun and pide", "From the oven"], ["Ayran and dessert", "On the side"]]}, "ru": {"lead": "Кебаб с углей в тёплом лаваше. Напишите, чтобы заказать с собой.", "cta": "Заказать в WhatsApp", "svH": "Из меню", "svL": "Полное меню и цены уточняйте в WhatsApp.", "bH": "Заказ", "bL": "Напишите, что хотите заказать, и готовое сообщение откроется в WhatsApp.", "pick": "Блюдо", "sv": [["Донер из говядины", "Порция или в хлебе"], ["Донер из курицы", "Порция или в хлебе"], ["Ролл", "В лаваше, с соусом"], ["Лахмаджун и пиде", "Из печи"], ["Айран и десерт", "К заказу"]]}, "ka": {"lead": "ნახშირზე შემწვარი ქაბაბი თბილ ლავაშში. შეკვეთისთვის მოგვწერეთ.", "cta": "შეკვეთა WhatsApp-ით", "svH": "მენიუდან", "svL": "სრული მენიუსა და ფასებისთვის მოგვწერეთ WhatsApp-ზე.", "bH": "შეკვეთა", "bL": "დაწერეთ, რა გსურთ და შეტყობინება WhatsApp-ში მზად გაიხსნება.", "pick": "კერძი", "sv": [["საქონლის დონერი", "ულუფა ან პურში"], ["ქათმის დონერი", "ულუფა ან პურში"], ["შაურმა", "ლავაშში, სოუსით"], ["ლაჰმაჯუნი და ფიდე", "ღუმელიდან"], ["აირანი და დესერტი", "კერძთან ერთად"]]}}, ORDER=["ka", "en", "ru", "tr"], MENU={"ka": [["ქაბაბი", ["ქაბაბი ლავაშში", "ქაბაბი, ულუფა", "ცხარე ქაბაბი"]], ["მაყალზე", ["მწვადი", "ქათმის მწვადი", "შემწვარი ბოსტნეული"]], ["დამატებით", ["კარტოფილი ფრი", "ტყემალი", "ხახვი და მწვანილი"]], ["სასმელი", ["ლიმონათი", "კოლა", "მინერალური წყალი"]]], "en": [["Kebab", ["Kebab in lavash", "Kebab plate", "Spicy kebab"]], ["From the grill", ["Mtsvadi", "Chicken skewer", "Grilled vegetables"]], ["On the side", ["French fries", "Tkemali sauce", "Onion and herbs"]], ["Drinks", ["Lemonade", "Cola", "Mineral water"]]], "ru": [["Кебаб", ["Кебаб в лаваше", "Кебаб, порция", "Острый кебаб"]], ["С мангала", ["Мцвади", "Шашлык из курицы", "Овощи на гриле"]], ["К заказу", ["Картофель фри", "Соус ткемали", "Лук и зелень"]], ["Напитки", ["Лимонад", "Кола", "Минеральная вода"]]], "tr": [["Kebap", ["Lavaşta kebap", "Porsiyon kebap", "Acılı kebap"]], ["Izgara", ["Mtsvadi", "Tavuk şiş", "Izgara sebze"]], ["Yanında", ["Patates kızartması", "Tkemali sos", "Soğan ve yeşillik"]], ["İçecek", ["Limonata", "Kola", "Maden suyu"]]]}, NOTE={"ka": "მენიუ მაგალითია, კერძებსა და ფასებს თქვენ ადგენთ.", "en": "The menu is an example, you decide the items and prices.", "ru": "Меню приведено для примера, блюда и цены задаёте вы.", "tr": "Menü örnektir, ürünleri ve fiyatları siz belirlersiniz."}, FX={"ka": {"openMap": "რუკაზე გახსნა", "seeMenu": "მენიუს ნახვა", "find": "როგორ მოგვაგნოთ", "revN": "შეფასება Google-ზე", "revRead": "შეფასებების ნახვა", "revWrite": "შეფასების დაწერა", "waysOrder": "შესაკვეთად", "waysTable": "მაგიდის დასაჯავშნად", "wCall": "დაგვირეკეთ", "wWa": "მოგვწერეთ", "wCome": "გვეწვიეთ", "deliv": "აქ დაემატება თქვენი Wolt, Glovo და Bolt Food ბმულები."}, "en": {"openMap": "Open in Maps", "seeMenu": "See the menu", "find": "Find us", "revN": "reviews on Google", "revRead": "Read reviews", "revWrite": "Write a review", "waysOrder": "To order", "waysTable": "To reserve a table", "wCall": "Call us", "wWa": "Message us", "wCome": "Drop by", "deliv": "Your Wolt, Glovo and Bolt Food links go here."}, "ru": {"openMap": "Открыть на карте", "seeMenu": "Смотреть меню", "find": "Как нас найти", "revN": "отзывов в Google", "revRead": "Читать отзывы", "revWrite": "Оставить отзыв", "waysOrder": "Чтобы заказать", "waysTable": "Чтобы забронировать стол", "wCall": "Позвоните", "wWa": "Напишите", "wCome": "Заходите", "deliv": "Сюда добавим ваши ссылки на Wolt, Glovo и Bolt Food."}, "tr": {"openMap": "Haritada aç", "seeMenu": "Menüyü gör", "find": "Bizi bulun", "revN": "Google yorumu", "revRead": "Yorumları oku", "revWrite": "Yorum yaz", "waysOrder": "Sipariş vermek için", "waysTable": "Masa ayırtmak için", "wCall": "Arayın", "wWa": "Yazın", "wCome": "Uğrayın", "deliv": "Wolt, Glovo ve Bolt Food linkleriniz buraya eklenir."}}, PX={"ka": {"svNote": "სია მაგალითია, მომსახურებასა და ფასებს თქვენ ადგენთ.", "stRating": "Google რეიტინგი", "stReviews": "შეფასება Google-ზე", "stHours": "სამუშაო საათები", "stOpen": "კვირაში 7 დღე", "gal": "გალერეა", "galNote": "ფოტოები მაგალითია. ნამდვილ საიტზე თქვენი ფოტოები იქნება.", "contact": "დაგვიკავშირდით", "book": "მოგვწერეთ WhatsApp-ზე", "scroll": "ჩამოსქროლეთ", "nav2": "გალერეა", "nav3": "შეფასებები", "nav4": "კონტაქტი"}, "en": {"svNote": "The list is an example, you decide the services and prices.", "stRating": "Google rating", "stReviews": "Google reviews", "stHours": "Opening hours", "stOpen": "7 days a week", "gal": "Gallery", "galNote": "Sample photos. The real site uses your own.", "contact": "Get in touch", "book": "Message on WhatsApp", "scroll": "Scroll down", "nav2": "Gallery", "nav3": "Reviews", "nav4": "Contact"}, "ru": {"svNote": "Список приведён для примера, услуги и цены задаёте вы.", "stRating": "Рейтинг в Google", "stReviews": "отзывов в Google", "stHours": "Часы работы", "stOpen": "7 дней в неделю", "gal": "Галерея", "galNote": "Фото для примера. На настоящем сайте будут ваши.", "contact": "Свяжитесь с нами", "book": "Написать в WhatsApp", "scroll": "Листайте вниз", "nav2": "Галерея", "nav3": "Отзывы", "nav4": "Контакты"}, "tr": {"svNote": "Liste örnektir; hizmetleri ve fiyatları siz belirlersiniz.", "stRating": "Google puanı", "stReviews": "Google yorumu", "stHours": "Çalışma saatleri", "stOpen": "Haftanın 7 günü", "gal": "Galeri", "galNote": "Fotoğraflar örnektir. Asıl sitede sizin fotoğraflarınız yer alır.", "contact": "Bize ulaşın", "book": "WhatsApp'tan yazın", "scroll": "Aşağı kaydır", "nav2": "Galeri", "nav3": "Yorumlar", "nav4": "İletişim"}}, ICONS=["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,144a80,80,0,0,1-160,0c0-30.57,14.42-58.26,31-80l33,32,26.27-72C159.86,41.92,208,88.15,208,144Z\" opacity=\"0.2\"/><path d=\"M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,144a80,80,0,0,1-160,0c0-30.57,14.42-58.26,31-80l33,32,26.27-72C159.86,41.92,208,88.15,208,144Z\" opacity=\"0.2\"/><path d=\"M183.89,153.34a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68ZM216,144a88,88,0,0,1-176,0c0-27.92,11-56.47,32.66-84.85a8,8,0,0,1,11.93-.89l24.12,23.41,22-60.41a8,8,0,0,1,12.63-3.41C165.21,36,216,84.55,216,144Zm-16,0c0-46.09-35.79-85.92-58.21-106.33L119.52,98.74a8,8,0,0,1-13.09,3L80.06,76.16C64.09,99.21,56,122,56,144a72,72,0,0,0,144,0Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,40V168H152S152,64,208,40Z\" opacity=\"0.2\"/><path d=\"M72,88V40a8,8,0,0,1,16,0V88a8,8,0,0,1-16,0ZM216,40V224a8,8,0,0,1-16,0V176H152a8,8,0,0,1-8-8,268.75,268.75,0,0,1,7.22-56.88c9.78-40.49,28.32-67.63,53.63-78.47A8,8,0,0,1,216,40ZM200,53.9c-32.17,24.57-38.47,84.42-39.7,106.1H200ZM119.89,38.69a8,8,0,1,0-15.78,2.63L112,88.63a32,32,0,0,1-64,0l7.88-47.31a8,8,0,1,0-15.78-2.63l-8,48A8.17,8.17,0,0,0,32,88a48.07,48.07,0,0,0,40,47.32V224a8,8,0,0,0,16,0V135.32A48.07,48.07,0,0,0,128,88a8.17,8.17,0,0,0-.11-1.31Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M218,91.76,187.13,142.4A32,32,0,1,0,154,196.78l-19.13,31.38a8,8,0,0,1-13.7,0L84.3,167.71a32,32,0,1,0-30.48-50L38,91.76a159.77,159.77,0,0,1,180,0Z\" opacity=\"0.2\"/><path d=\"M239.54,63a15.91,15.91,0,0,0-7.25-9.9,201.49,201.49,0,0,0-208.58,0,16,16,0,0,0-5.37,22l96,157.27a16,16,0,0,0,27.36,0L194,146.53v0l43.61-71.45A15.82,15.82,0,0,0,239.54,63ZM63.59,118.5a24,24,0,1,1,24.47,40.09Zm87.92,66.95A24,24,0,0,1,176,145.37Zm32.93-53.93a40,40,0,0,0-41.38,67.77L128,224,96.5,172.43a40,40,0,1,0-41.35-67.76L48.8,94.26a152,152,0,0,1,158.39,0Zm31.1-50.93a168.12,168.12,0,0,0-175.08,0L32,66.77a185.6,185.6,0,0,1,192,0Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,88v48a88,88,0,0,1-51.3,80H83.3A88,88,0,0,1,32,136V88Z\" opacity=\"0.2\"/><path d=\"M80,56V24a8,8,0,0,1,16,0V56a8,8,0,0,1-16,0Zm40,8a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,120,64Zm32,0a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,152,64Zm96,56v8a40,40,0,0,1-37.51,39.91,96.59,96.59,0,0,1-27,40.09H208a8,8,0,0,1,0,16H32a8,8,0,0,1,0-16H56.54A96.3,96.3,0,0,1,24,136V88a8,8,0,0,1,8-8H208A40,40,0,0,1,248,120ZM200,96H40v40a80.27,80.27,0,0,0,45.12,72h69.76A80.27,80.27,0,0,0,200,136Zm32,24a24,24,0,0,0-16-22.62V136a95.78,95.78,0,0,1-1.2,15A24,24,0,0,0,232,128Z\"/></svg>"], KIND="food";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const wa=m=>"https://wa.me/"+BIZ.phone+"?text="+encodeURIComponent(m);
 const hm=x=>{const h=Math.floor(x)%24,m=Math.round((x-Math.floor(x))*60);return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")};
+let lang=ORDER[0],tab=0;
+function items(){const c=MENU[lang][tab];$("#items").innerHTML=c[1].map(n=>`<div class="item"><span>${n}</span><i></i><em>₾ ··</em></div>`).join("")}
 function render(l){
- const u=UI[l],s=S[l],st=STEPS[l],x=FX[l];document.documentElement.lang=l;
+ lang=l;const u=UI[l],s=S[l],x=FX[l],p=PX[l];document.documentElement.lang=l;
  $$("[data-u]").forEach(e=>e.textContent=u[e.dataset.u]);
  $$("[data-s]").forEach(e=>e.textContent=s[e.dataset.s]);
  $$("[data-x]").forEach(e=>e.textContent=x[e.dataset.x]);
+ $$("[data-p]").forEach(e=>e.textContent=p[e.dataset.p]);
  $$("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
- $("#menuNote").textContent=st[6];
- $("#menuCols").innerHTML=MENU[l].map(c=>`<div class="cat"><h3>${c[0]}</h3>${c[1].map(n=>`<div class="item"><span>${n}</span><i></i><em>₾ ··</em></div>`).join("")}</div>`).join("");
- $("#waysH").textContent=S.form==="order"?x.waysOrder:x.waysTable;
- $("#deliv").textContent=S.form==="order"?x.deliv:"";
+ const span=BIZ.h24?"24/7":(BIZ.open==null?"":hm(BIZ.open)+" – "+hm(BIZ.close));
+ $("#stH").textContent=span||"7/7";$("#stHL").textContent=span?p.stHours:p.stOpen;
+ let names;
+ if(KIND==="food"){
+  $("#cta1").textContent=x.seeMenu;$("#mainSub").textContent=NOTE[l];
+  $("#mainBody").innerHTML=`<div class="tabs" role="tablist">${MENU[l].map((c,i)=>`<button role="tab" aria-selected="${i===tab}" data-i="${i}">${c[0]}</button>`).join("")}</div><div class="items" id="items"></div>`;
+  items();$$(".tabs button").forEach(b=>b.addEventListener("click",()=>{tab=+b.dataset.i;$$(".tabs button").forEach(o=>o.setAttribute("aria-selected",o===b));items()}));
+  names=MENU[l].flatMap(c=>c[1]);$("#endH").textContent=S.form==="order"?x.waysOrder:x.waysTable;
+ }else{
+  $("#cta1").textContent=s.svH;$("#mainSub").textContent=s.svL;
+  $("#mainBody").innerHTML=`<div class="cards">${s.sv.map((v,i)=>`<div class="sv"><div class="ic">${ICONS[i%ICONS.length]}</div><div><b>${v[0]}</b><p>${v[1]}</p></div><em>${BIZ.prices&&BIZ.prices[i]?BIZ.prices[i]:"₾ ··"}</em></div>`).join("")}</div><p class="note">${NOTE[l]}</p>`;
+  names=s.sv.map(v=>v[0]);$("#endH").textContent=p.contact;
+ }
+ const m=names.map(n=>`<span>${n}</span>`).join("");$("#mq").innerHTML=m+m+m+m;
  $$(".wa").forEach(a=>{a.href=wa(u.hi);a.target="_blank";a.rel="noopener"});
- const sEl=$("#status"),span=BIZ.h24?"24/7":(BIZ.open==null?"":hm(BIZ.open)+" – "+hm(BIZ.close));
- if(BIZ.h24){sEl.className="status open";$("#statusText").textContent=u.open+" · 24/7"}
- else if(BIZ.open==null){sEl.style.visibility="hidden"}
- else{const p=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
-  const now=(+p[0])+(+p[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
-  sEl.className="status "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
+ const sEl=$("#status");
+ if(BIZ.h24){sEl.className="pill open";$("#statusText").textContent=u.open+" · 24/7"}
+ else if(BIZ.open==null){sEl.style.display="none"}
+ else{const t=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
+  const now=(+t[0])+(+t[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
+  sEl.className="pill "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
  {const fmt=new Intl.DateTimeFormat(l,{weekday:"long",timeZone:"UTC"});const today=new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Asia/Tbilisi"}).format(new Date());const keys=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
   $("#hoursList").innerHTML=keys.map((k,i)=>{const d=fmt.format(new Date(Date.UTC(2024,0,1+i)));return `<li class="${k===today?"now":""}"><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span><span>${span||"–"}</span></li>`}).join("")}
 }
@@ -201,6 +267,14 @@ $$(".tel").forEach(a=>a.href="tel:+"+BIZ.phone);
 {const w=$("#revWrite");w.href="https://search.google.com/local/writereview?placeid="+BIZ.pid;w.target="_blank";w.rel="noopener"}
 $("#y").textContent=new Date().getFullYear();
 const pref=(navigator.language||"").slice(0,2);render(ORDER.includes(pref)&&ORDER[0]!=="tr"?pref:ORDER[0]);
+// nav
+const nav=$("#nav"),dm=$(".demo");const onS=()=>{nav.classList.toggle("solid",scrollY>60);nav.style.top=Math.max(0,dm.offsetHeight-scrollY)+"px"};addEventListener("scroll",onS,{passive:true});onS();
+// reveal + counters
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function count(el){const to=parseFloat(el.dataset.count),dec=+el.dataset.dec;if(still||!isFinite(to))return;const t0=performance.now(),d=1400;
+ (function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(f);else el.textContent=dec?to.toFixed(dec):String(to)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-count]").forEach(count);if(e.target.matches("[data-count]"))count(e.target);io.unobserve(e.target)}}),{threshold:.15});
+$$(".rv").forEach(e=>io.observe(e));
 </script>
 </body>
 </html>

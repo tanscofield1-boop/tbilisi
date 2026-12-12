@@ -6,225 +6,275 @@
 <title>Dobi Petshop | Tbilisi</title>
 <meta name="description" content="Dobi Petshop, Davit Aghmashenebeli Ave 46, Tbilisi.">
 <meta name="robots" content="noindex">
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/nunito@5/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5/index.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/700.css">
 <style>
-:root{--paper:#fff;--bg:#EEF5FA;--white:#fff;--solid:#142A3A;--onsolid:#fff;--ink:#142A3A;--mute:#52677A;--a1:#1F7AB8;--a2:#E08A00;--rule:#CFDFEA;
+:root{--bg:#EEF5FA;--card:#fff;--ink:#142A3A;--mute:#52677A;--a1:#1F7AB8;--a2:#E08A00;--rule:#CFDFEA;--dark:#0F202C;--light:#F7F4EE;
  --display:"Nunito Variable","Noto Sans Georgian","Arial Narrow",sans-serif;
  --body:"Onest Variable","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;padding-left:34px}
-a{color:inherit}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--a1);outline-offset:3px}
-.band{position:fixed;left:0;top:0;bottom:0;width:34px;z-index:5;border-right:3px solid var(--ink);background:radial-gradient(circle at 50% 50%,#E08A00 0 5px,transparent 6px),radial-gradient(circle at 50% 50%,#1F7AB8 0 3px,transparent 4px),#fff;background-size:34px 44px,34px 22px,auto}
-
-.wrap{max-width:1060px;margin:0 auto;padding:0 28px}
-.demo{background:var(--solid);color:var(--onsolid);font-size:13px;text-align:center;padding:7px 14px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0}
-.status{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600}
-.dot{width:11px;height:11px;border-radius:50%;background:var(--mute)}
-.status.open .dot{background:#1E9E57;box-shadow:0 0 0 4px rgba(30,158,87,.2)}
-.status.closed .dot{background:#C3272B}
-.langs{display:flex;gap:2px;background:var(--white);border:1px solid var(--rule);border-radius:8px;padding:3px}
-.langs button{font:inherit;font-size:13px;font-weight:600;border:0;background:none;color:var(--mute);padding:5px 10px;border-radius:6px;cursor:pointer}
-.langs button[aria-pressed="true"]{background:var(--solid);color:var(--onsolid)}
-.hero{padding:26px 0 60px;border-bottom:3px solid var(--ink)}
-.hero h1{font-family:var(--display);font-weight:900;font-size:clamp(30px,21.0vw,160px);line-height:.95;letter-spacing:-1px;overflow-wrap:anywhere}
-.hero h1 span{display:block}
-.hero-top{display:grid;grid-template-columns:1fr minmax(220px,330px);gap:28px;align-items:center}
-.illus svg{width:100%;height:auto;display:block;overflow:visible}
-.illus svg *{stroke:var(--ink);stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
-.illus svg .ns{stroke:none}
-.illus svg .thin{stroke-width:4}
-.hero h1 .l2{color:var(--a1)}
-.hero-row{display:grid;grid-template-columns:1.2fr auto;gap:30px;align-items:end;margin-top:30px}
-.lead{font-size:20px;max-width:46ch;color:var(--mute)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.demo{background:#000;color:#fff;font-size:12.5px;text-align:center;padding:6px 14px;position:relative;z-index:30}
+/* nav */
+.nav{position:fixed;left:0;right:0;top:0;z-index:20;transition:background .3s,box-shadow .3s,transform .3s;color:#fff}
+.nav.solid{background:var(--dark);box-shadow:0 6px 30px rgba(0,0,0,.25)}
+.navin{display:flex;align-items:center;gap:22px;height:68px}
+.brand{font-family:var(--display);font-weight:900;font-size:22px;text-decoration:none;letter-spacing:.2px;white-space:nowrap}
+.brand b{color:var(--a1h,#1F7AB8)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:600}
+.links a{text-decoration:none;opacity:.85;position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--a1h,#1F7AB8);transition:right .25s}
+.links a:hover{opacity:1}.links a:hover::after{right:0}
+.langs{display:flex;gap:2px;background:rgba(255,255,255,.14);border-radius:999px;padding:3px;backdrop-filter:blur(6px)}
+.langs button{font:inherit;font-size:12.5px;font-weight:700;border:0;background:none;color:#fff;opacity:.75;padding:5px 10px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#fff;color:#111;opacity:1}
+.btn{font:inherit;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;padding:16px 28px;border-radius:999px;background:var(--a1);color:var(--on1,#ffffff);transition:transform .15s,box-shadow .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.28);filter:brightness(1.08)}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);backdrop-filter:blur(6px)}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.sm{padding:10px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--dark)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,.15) 30%,rgba(0,0,0,.55) 62%,rgba(0,0,0,.92) 100%)}
+.heroin{position:relative;z-index:2;width:100%;padding:150px 0 70px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;text-decoration:none}
+.dot{width:10px;height:10px;border-radius:50%;background:#aaa}
+.open .dot{background:#35D07F;animation:pulse 1.8s infinite}.closed .dot{background:#FF5A5F}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(44px,calc(21.0vw*.92),190px);line-height:.92;letter-spacing:-1.5px}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ln i{display:block;font-style:normal}
+h1 .l2 i{color:transparent;-webkit-text-stroke:2px #fff}
+@supports not (-webkit-text-stroke:2px #fff){h1 .l2 i{color:var(--a1h,#1F7AB8)}}
+.lead{font-size:clamp(18px,1.6vw,22px);max-width:52ch;margin:24px 0 30px;opacity:.92}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{font:inherit;font-weight:700;text-decoration:none;display:inline-block;border:0;cursor:pointer;padding:16px 26px;border-radius:6px;background:var(--solid);color:var(--onsolid)}
-.btn:hover{filter:brightness(1.18)}
-.btn.alt{background:var(--white);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.btn.alt:hover{background:var(--solid);color:var(--onsolid);filter:none}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--rule)}
-.strip div{padding:26px 24px 26px 0}
-.strip div+div{padding-left:24px;border-left:1px solid var(--rule)}
-.strip b{font-family:var(--display);font-size:30px;font-weight:600;display:block;line-height:1.15}
-.strip span{color:var(--mute);font-size:15px}
-.strip a{text-underline-offset:3px}
-section{padding:70px 0 0}
-h2{font-family:var(--display);font-weight:600;font-size:clamp(32px,5vw,54px);line-height:1.05;margin-bottom:10px}
-.sub{color:var(--mute);max-width:58ch;margin-bottom:26px}
-.menu{padding:0;margin:0;background:var(--white);border:2px solid var(--ink);border-radius:6px}
-.menu li{list-style:none;display:grid;grid-template-columns:40px 1fr auto;gap:18px;padding:18px 24px;align-items:baseline}
-.menu li+li{border-top:1px dashed var(--rule)}
-.menu b{font-size:19px}
-.menu .ic{align-self:center}
-.menu .ic svg{width:34px;height:34px;display:block;color:var(--a1)}
-.menu small{display:block;color:var(--mute);font-size:15px;font-weight:400}
-.menu .p{font-family:var(--display);font-size:20px;color:var(--mute);white-space:nowrap}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;padding-bottom:80px}
-.card{background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:26px}
-.card p{margin-bottom:10px}
-.card a{color:var(--a2);font-weight:600}
-form{display:grid;gap:14px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
-select,input,textarea{font:inherit;padding:13px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-footer{border-top:1px solid var(--rule);padding:20px 0 30px;font-size:14px;color:var(--mute)}
-@media(max-width:800px){
- body{padding-left:18px}.band{width:18px;border-right-width:2px}
- .wrap{padding:0 18px}
- .hero-row,.two,.hero-top{grid-template-columns:1fr;gap:24px}
- .illus{max-width:230px;order:-1}
- .strip{grid-template-columns:1fr}.strip div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
- .strip div{padding:18px 0}
-}
-
-/* ---------- v2 polish ---------- */
-.btn{border-radius:12px}
-.card{border-radius:16px}
-.chip{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;text-decoration:none}
-.chip svg{width:16px;height:16px;fill:var(--a1)}
-.topleft{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.hero{border-bottom:0;padding-bottom:44px}
-.illus{position:relative;padding:6%}
-.illus::before{content:"";position:absolute;inset:0;border-radius:50%;background:color-mix(in srgb,var(--a1) 16%,transparent)}
-.illus::after{content:"";position:absolute;inset:-5%;border-radius:50%;border:3px dashed color-mix(in srgb,var(--ink) 30%,transparent);animation:ring 60s linear infinite}
-.illus svg{position:relative;z-index:1}
-@keyframes ring{to{transform:rotate(360deg)}}
-.ticker{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;margin:0 calc(50% - 50vw);padding:16px 0;font-family:var(--display);font-size:22px;font-weight:600;}
-.ticker div{display:inline-block;animation:tick 38s linear infinite;padding-left:24px}
-.ticker span{margin:0 22px}
-.ticker i{font-style:normal;opacity:.55}
-@keyframes tick{to{transform:translateX(-50%)}}
-.strip{border-bottom:0;gap:16px;margin-top:40px}
-.strip div,.strip div+div{background:var(--white);border:1px solid var(--rule);border-radius:16px;padding:24px;border-left:1px solid var(--rule)}
-.menu{display:grid;grid-template-columns:1fr 1fr;gap:14px;border:0;background:none}
-.menu li,.menu li+li{background:var(--white);border:1px solid var(--rule);border-radius:16px;padding:20px 22px;grid-template-columns:52px 1fr auto;align-items:center}
-.menu .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--a1) 14%,transparent)}
-.menu .ic svg{width:30px;height:30px}
-.menu li:hover{border-color:var(--ink)}
-.rate{background:var(--ink);color:var(--bg);margin:80px calc(50% - 50vw) 0;padding:64px 0}
-.rate .in{max-width:1060px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center}
-.rate .num{font-family:var(--display);font-weight:900;font-size:clamp(84px,13vw,160px);line-height:.9}
-.rate .stars{display:flex;gap:6px;margin-bottom:10px}
-.rate .stars svg{width:34px;height:34px}
-.rate p{font-size:20px;opacity:.85}
-.rate .btn{background:var(--bg);color:var(--ink)}
-.hours{list-style:none;padding:0;margin:0 0 14px}
-.hours li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px dashed var(--rule);font-size:15px}
-.hours li.now{font-weight:700}
-.hours li.now span:first-child::after{content:" •";color:var(--a1)}
+.spin{position:absolute;right:5vw;bottom:70px;z-index:2;width:150px;height:150px}
+.spin svg{width:100%;height:100%;animation:rot 22s linear infinite}
+.spin text{font-family:var(--body);font-weight:700;font-size:13.5px;letter-spacing:3px;fill:#fff;text-transform:uppercase}
+.spin .core{position:absolute;inset:38px;border-radius:50%;background:var(--a1);color:var(--on1,#ffffff);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:30px;text-decoration:none}
+/* marquee */
+.mq{background:var(--a1);color:var(--on1,#ffffff);overflow:hidden;padding:18px 0;transform:rotate(-1.2deg) scale(1.03);margin-top:-22px;position:relative;z-index:3;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.mq div{display:flex;gap:44px;width:max-content;animation:slide 30s linear infinite;font-family:var(--display);font-weight:700;font-size:clamp(22px,2.6vw,34px);white-space:nowrap}
+.mq span::after{content:"✦";margin-left:44px;opacity:.7}
+/* sections */
+section{padding:110px 0}
+.eyebrowless{}
+h2{font-family:var(--display);font-weight:900;font-size:clamp(38px,5.6vw,76px);line-height:.98;letter-spacing:-1px;margin-bottom:14px}
+.sub{color:var(--mute);font-size:18px;max-width:56ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-block:1px solid var(--rule);margin-top:0}
+.stat{padding:44px 26px;border-right:1px solid var(--rule)}.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--a1t,#1F7AB8)}
+.stat span{color:var(--mute);font-weight:600}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;margin-top:48px}
+.frame{position:sticky;top:96px}
+.frame .ph{border-radius:26px;overflow:hidden;aspect-ratio:9/11;position:relative;z-index:1}
+.frame .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.frame:hover .ph img{transform:scale(1.06)}
+.frame::before{content:"";position:absolute;inset:26px -22px -22px 26px;border:3px solid var(--a1);border-radius:26px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;border:2px solid var(--rule);background:none;color:var(--ink);cursor:pointer;transition:all .2s}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.items{min-height:230px}
+.item{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:clamp(19px,2vw,24px);font-weight:600;animation:up .45s both}
+.item:nth-child(2){animation-delay:.06s}.item:nth-child(3){animation-delay:.12s}
+.item i{flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-6px)}
+.item em{font-style:normal;font-family:var(--display);color:var(--a1t,#1F7AB8)}
+.note{color:var(--mute);font-size:14.5px;margin-top:18px}
+.cards{display:grid;gap:14px}
+.sv{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:20px 22px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.sv:hover{transform:translateX(8px);border-color:var(--a1);box-shadow:0 14px 34px rgba(0,0,0,.1)}
+.sv .ic{width:64px;height:64px;border-radius:16px;background:var(--a1);color:var(--on1,#ffffff);display:grid;place-items:center}
+.sv .ic svg{width:32px;height:32px}
+.sv b{font-size:20px;display:block}.sv p{color:var(--mute);font-size:15px}
+.sv em{font-style:normal;font-family:var(--display);font-weight:700;color:var(--a1t,#1F7AB8);font-size:18px;white-space:nowrap}
+.dark{background:var(--dark);color:var(--light)}
+.dark .sub{color:rgba(247,244,238,.7)}
+.grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:44px}
+.grid figure{border-radius:22px;overflow:hidden;position:relative}
+.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:2/4}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s}
+.grid figure:hover img{transform:scale(1.08)}
+.rev{background:var(--a1);color:var(--on1,#ffffff);padding:70px 0;position:relative;overflow:hidden}
+.rev::before{content:"★";position:absolute;right:-40px;top:-120px;font-size:520px;line-height:1;opacity:.1;animation:rot 60s linear infinite}
+.revin{display:flex;align-items:center;gap:30px;flex-wrap:wrap;position:relative}
+.rev .big{font-family:var(--display);font-weight:900;font-size:clamp(84px,13vw,170px);line-height:.85}
+.stars{font-size:34px;letter-spacing:5px}
+.stars span{display:inline-block;opacity:0;transform:scale(0) rotate(-90deg)}
+.in .stars span{animation:star .45s cubic-bezier(.3,1.6,.5,1) forwards}
+.in .stars span:nth-child(2){animation-delay:.1s}.in .stars span:nth-child(3){animation-delay:.2s}.in .stars span:nth-child(4){animation-delay:.3s}.in .stars span:nth-child(5){animation-delay:.4s}
+.rev p{font-size:19px;font-weight:600}
+.revbtns{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.rev .btn{background:var(--dark);color:#fff}.rev .btn.w{background:#fff;color:#111}
+.find{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;margin-top:44px;align-items:stretch}
+.mapbox{position:relative;min-height:440px;border-radius:26px;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;padding:20px;font-weight:700;color:var(--ink);
+ background:linear-gradient(115deg,transparent 46%,#fff 46% 50%,transparent 50%),linear-gradient(25deg,transparent 60%,#fff 60% 63%,transparent 63%),repeating-linear-gradient(0deg,transparent 0 86px,#fff 86px 96px),repeating-linear-gradient(90deg,transparent 0 120px,#fff 120px 132px),#E4DED2}
+.mapbox{color:#111}.mapbox .btn.line{color:#111;box-shadow:inset 0 0 0 2px #111}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.info{background:var(--card);border:1px solid var(--rule);border-radius:26px;padding:30px}
+.info p{margin-bottom:12px}.info a.tel{color:var(--a1t,#1F7AB8);font-weight:800;font-size:22px;text-decoration:none}
+.hours{list-style:none;padding:0;margin:0 0 18px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.hours li.now{font-weight:800;color:var(--a1t,#1F7AB8)}
+.end{text-align:center;padding:120px 0 110px}
+.end h2{font-size:clamp(46px,9vw,130px)}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;text-align:left}
+.way{display:block;text-decoration:none;border:1px solid rgba(247,244,238,.25);border-radius:22px;padding:28px;transition:background .25s,transform .25s,color .25s}
+.way:hover{background:var(--a1);color:var(--on1,#ffffff);transform:translateY(-6px)}
+.way b{display:block;font-family:var(--display);font-size:28px;line-height:1.1;margin-bottom:6px}.way span{opacity:.75}
+footer{background:var(--dark);color:rgba(247,244,238,.6);border-top:1px solid rgba(247,244,238,.14);padding:22px 0 28px;font-size:14px}
 .mbar{display:none}
-@media(prefers-reduced-motion:reduce){.illus::after,.ticker div{animation:none}}
-@media(max-width:800px){
- .menu{grid-template-columns:1fr}
- .chip{display:none}
- .status{font-size:14px}
- .rate .in{grid-template-columns:1fr;gap:18px;padding:0 18px}
- .rate{margin-top:56px;padding:44px 0}
- .ticker{font-size:18px;padding:12px 0}
- .strip{gap:12px}
- .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:18px;right:0;bottom:0;z-index:6;padding:10px 12px;background:var(--bg);border-top:1px solid var(--rule)}
- .mbar .btn{text-align:center;padding:13px 10px}
- body{padding-bottom:74px}
+/* motion */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+.hero .bg{animation:ken 20s ease-in-out infinite alternate}
+h1 .ln i{animation:lift .9s cubic-bezier(.2,.8,.2,1) both}h1 .l2 i{animation-delay:.12s}
+.pills,.lead,.cta{animation:up .8s .35s both}.cta{animation-delay:.5s}.spin{animation:up .8s .7s both}
+@keyframes ken{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+@keyframes lift{from{transform:translateY(110%)}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+@keyframes rot{to{transform:rotate(360deg)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(53,208,127,.6)}100%{box-shadow:0 0 0 12px rgba(53,208,127,0)}}
+@keyframes star{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.stars span{opacity:1;transform:none}}
+@media(max-width:860px){
+ .links{display:none}.navin{height:58px;gap:10px}.langs{margin-left:auto}.nav .btn{display:none}
+ .heroin{padding:120px 0 96px}.spin{width:104px;height:104px;right:16px;bottom:auto;top:92px}.spin .core{inset:26px;font-size:21px}.spin text{font-size:15px}
+ h1{font-size:clamp(40px,calc(21.0vw*.8),120px)}h1 .l2 i{-webkit-text-stroke-width:1.5px}
+ section{padding:70px 0}.split,.find{grid-template-columns:1fr;gap:34px}.frame{position:relative;top:0;margin-right:22px}
+ .stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--rule);padding:26px 6px}.stat:last-child{border-bottom:0}
+ .grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:1/3}
+ .ways{grid-template-columns:1fr}.revbtns{margin-left:0}.sv{grid-template-columns:52px 1fr}.sv em{display:none}.sv .ic{width:52px;height:52px}
+ .mapbox{min-height:320px}.end{padding:80px 0}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 12px;background:var(--dark)}
+ .mbar .btn{justify-content:center;padding:13px 10px}body{padding-bottom:72px}
 }
 </style>
 </head>
 <body>
-<div class="band" aria-hidden="true"></div>
 <div class="demo" data-u="demo"></div>
-<div class="wrap">
- <header class="top">
-  <div class="topleft"><div class="status" id="status"><i class="dot"></i><span id="statusText"></span></div><a class="chip map" href="#"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>4.8 · <span id="chipRev"></span></a></div>
-  <div class="langs" role="group" aria-label="Language" id="langs"></div>
- </header>
- <div class="hero">
-  <div class="hero-top"><h1><span>Dobi</span><span class="l2">Petshop</span></h1><div class="illus" aria-hidden="true"><svg viewBox="0 0 400 380"><ellipse cx="150" cy="200" rx="66" ry="54" fill="var(--a1)"/><ellipse cx="72" cy="128" rx="25" ry="33" transform="rotate(-22 72 128)" fill="var(--a1)"/><ellipse cx="124" cy="84" rx="25" ry="35" transform="rotate(-6 124 84)" fill="var(--a1)"/><ellipse cx="180" cy="84" rx="25" ry="35" transform="rotate(6 180 84)" fill="var(--a1)"/><ellipse cx="230" cy="128" rx="25" ry="33" transform="rotate(22 230 128)" fill="var(--a1)"/><g transform="rotate(-18 290 300)"><circle cx="232" cy="286" r="20" fill="var(--paper)"/><circle cx="232" cy="314" r="20" fill="var(--paper)"/><circle cx="348" cy="286" r="20" fill="var(--paper)"/><circle cx="348" cy="314" r="20" fill="var(--paper)"/><rect x="232" y="286" width="116" height="28" fill="var(--paper)"/><rect x="226" y="289" width="128" height="22" fill="var(--paper)" class="ns"/></g><circle cx="300" cy="110" r="13" fill="var(--a1)"/><circle cx="328" cy="98" r="13" fill="var(--a2)"/><circle cx="352" cy="112" r="13" fill="var(--a1)"/><path d="M268 122 L384 122 L368 180 L284 180 Z" fill="var(--a2)"/><circle cx="62" cy="312" r="36" fill="var(--a2)"/><path d="M36 290 Q62 312 40 338" fill="none"/><path d="M88 290 Q62 312 84 338" fill="none"/></svg></div></div>
-  <div class="hero-row">
-   <p class="lead" data-s="lead"></p>
-   <div class="cta"><a class="btn wa" href="#" data-s="cta"></a><a class="btn alt map" href="#" data-u="dir"></a></div>
+<nav class="nav" id="nav"><div class="wrap navin">
+ <a class="brand" href="#top">Dobi <b>Petshop</b></a>
+ <div class="links"><a href="#main" data-s="svH"></a><a href="#gallery" data-p="nav2"></a><a href="#reviews" data-p="nav3"></a><a href="#find" data-p="nav4"></a></div>
+ <div class="langs" role="group" aria-label="Language" id="langs"></div>
+ <a class="btn sm tel" href="#" data-u="call"></a>
+</div></nav>
+<header class="hero" id="top">
+ <img class="bg" src="https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?w=1800&fit=crop&q=70&auto=format" alt="" fetchpriority="high">
+ <div class="heroin"><div class="wrap">
+  <div class="pills"><span class="pill" id="status"><i class="dot"></i><span id="statusText"></span></span><a class="pill map" href="#">★ 4.8 · 25 <span data-p="stReviews"></span></a></div>
+  <h1><span class="ln"><i>Dobi</i></span><span class="ln l2"><i>Petshop</i></span></h1>
+  <p class="lead" data-s="lead"></p>
+  <div class="cta"><a class="btn" href="#main" id="cta1"></a><a class="btn ghost tel" href="#" data-u="call"></a><a class="btn ghost map" href="#" data-u="dir"></a></div>
+ </div></div>
+ <div class="spin" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#c" textLength="508">DOBI PETSHOP ✦ TBILISI ✦ DOBI PETSHOP ✦ TBILISI ✦ </textPath></text></svg><a class="core map" href="#" tabindex="-1">4.8</a></div>
+</header>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<div class="wrap"><div class="stats">
+ <div class="stat rv"><b data-count="4.8" data-dec="1">4.8</b><span data-p="stRating"></span></div>
+ <div class="stat rv d1"><b data-count="25" data-dec="0">25</b><span data-p="stReviews"></span></div>
+ <div class="stat rv d2"><b id="stH"></b><span id="stHL"></span></div>
+</div></div>
+<section id="main"><div class="wrap">
+ <h2 class="rv" data-s="svH"></h2><p class="sub rv d1" id="mainSub"></p>
+ <div class="split">
+  <div class="frame rv"><div class="ph"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></div></div>
+  <div class="rv d1" id="mainBody"></div>
+ </div>
+</div></section>
+<section class="dark" id="gallery"><div class="wrap">
+ <h2 class="rv" data-p="gal"></h2><p class="sub rv d1" data-p="galNote"></p>
+ <div class="grid"><figure class="rv d0"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d1"><img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d2"><img src="https://images.unsplash.com/photo-1563460716037-460a3ad24ba9?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d0"><img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure></div>
+</div></section>
+<div class="rev" id="reviews"><div class="wrap revin rv">
+ <div class="big" data-count="4.8" data-dec="1">4.8</div>
+ <div><div class="stars" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p><b>25</b> <span data-p="stReviews"></span></p></div>
+ <div class="revbtns"><a class="btn map" href="#" data-x="revRead"></a><a class="btn w" id="revWrite" href="#" data-x="revWrite"></a></div>
+</div></div>
+<section id="find"><div class="wrap">
+ <h2 class="rv" data-x="find"></h2>
+ <div class="find">
+  <div class="mapbox rv"><p>Davit Aghmashenebeli Ave 46, Tbilisi</p><a class="btn line map" href="#" data-x="openMap"></a><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Dobi+Petshop%2C+Davit+Aghmashenebeli+Ave+46%2C+Tbilisi&z=16&output=embed"></iframe></div>
+  <div class="info rv d1">
+   <p><b data-u="cA"></b><br>Davit Aghmashenebeli Ave 46, Tbilisi</p>
+   <p><b data-u="cP"></b><br><a class="tel" href="#">+995 555 98 17 89</a></p>
+   <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul>
+   <a class="btn map" href="#" data-u="dir"></a>
   </div>
  </div>
- <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
- <div class="strip">
-  <div><b id="hoursBig"></b><span id="hoursSub"></span></div>
-  <div><b>Aghmashenebeli 46</b><span>Tbilisi</span></div>
-  <div><b>4.8 / 5</b><span><a class="map" href="#" id="rev"></a></span></div>
+</div></section>
+<section class="dark end"><div class="wrap">
+ <h2 class="rv" id="endH"></h2>
+ <div class="ways">
+  <a class="way tel rv" href="#"><b data-x="wCall"></b><span>+995 555 98 17 89</span></a>
+  <a class="way wa rv d1" href="#"><b data-x="wWa"></b><span>WhatsApp</span></a>
+  <a class="way map rv d2" href="#"><b data-x="wCome"></b><span>Aghmashenebeli 46</span></a>
  </div>
- <section><h2 data-s="svH"></h2><p class="sub" data-s="svL"></p><ul class="menu" id="menu"></ul></section>
- <div class="rate"><div class="in">
-  <div class="num">4.8</div>
-  <div><div class="stars" id="stars"></div><p><span data-u="rate"></span>, <span id="rateRev"></span></p></div>
-  <a class="btn map" href="#" data-u="revBtn"></a>
- </div></div>
- <section><div class="two">
-  <div><h2 data-s="bH"></h2><p class="sub" data-s="bL"></p>
-   <div class="card">
-    <p><b data-u="cA"></b><br>Davit Aghmashenebeli Ave 46, Tbilisi</p>
-    <p><b data-u="cP"></b><br><a class="tel" href="#">+995 555 98 17 89</a></p>
-    <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul><span id="hoursLine" hidden></span>
-    <a class="map" href="#" data-u="dir"></a>
-   </div></div>
-  <form class="card" id="f"></form>
- </div></section>
- <div class="mbar"><a class="btn wa" href="#">WhatsApp</a><a class="btn alt tel" href="#" data-u="call"></a></div>
- <footer>© <span id="y"></span> Dobi Petshop, Tbilisi</footer>
-</div>
+</div></section>
+<footer><div class="wrap">© <span id="y"></span> Dobi Petshop, Tbilisi</div></footer>
+<div class="mbar"><a class="btn tel" href="#" data-u="call"></a><a class="btn ghost wa" href="#">WhatsApp</a></div>
 <script>
-const ICONS=["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,112a96,96,0,0,1-56,87.3V208a8,8,0,0,1-8,8H96a8,8,0,0,1-8-8v-8.7A96,96,0,0,1,32,112Z\" opacity=\"0.2\"/><path d=\"M224,104h-8.37a88,88,0,0,0-175.26,0H32a8,8,0,0,0-8,8,104.35,104.35,0,0,0,56,92.28V208a16,16,0,0,0,16,16h64a16,16,0,0,0,16-16v-3.72A104.35,104.35,0,0,0,232,112,8,8,0,0,0,224,104ZM173.48,56.23q2.75,2.25,5.27,4.75a87.92,87.92,0,0,0-49.15,43H100.1A72.26,72.26,0,0,1,168,56C169.83,56,171.66,56.09,173.48,56.23Zm15.91,18.2A71.45,71.45,0,0,1,199.54,104H148.12A71.84,71.84,0,0,1,189.39,74.43ZM128,40a71.87,71.87,0,0,1,19,2.57A88.36,88.36,0,0,0,83.33,104H56.46A72.08,72.08,0,0,1,128,40Zm36.66,152A8,8,0,0,0,160,199.3V208H96v-8.7A8,8,0,0,0,91.34,192a88.29,88.29,0,0,1-51-72H215.63A88.29,88.29,0,0,1,164.66,192Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M225.09,102.44a28,28,0,0,1-35.92,5.3,8,8,0,0,0-10,1.07l-70.38,70.38a8,8,0,0,0-1.07,10,28,28,0,1,1-51.42,10.51,28,28,0,1,1,10.51-51.42,8,8,0,0,0,10-1.07l70.38-70.38a8,8,0,0,0,1.07-10,28,28,0,1,1,51.42-10.51,28,28,0,0,1,25.41,46.12Z\" opacity=\"0.2\"/><path d=\"M231.67,60.89a35.82,35.82,0,0,0-23.82-12.74,36,36,0,1,0-66.37,22.92.25.25,0,0,1,0,.08L71.17,141.51s0,0-.1,0a36,36,0,1,0-22.92,66.37,36,36,0,1,0,66.37-22.92.54.54,0,0,1,0-.08l70.35-70.36s0,0,.1,0a36,36,0,0,0,46.74-53.63ZM219.1,97.16a20,20,0,0,1-25.67,3.8,16,16,0,0,0-19.88,2.19l-70.4,70.4A16,16,0,0,0,101,193.43a20,20,0,1,1-36.75,7.5,8,8,0,0,0-7.91-9.24,8.5,8.5,0,0,0-1.23.1A20,20,0,1,1,62.57,155a16,16,0,0,0,19.88-2.19l70.4-70.4A16,16,0,0,0,155,62.57a20,20,0,1,1,36.75-7.5,8,8,0,0,0,9.14,9.14,20,20,0,0,1,18.17,33Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M60.12,60.09A95.74,95.74,0,0,1,127.83,32h0A95.94,95.94,0,0,1,32,127.75,95.64,95.64,0,0,1,60.12,60.09ZM32,127.92v-.17h0Zm124.28,28.26a95.54,95.54,0,0,0-28.11,67.65A96,96,0,0,0,224,128.08h0A95.79,95.79,0,0,0,156.28,156.18ZM128.17,224v-.17h0Z\" opacity=\"0.2\"/><path d=\"M201.57,54.46a104,104,0,1,0,0,147.08A103.4,103.4,0,0,0,201.57,54.46ZM65.75,65.77a87.63,87.63,0,0,1,53.66-25.31A87.31,87.31,0,0,1,94,94.06a87.42,87.42,0,0,1-53.62,25.35A87.58,87.58,0,0,1,65.75,65.77ZM40.33,135.48a103.29,103.29,0,0,0,65-30.11,103.24,103.24,0,0,0,30.13-65,87.78,87.78,0,0,1,80.18,80.14,104,104,0,0,0-95.16,95.1,87.78,87.78,0,0,1-80.18-80.14Zm149.92,54.75a87.69,87.69,0,0,1-53.66,25.31,88,88,0,0,1,79-78.95A87.58,87.58,0,0,1,190.25,190.23Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,144a80,80,0,0,1-160,0c0-72,80-128,80-128S208,72,208,144Z\" opacity=\"0.2\"/><path d=\"M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,72V200a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V72a8,8,0,0,1,8-8H216A8,8,0,0,1,224,72Z\" opacity=\"0.2\"/><path d=\"M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,200H40V72H216V200Zm-56-64a8,8,0,0,1-8,8H136v16a8,8,0,0,1-16,0V144H104a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,160,136Z\"/></svg>"];
-const BIZ={"phone": "995555981789", "phoneShow": "+995 555 98 17 89", "open": null, "close": null, "h24": true, "pid": "ChIJowauJwBzREAR0wutrgcI70o", "reviews": 25, "rating": 4.8, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=Dobi+Petshop+Tbilisi&query_place_id=ChIJowauJwBzREAR0wutrgcI70o"}, UI={"ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}, "en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}}, S={"form": "order", "tr": {"lead": "Mama, ödül, oyuncak ve bakım ürünleri tek adreste. Aradığınız ürün var mı diye yazın, hemen bakalım.", "cta": "WhatsApp'tan sor", "svH": "Neler var", "svL": "Marka ve fiyat için WhatsApp'tan yazın.", "bH": "Ürün sor ya da ayırt", "bL": "Ne aradığınızı yazın, mesajınız WhatsApp'ta hazır açılsın.", "pick": "Kategori", "sv": [["Kedi ve köpek maması", "Kuru ve yaş mama, özel diyet seçenekleri"], ["Ödül ve atıştırmalıklar", "Kedi ve köpekler için"], ["Oyuncak ve mama kapları", "Tırmalama, çiğneme, taşıma"], ["Bakım ve hijyen", "Kum, şampuan, tarak"], ["Sağlık ürünleri", "Vitamin ve bakım ürünleri"]]}, "en": {"lead": "Food, treats, toys and care products in one place. Message us to check if we have what you need.", "cta": "Ask on WhatsApp", "svH": "What we stock", "svL": "Message us on WhatsApp for brands and prices.", "bH": "Ask about a product", "bL": "Tell us what you are looking for and your message opens in WhatsApp, ready to send.", "pick": "Category", "sv": [["Cat and dog food", "Dry and wet food, special diets"], ["Treats and snacks", "For cats and dogs"], ["Toys and bowls", "Scratching, chewing, carrying"], ["Care and hygiene", "Litter, shampoo, brushes"], ["Health products", "Vitamins and care products"]]}, "ru": {"lead": "Корм, лакомства, игрушки и товары для ухода в одном месте. Напишите, и мы проверим наличие.", "cta": "Спросить в WhatsApp", "svH": "Что у нас есть", "svL": "Бренды и цены уточняйте в WhatsApp.", "bH": "Спросить о товаре", "bL": "Напишите, что вы ищете, и готовое сообщение откроется в WhatsApp.", "pick": "Категория", "sv": [["Корм для кошек и собак", "Сухой и влажный корм, диетические линейки"], ["Лакомства", "Для кошек и собак"], ["Игрушки и миски", "Когтеточки, жевательные игрушки, переноски"], ["Уход и гигиена", "Наполнитель, шампуни, расчёски"], ["Товары для здоровья", "Витамины и средства ухода"]]}, "ka": {"lead": "საკვები, სასუსნავი, სათამაშოები და მოვლის საშუალებები ერთ ადგილას. მოგვწერეთ და შეგიმოწმებთ, გვაქვს თუ არა.", "cta": "გვკითხეთ WhatsApp-ზე", "svH": "რა გვაქვს", "svL": "ბრენდებისა და ფასებისთვის მოგვწერეთ WhatsApp-ზე.", "bH": "იკითხეთ პროდუქტზე", "bL": "დაწერეთ, რას ეძებთ და შეტყობინება WhatsApp-ში მზად გაიხსნება.", "pick": "კატეგორია", "sv": [["კატისა და ძაღლის საკვები", "მშრალი და სველი საკვები, სპეციალური დიეტა"], ["სასუსნავები", "კატებისა და ძაღლებისთვის"], ["სათამაშოები და ჯამები", "საფხაჭნი, საღეჭი, გადასატანი"], ["მოვლა და ჰიგიენა", "ქვიშა, შამპუნი, სავარცხელი"], ["ჯანმრთელობის პროდუქტები", "ვიტამინები და მოვლის საშუალებები"]]}}, ORDER=["ka", "en", "ru", "tr"];
+const BIZ={"phone": "995555981789", "phoneShow": "+995 555 98 17 89", "open": null, "close": null, "h24": true, "pid": "ChIJowauJwBzREAR0wutrgcI70o", "reviews": 25, "rating": 4.8, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=Dobi+Petshop+Tbilisi&query_place_id=ChIJowauJwBzREAR0wutrgcI70o"}, UI={"ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}, "en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}}, S={"form": "order", "tr": {"lead": "Mama, ödül, oyuncak ve bakım ürünleri tek adreste. Aradığınız ürün var mı diye yazın, hemen bakalım.", "cta": "WhatsApp'tan sor", "svH": "Neler var", "svL": "Marka ve fiyat için WhatsApp'tan yazın.", "bH": "Ürün sor ya da ayırt", "bL": "Ne aradığınızı yazın, mesajınız WhatsApp'ta hazır açılsın.", "pick": "Kategori", "sv": [["Kedi ve köpek maması", "Kuru ve yaş mama, özel diyet seçenekleri"], ["Ödül ve atıştırmalıklar", "Kedi ve köpekler için"], ["Oyuncak ve mama kapları", "Tırmalama, çiğneme, taşıma"], ["Bakım ve hijyen", "Kum, şampuan, tarak"], ["Sağlık ürünleri", "Vitamin ve bakım ürünleri"]]}, "en": {"lead": "Food, treats, toys and care products in one place. Message us to check if we have what you need.", "cta": "Ask on WhatsApp", "svH": "What we stock", "svL": "Message us on WhatsApp for brands and prices.", "bH": "Ask about a product", "bL": "Tell us what you are looking for and your message opens in WhatsApp, ready to send.", "pick": "Category", "sv": [["Cat and dog food", "Dry and wet food, special diets"], ["Treats and snacks", "For cats and dogs"], ["Toys and bowls", "Scratching, chewing, carrying"], ["Care and hygiene", "Litter, shampoo, brushes"], ["Health products", "Vitamins and care products"]]}, "ru": {"lead": "Корм, лакомства, игрушки и товары для ухода в одном месте. Напишите, и мы проверим наличие.", "cta": "Спросить в WhatsApp", "svH": "Что у нас есть", "svL": "Бренды и цены уточняйте в WhatsApp.", "bH": "Спросить о товаре", "bL": "Напишите, что вы ищете, и готовое сообщение откроется в WhatsApp.", "pick": "Категория", "sv": [["Корм для кошек и собак", "Сухой и влажный корм, диетические линейки"], ["Лакомства", "Для кошек и собак"], ["Игрушки и миски", "Когтеточки, жевательные игрушки, переноски"], ["Уход и гигиена", "Наполнитель, шампуни, расчёски"], ["Товары для здоровья", "Витамины и средства ухода"]]}, "ka": {"lead": "საკვები, სასუსნავი, სათამაშოები და მოვლის საშუალებები ერთ ადგილას. მოგვწერეთ და შეგიმოწმებთ, გვაქვს თუ არა.", "cta": "გვკითხეთ WhatsApp-ზე", "svH": "რა გვაქვს", "svL": "ბრენდებისა და ფასებისთვის მოგვწერეთ WhatsApp-ზე.", "bH": "იკითხეთ პროდუქტზე", "bL": "დაწერეთ, რას ეძებთ და შეტყობინება WhatsApp-ში მზად გაიხსნება.", "pick": "კატეგორია", "sv": [["კატისა და ძაღლის საკვები", "მშრალი და სველი საკვები, სპეციალური დიეტა"], ["სასუსნავები", "კატებისა და ძაღლებისთვის"], ["სათამაშოები და ჯამები", "საფხაჭნი, საღეჭი, გადასატანი"], ["მოვლა და ჰიგიენა", "ქვიშა, შამპუნი, სავარცხელი"], ["ჯანმრთელობის პროდუქტები", "ვიტამინები და მოვლის საშუალებები"]]}}, ORDER=["ka", "en", "ru", "tr"], MENU={}, NOTE={"ka": "სია მაგალითია, მომსახურებასა და ფასებს თქვენ ადგენთ.", "en": "The list is an example, you decide the services and prices.", "ru": "Список приведён для примера, услуги и цены задаёте вы.", "tr": "Liste örnektir; hizmetleri ve fiyatları siz belirlersiniz."}, FX={"ka": {"openMap": "რუკაზე გახსნა", "seeMenu": "მენიუს ნახვა", "find": "როგორ მოგვაგნოთ", "revN": "შეფასება Google-ზე", "revRead": "შეფასებების ნახვა", "revWrite": "შეფასების დაწერა", "waysOrder": "შესაკვეთად", "waysTable": "მაგიდის დასაჯავშნად", "wCall": "დაგვირეკეთ", "wWa": "მოგვწერეთ", "wCome": "გვეწვიეთ", "deliv": "აქ დაემატება თქვენი Wolt, Glovo და Bolt Food ბმულები."}, "en": {"openMap": "Open in Maps", "seeMenu": "See the menu", "find": "Find us", "revN": "reviews on Google", "revRead": "Read reviews", "revWrite": "Write a review", "waysOrder": "To order", "waysTable": "To reserve a table", "wCall": "Call us", "wWa": "Message us", "wCome": "Drop by", "deliv": "Your Wolt, Glovo and Bolt Food links go here."}, "ru": {"openMap": "Открыть на карте", "seeMenu": "Смотреть меню", "find": "Как нас найти", "revN": "отзывов в Google", "revRead": "Читать отзывы", "revWrite": "Оставить отзыв", "waysOrder": "Чтобы заказать", "waysTable": "Чтобы забронировать стол", "wCall": "Позвоните", "wWa": "Напишите", "wCome": "Заходите", "deliv": "Сюда добавим ваши ссылки на Wolt, Glovo и Bolt Food."}, "tr": {"openMap": "Haritada aç", "seeMenu": "Menüyü gör", "find": "Bizi bulun", "revN": "Google yorumu", "revRead": "Yorumları oku", "revWrite": "Yorum yaz", "waysOrder": "Sipariş vermek için", "waysTable": "Masa ayırtmak için", "wCall": "Arayın", "wWa": "Yazın", "wCome": "Uğrayın", "deliv": "Wolt, Glovo ve Bolt Food linkleriniz buraya eklenir."}}, PX={"ka": {"svNote": "სია მაგალითია, მომსახურებასა და ფასებს თქვენ ადგენთ.", "stRating": "Google რეიტინგი", "stReviews": "შეფასება Google-ზე", "stHours": "სამუშაო საათები", "stOpen": "კვირაში 7 დღე", "gal": "გალერეა", "galNote": "ფოტოები მაგალითია. ნამდვილ საიტზე თქვენი ფოტოები იქნება.", "contact": "დაგვიკავშირდით", "book": "მოგვწერეთ WhatsApp-ზე", "scroll": "ჩამოსქროლეთ", "nav2": "გალერეა", "nav3": "შეფასებები", "nav4": "კონტაქტი"}, "en": {"svNote": "The list is an example, you decide the services and prices.", "stRating": "Google rating", "stReviews": "Google reviews", "stHours": "Opening hours", "stOpen": "7 days a week", "gal": "Gallery", "galNote": "Sample photos. The real site uses your own.", "contact": "Get in touch", "book": "Message on WhatsApp", "scroll": "Scroll down", "nav2": "Gallery", "nav3": "Reviews", "nav4": "Contact"}, "ru": {"svNote": "Список приведён для примера, услуги и цены задаёте вы.", "stRating": "Рейтинг в Google", "stReviews": "отзывов в Google", "stHours": "Часы работы", "stOpen": "7 дней в неделю", "gal": "Галерея", "galNote": "Фото для примера. На настоящем сайте будут ваши.", "contact": "Свяжитесь с нами", "book": "Написать в WhatsApp", "scroll": "Листайте вниз", "nav2": "Галерея", "nav3": "Отзывы", "nav4": "Контакты"}, "tr": {"svNote": "Liste örnektir; hizmetleri ve fiyatları siz belirlersiniz.", "stRating": "Google puanı", "stReviews": "Google yorumu", "stHours": "Çalışma saatleri", "stOpen": "Haftanın 7 günü", "gal": "Galeri", "galNote": "Fotoğraflar örnektir. Asıl sitede sizin fotoğraflarınız yer alır.", "contact": "Bize ulaşın", "book": "WhatsApp'tan yazın", "scroll": "Aşağı kaydır", "nav2": "Galeri", "nav3": "Yorumlar", "nav4": "İletişim"}}, ICONS=["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,112a96,96,0,0,1-56,87.3V208a8,8,0,0,1-8,8H96a8,8,0,0,1-8-8v-8.7A96,96,0,0,1,32,112Z\" opacity=\"0.2\"/><path d=\"M224,104h-8.37a88,88,0,0,0-175.26,0H32a8,8,0,0,0-8,8,104.35,104.35,0,0,0,56,92.28V208a16,16,0,0,0,16,16h64a16,16,0,0,0,16-16v-3.72A104.35,104.35,0,0,0,232,112,8,8,0,0,0,224,104ZM173.48,56.23q2.75,2.25,5.27,4.75a87.92,87.92,0,0,0-49.15,43H100.1A72.26,72.26,0,0,1,168,56C169.83,56,171.66,56.09,173.48,56.23Zm15.91,18.2A71.45,71.45,0,0,1,199.54,104H148.12A71.84,71.84,0,0,1,189.39,74.43ZM128,40a71.87,71.87,0,0,1,19,2.57A88.36,88.36,0,0,0,83.33,104H56.46A72.08,72.08,0,0,1,128,40Zm36.66,152A8,8,0,0,0,160,199.3V208H96v-8.7A8,8,0,0,0,91.34,192a88.29,88.29,0,0,1-51-72H215.63A88.29,88.29,0,0,1,164.66,192Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M225.09,102.44a28,28,0,0,1-35.92,5.3,8,8,0,0,0-10,1.07l-70.38,70.38a8,8,0,0,0-1.07,10,28,28,0,1,1-51.42,10.51,28,28,0,1,1,10.51-51.42,8,8,0,0,0,10-1.07l70.38-70.38a8,8,0,0,0,1.07-10,28,28,0,1,1,51.42-10.51,28,28,0,0,1,25.41,46.12Z\" opacity=\"0.2\"/><path d=\"M231.67,60.89a35.82,35.82,0,0,0-23.82-12.74,36,36,0,1,0-66.37,22.92.25.25,0,0,1,0,.08L71.17,141.51s0,0-.1,0a36,36,0,1,0-22.92,66.37,36,36,0,1,0,66.37-22.92.54.54,0,0,1,0-.08l70.35-70.36s0,0,.1,0a36,36,0,0,0,46.74-53.63ZM219.1,97.16a20,20,0,0,1-25.67,3.8,16,16,0,0,0-19.88,2.19l-70.4,70.4A16,16,0,0,0,101,193.43a20,20,0,1,1-36.75,7.5,8,8,0,0,0-7.91-9.24,8.5,8.5,0,0,0-1.23.1A20,20,0,1,1,62.57,155a16,16,0,0,0,19.88-2.19l70.4-70.4A16,16,0,0,0,155,62.57a20,20,0,1,1,36.75-7.5,8,8,0,0,0,9.14,9.14,20,20,0,0,1,18.17,33Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M60.12,60.09A95.74,95.74,0,0,1,127.83,32h0A95.94,95.94,0,0,1,32,127.75,95.64,95.64,0,0,1,60.12,60.09ZM32,127.92v-.17h0Zm124.28,28.26a95.54,95.54,0,0,0-28.11,67.65A96,96,0,0,0,224,128.08h0A95.79,95.79,0,0,0,156.28,156.18ZM128.17,224v-.17h0Z\" opacity=\"0.2\"/><path d=\"M201.57,54.46a104,104,0,1,0,0,147.08A103.4,103.4,0,0,0,201.57,54.46ZM65.75,65.77a87.63,87.63,0,0,1,53.66-25.31A87.31,87.31,0,0,1,94,94.06a87.42,87.42,0,0,1-53.62,25.35A87.58,87.58,0,0,1,65.75,65.77ZM40.33,135.48a103.29,103.29,0,0,0,65-30.11,103.24,103.24,0,0,0,30.13-65,87.78,87.78,0,0,1,80.18,80.14,104,104,0,0,0-95.16,95.1,87.78,87.78,0,0,1-80.18-80.14Zm149.92,54.75a87.69,87.69,0,0,1-53.66,25.31,88,88,0,0,1,79-78.95A87.58,87.58,0,0,1,190.25,190.23Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,144a80,80,0,0,1-160,0c0-72,80-128,80-128S208,72,208,144Z\" opacity=\"0.2\"/><path d=\"M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,72V200a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V72a8,8,0,0,1,8-8H216A8,8,0,0,1,224,72Z\" opacity=\"0.2\"/><path d=\"M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,200H40V72H216V200Zm-56-64a8,8,0,0,1-8,8H136v16a8,8,0,0,1-16,0V144H104a8,8,0,0,1,0-16h16V112a8,8,0,0,1,16,0v16h16A8,8,0,0,1,160,136Z\"/></svg>"], KIND="service";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const wa=m=>"https://wa.me/"+BIZ.phone+"?text="+encodeURIComponent(m);
 const hm=x=>{const h=Math.floor(x)%24,m=Math.round((x-Math.floor(x))*60);return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")};
-let lang=ORDER[0];
-function go(u){const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove()}
+let lang=ORDER[0],tab=0;
+function items(){const c=MENU[lang][tab];$("#items").innerHTML=c[1].map(n=>`<div class="item"><span>${n}</span><i></i><em>₾ ··</em></div>`).join("")}
 function render(l){
- lang=l;const u=UI[l],s=S[l];document.documentElement.lang=l;
+ lang=l;const u=UI[l],s=S[l],x=FX[l],p=PX[l];document.documentElement.lang=l;
  $$("[data-u]").forEach(e=>e.textContent=u[e.dataset.u]);
  $$("[data-s]").forEach(e=>e.textContent=s[e.dataset.s]);
+ $$("[data-x]").forEach(e=>e.textContent=x[e.dataset.x]);
+ $$("[data-p]").forEach(e=>e.textContent=p[e.dataset.p]);
  $$("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
- $("#menu").innerHTML=s.sv.map((x,i)=>`<li><i class="ic">${ICONS[i]||""}</i><b>${x[0]}<small>${x[1]}</small></b><span class="p">${BIZ.prices&&BIZ.prices[i]?BIZ.prices[i]:u.ask}</span></li>`).join("");
- $("#rev").textContent=u.rev.replace("{n}",BIZ.reviews);
- $("#chipRev").textContent=u.rev.replace("{n}",BIZ.reviews);$("#rateRev").textContent=u.rev.replace("{n}",BIZ.reviews);
- const one=s.sv.map(x=>`<span>${x[0]}</span><i>✦</i>`).join("");$("#tick").innerHTML=one+one+one+one;
- const full=Math.round(BIZ.rating);$("#stars").innerHTML=Array.from({length:5},(_,i)=>`<svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="${i<full?"currentColor":"none"}" stroke="currentColor" stroke-width="1.5"/></svg>`).join("");
- {const fmt=new Intl.DateTimeFormat(l,{weekday:"long",timeZone:"UTC"});const today=new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Asia/Tbilisi"}).format(new Date());const keys=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
-  const val=BIZ.h24?"24/7":(BIZ.open==null?"–":hm(BIZ.open)+" – "+hm(BIZ.close));
-  $("#hoursList").innerHTML=keys.map((k,i)=>{const d=fmt.format(new Date(Date.UTC(2024,0,1+i)));return `<li class="${k===today?"now":""}"><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span><span>${val}</span></li>`}).join("")}
+ const span=BIZ.h24?"24/7":(BIZ.open==null?"":hm(BIZ.open)+" – "+hm(BIZ.close));
+ $("#stH").textContent=span||"7/7";$("#stHL").textContent=span?p.stHours:p.stOpen;
+ let names;
+ if(KIND==="food"){
+  $("#cta1").textContent=x.seeMenu;$("#mainSub").textContent=NOTE[l];
+  $("#mainBody").innerHTML=`<div class="tabs" role="tablist">${MENU[l].map((c,i)=>`<button role="tab" aria-selected="${i===tab}" data-i="${i}">${c[0]}</button>`).join("")}</div><div class="items" id="items"></div>`;
+  items();$$(".tabs button").forEach(b=>b.addEventListener("click",()=>{tab=+b.dataset.i;$$(".tabs button").forEach(o=>o.setAttribute("aria-selected",o===b));items()}));
+  names=MENU[l].flatMap(c=>c[1]);$("#endH").textContent=S.form==="order"?x.waysOrder:x.waysTable;
+ }else{
+  $("#cta1").textContent=s.svH;$("#mainSub").textContent=s.svL;
+  $("#mainBody").innerHTML=`<div class="cards">${s.sv.map((v,i)=>`<div class="sv"><div class="ic">${ICONS[i%ICONS.length]}</div><div><b>${v[0]}</b><p>${v[1]}</p></div><em>${BIZ.prices&&BIZ.prices[i]?BIZ.prices[i]:"₾ ··"}</em></div>`).join("")}</div><p class="note">${NOTE[l]}</p>`;
+  names=s.sv.map(v=>v[0]);$("#endH").textContent=p.contact;
+ }
+ const m=names.map(n=>`<span>${n}</span>`).join("");$("#mq").innerHTML=m+m+m+m;
  $$(".wa").forEach(a=>{a.href=wa(u.hi);a.target="_blank";a.rel="noopener"});
- // hours + live status
- const st=$("#status");
- if(BIZ.h24){$("#hoursBig").textContent="24/7";$("#hoursSub").textContent=u.h24;$("#hoursLine").textContent=u.h24;st.className="status open";$("#statusText").textContent=u.open}
- else if(BIZ.open==null){$("#hoursBig").textContent=BIZ.phoneShow;$("#hoursSub").textContent=u.hask;$("#hoursLine").textContent=u.hask;st.style.visibility="hidden"}
- else{const span=hm(BIZ.open)+" – "+hm(BIZ.close);$("#hoursBig").textContent=span;$("#hoursSub").textContent=u.every;$("#hoursLine").textContent=span+", "+u.every;
-  const p=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
-  const now=(+p[0])+(+p[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
-  st.className="status "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
- // form
- const opts=s.sv.map(x=>`<option>${x[0]}</option>`).join("");
- const times=()=>{if(BIZ.open==null||BIZ.h24)return Array.from({length:13},(_,i)=>`<option>${9+i}:00</option>`).join("");
-  return Array.from({length:Math.max(1,Math.floor(Math.min(BIZ.close,24)-BIZ.open))},(_,i)=>`<option>${hm(BIZ.open+i)}</option>`).join("")};
- let h="";
- if(S.form==="booking")h=`<label>${s.pick}<select id="fa">${opts}</select></label><div class="row"><label>${u.day}<input type="date" id="fb" required></label><label>${u.time}<select id="fc">${times()}</select></label></div>`;
- if(S.form==="order")h=`<label>${s.pick}<select id="fa">${opts}</select></label><label>${u.note}<textarea id="fb" rows="3" required></textarea></label>`;
- if(S.form==="table")h=`<div class="row"><label>${u.day}<input type="date" id="fa" required></label><label>${u.time}<select id="fb">${times()}</select></label></div><label>${u.ppl}<select id="fc"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8+</option></select></label>`;
- $("#f").innerHTML=h+`<label>${u.name}<input id="fn" required autocomplete="name"></label><button class="btn">${u.send}</button>`;
+ const sEl=$("#status");
+ if(BIZ.h24){sEl.className="pill open";$("#statusText").textContent=u.open+" · 24/7"}
+ else if(BIZ.open==null){sEl.style.display="none"}
+ else{const t=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
+  const now=(+t[0])+(+t[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
+  sEl.className="pill "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
+ {const fmt=new Intl.DateTimeFormat(l,{weekday:"long",timeZone:"UTC"});const today=new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Asia/Tbilisi"}).format(new Date());const keys=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  $("#hoursList").innerHTML=keys.map((k,i)=>{const d=fmt.format(new Date(Date.UTC(2024,0,1+i)));return `<li class="${k===today?"now":""}"><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span><span>${span||"–"}</span></li>`}).join("")}
 }
 $("#langs").innerHTML=ORDER.map(l=>`<button data-l="${l}">${UI[l].lang}</button>`).join("");
 $$("#langs button").forEach(b=>b.addEventListener("click",()=>render(b.dataset.l)));
 $$(".map").forEach(a=>{a.href=BIZ.map;a.target="_blank";a.rel="noopener"});
 $$(".tel").forEach(a=>a.href="tel:+"+BIZ.phone);
-$("#f").addEventListener("submit",e=>{e.preventDefault();const u=UI[lang],s=S[lang],v=id=>{const x=document.getElementById(id);return x?x.value:""};
- let m=u.m_hello+" "+v("fn")+".\n";
- if(S.form==="booking")m+=s.bH+": "+v("fa")+"\n"+u.day+": "+v("fb")+"\n"+u.time+": "+v("fc");
- if(S.form==="order")m+=s.pick+": "+v("fa")+"\n"+v("fb");
- if(S.form==="table")m+=s.bH+"\n"+u.day+": "+v("fa")+"\n"+u.time+": "+v("fb")+"\n"+u.ppl+": "+v("fc");
- go(wa(m))});
+{const w=$("#revWrite");w.href="https://search.google.com/local/writereview?placeid="+BIZ.pid;w.target="_blank";w.rel="noopener"}
 $("#y").textContent=new Date().getFullYear();
 const pref=(navigator.language||"").slice(0,2);render(ORDER.includes(pref)&&ORDER[0]!=="tr"?pref:ORDER[0]);
+// nav
+const nav=$("#nav"),dm=$(".demo");const onS=()=>{nav.classList.toggle("solid",scrollY>60);nav.style.top=Math.max(0,dm.offsetHeight-scrollY)+"px"};addEventListener("scroll",onS,{passive:true});onS();
+// reveal + counters
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function count(el){const to=parseFloat(el.dataset.count),dec=+el.dataset.dec;if(still||!isFinite(to))return;const t0=performance.now(),d=1400;
+ (function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(f);else el.textContent=dec?to.toFixed(dec):String(to)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-count]").forEach(count);if(e.target.matches("[data-count]"))count(e.target);io.unobserve(e.target)}}),{threshold:.15});
+$$(".rv").forEach(e=>io.observe(e));
 </script>
 </body>
 </html>
