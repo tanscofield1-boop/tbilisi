@@ -17,7 +17,8 @@
  --body:"Onest Variable","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;overflow-x:hidden}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;overflow-x:clip}
+html{overflow-x:clip}
 a{color:inherit}img{display:block;max-width:100%}
 :focus-visible{outline:3px solid var(--a1);outline-offset:3px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
@@ -72,6 +73,7 @@ h2{font-family:var(--display);font-weight:800;font-size:clamp(38px,5.6vw,76px);l
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-block:1px solid var(--rule);margin-top:0}
 .stat{padding:44px 26px;border-right:1px solid var(--rule)}.stat:last-child{border-right:0}
 .stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--a1t,#96681C)}
+.stat b.sm{font-size:clamp(30px,3.7vw,54px);line-height:1.56;white-space:nowrap}
 .stat span{color:var(--mute);font-weight:600}
 .split{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;margin-top:48px}
 .frame{position:sticky;top:96px}
@@ -237,7 +239,7 @@ function render(l){
  $$("[data-p]").forEach(e=>e.textContent=p[e.dataset.p]);
  $$("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
  const span=BIZ.h24?"24/7":(BIZ.open==null?"":hm(BIZ.open)+" – "+hm(BIZ.close));
- $("#stH").textContent=span||"7/7";$("#stHL").textContent=span?p.stHours:p.stOpen;
+ $("#stH").textContent=span||"7/7";$("#stH").classList.toggle("sm",span.length>5);$("#stHL").textContent=span?p.stHours:p.stOpen;
  let names;
  if(KIND==="food"){
   $("#cta1").textContent=x.seeMenu;$("#mainSub").textContent=NOTE[l];
