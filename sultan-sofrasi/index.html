@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sultan Sofrasi Restaurant | Tbilisi</title>
+<meta name="description" content="Sultan Sofrasi Restaurant, Davit Aghmashenebeli Ave 142, Tbilisi.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/playfair-display@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/700.css">
+<style>
+:root{--paper:#fff;--bg:#F1F6F0;--white:#fff;--solid:#14301F;--onsolid:#fff;--ink:#14301F;--mute:#53685A;--a1:#B8371A;--a2:#1E6B4F;--rule:#CFDDD0;
+ --display:"Playfair Display Variable","Noto Sans Georgian","Arial Narrow",sans-serif;
+ --body:"Onest Variable","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px}
+.demo{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 14px}
+/* shop-front awning */
+.awning{height:74px;background:repeating-linear-gradient(90deg,var(--a1) 0 54px,var(--paper) 54px 108px);position:relative;border-bottom:4px solid var(--ink)}
+.awning::after{content:"";position:absolute;left:0;right:0;top:100%;height:30px;background:radial-gradient(circle at 27px 0,var(--a1) 25px,transparent 26px) 0 0/108px 30px,radial-gradient(circle at 81px 0,var(--paper) 25px,transparent 26px) 0 0/108px 30px;filter:drop-shadow(0 4px 0 var(--ink))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:58px 0 0;flex-wrap:wrap}
+.status{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:700}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--mute)}
+.status.open .dot{background:#1E9E57;box-shadow:0 0 0 4px rgba(30,158,87,.2)}
+.status.closed .dot{background:#C3272B}
+.langs{display:flex;gap:2px;background:var(--white);border:1px solid var(--rule);border-radius:999px;padding:3px}
+.langs button{font:inherit;font-size:13px;font-weight:700;border:0;background:none;color:var(--mute);padding:5px 11px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--solid);color:var(--onsolid)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(250px,.75fr);gap:30px;align-items:center;padding:26px 0 50px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,calc(21.7vw*.82),calc(165px*.82));line-height:.95;letter-spacing:-1px}
+h1 span{display:block}h1 .l2{color:var(--a1)}
+.lead{font-size:20px;color:var(--mute);max-width:44ch;margin:22px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:800;text-decoration:none;display:inline-block;border:0;cursor:pointer;padding:16px 26px;border-radius:999px;background:var(--solid);color:var(--onsolid)}
+.btn:hover{filter:brightness(1.15)}
+.btn.alt{background:var(--white);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.plate{position:relative;aspect-ratio:1;border-radius:50%;background:var(--white);border:4px solid var(--ink);box-shadow:inset 0 0 0 16px var(--white),inset 0 0 0 19px var(--rule);display:grid;place-items:center;transform:rotate(-4deg)}
+.plate svg{width:74%;height:auto;overflow:visible}
+.plate svg *{stroke:var(--ink);stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
+.plate svg .ns{stroke:none}.plate svg .thin{stroke-width:4}
+.badge{position:absolute;right:-6px;bottom:6%;background:var(--a1);color:var(--paper);border:4px solid var(--ink);border-radius:50%;width:112px;height:112px;display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:700;line-height:1;transform:rotate(10deg);text-decoration:none}
+.badge b{font-size:34px;display:block}.badge small{font-family:var(--body);font-size:11px;font-weight:700}
+/* menu board */
+.board{background:var(--ink);color:var(--bg);margin:0 calc(50% - 50vw);padding:64px 0 70px}
+.board h2{color:var(--bg)}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(32px,5vw,56px);line-height:1.02;margin-bottom:8px}
+.note{opacity:.7;font-size:15px;margin-bottom:34px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:38px 64px}
+.cat h3{font-family:var(--display);font-size:26px;font-weight:700;color:var(--a1);margin-bottom:12px;}
+.board .cat h3{color:var(--bg);border-bottom:3px solid var(--a1);display:inline-block;padding-bottom:4px}
+.item{display:flex;align-items:baseline;gap:10px;padding:9px 0;font-size:19px}
+.item i{flex:1;border-bottom:2px dotted currentColor;opacity:.35;transform:translateY(-5px)}
+.item em{font-style:normal;font-family:var(--display);font-weight:600;opacity:.8}
+section{padding:76px 0 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px;counter-reset:s}
+.step{background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:26px;position:relative}
+.step::before{counter-increment:s;content:counter(s);font-family:var(--display);font-weight:700;font-size:26px;width:52px;height:52px;border-radius:50%;background:var(--a1);color:var(--paper);display:grid;place-items:center;margin-bottom:14px;border:3px solid var(--ink)}
+.step b{font-size:20px;display:block;margin-bottom:4px}.step p{color:var(--mute)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;padding-bottom:90px}
+.card{background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:28px}
+.card p{margin-bottom:10px}.card a{color:var(--a2);font-weight:700}
+.hours{list-style:none;padding:0;margin:0 0 14px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.hours li.now{font-weight:800}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700}
+select,input{font:inherit;padding:13px;border:1px solid var(--rule);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+footer{border-top:1px solid var(--rule);padding:20px 0 30px;font-size:14px;color:var(--mute)}
+.mbar{display:none}
+@media(max-width:820px){
+ .hero,.two,.cols,.steps{grid-template-columns:1fr}
+ .hero{gap:18px}.plate{max-width:250px;margin:0 auto;order:-1}
+ h1{font-size:min(165px,calc(21.7vw*.8));overflow-wrap:anywhere}
+ .badge{width:92px;height:92px}.badge b{font-size:27px}
+ .awning{height:54px}.top{padding-top:48px}
+ .cols{gap:26px}.board{padding:48px 0}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 12px;background:var(--bg);border-top:1px solid var(--rule)}
+ .mbar .btn{text-align:center;padding:13px 10px}body{padding-bottom:74px}
+}
+.find{padding-top:76px}.find .two{padding-bottom:0;margin-top:26px;grid-template-columns:1.15fr .85fr;align-items:stretch}
+.mapbox{position:relative;min-height:420px;border:2px solid var(--ink);border-radius:22px;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;padding:20px;font-weight:700;
+ background:linear-gradient(115deg,transparent 46%,var(--white) 46% 50%,transparent 50%),linear-gradient(25deg,transparent 60%,var(--white) 60% 63%,transparent 63%),repeating-linear-gradient(0deg,transparent 0 86px,var(--white) 86px 96px),repeating-linear-gradient(90deg,transparent 0 120px,var(--white) 120px 132px),var(--rule)}
+.mapbox p{background:var(--white);border:2px solid var(--ink);border-radius:999px;padding:6px 14px}
+.pin{width:44px;height:44px;border-radius:50% 50% 50% 0;background:var(--a1);border:3px solid var(--ink);transform:rotate(-45deg)}
+.find .card .btn{margin-top:6px;color:var(--onsolid)}
+.rev{background:var(--a1);color:var(--paper);margin:76px calc(50% - 50vw) 0;padding:46px 0;border-block:4px solid var(--ink)}
+.revin{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.rev .big{font-family:var(--display);font-weight:700;font-size:clamp(64px,10vw,120px);line-height:.9}
+.stars{font-size:30px;letter-spacing:4px}.rev p{font-size:18px}
+.revbtns{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.rev .btn{background:var(--ink);color:var(--bg)}.rev .btn.alt{background:var(--paper);color:#1a1a1a;box-shadow:none}
+.ways{padding-bottom:84px}
+.waygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.way{display:block;text-decoration:none;background:var(--white);border:2px solid var(--ink);border-radius:22px;padding:26px;box-shadow:6px 6px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.way:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+.way b{display:block;font-family:var(--display);font-size:26px;line-height:1.1;margin-bottom:6px}.way span{color:var(--mute)}
+.deliv{margin-top:18px;color:var(--mute);font-size:15px}
+@media(max-width:820px){.find .two,.waygrid{grid-template-columns:1fr}.mapbox{min-height:300px}.revbtns{margin-left:0}}
+@media(prefers-reduced-motion:reduce){.way{transition:none}}
+@media(prefers-reduced-motion:no-preference){
+ .awning{animation:drop .5s cubic-bezier(.2,.9,.3,1.15) both}
+ h1 span{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}h1 .l2{animation-delay:.08s}
+ .lead,.cta{animation:rise .5s .2s both}
+ .plate{animation:spinin .7s .1s cubic-bezier(.2,.8,.2,1) both}
+ .badge{animation:pop .35s .5s cubic-bezier(.3,1.6,.5,1) both}
+ .badge:hover{rotate:-8deg;transition:rotate .2s}
+}
+@keyframes drop{from{transform:translateY(-140%)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes spinin{from{opacity:0;transform:rotate(-50deg) scale(.7)}to{opacity:1;transform:rotate(-4deg)}}
+@keyframes pop{from{transform:rotate(10deg) scale(0)}to{transform:rotate(10deg) scale(1)}}
+</style>
+</head>
+<body>
+<div class="demo" data-u="demo"></div>
+<div class="awning" aria-hidden="true"></div>
+<div class="wrap">
+ <header class="top">
+  <div class="status" id="status"><i class="dot"></i><span id="statusText"></span></div>
+  <div class="langs" role="group" aria-label="Language" id="langs"></div>
+ </header>
+ <div class="hero">
+  <div>
+   <h1><span>Sultan</span><span class="l2">Sofrası</span></h1>
+   <p class="lead" data-s="lead"></p>
+   <div class="cta"><a class="btn" href="#menu" data-x="seeMenu"></a><a class="btn alt tel" href="#" data-u="call"></a><a class="btn alt map" href="#" data-u="dir"></a></div>
+  </div>
+  <div class="plate" aria-hidden="true"><svg viewBox="0 0 400 380"><path d="M40 330 L140 110" fill="none"/><circle cx="62" cy="282" r="21" fill="var(--a1)"/><circle cx="84" cy="234" r="21" fill="var(--a2)"/><circle cx="106" cy="186" r="21" fill="var(--a1)"/><ellipse cx="216" cy="306" rx="90" ry="17" fill="var(--a2)"/><path d="M178 152 C182 184 201 190 201 218 C201 244 178 254 176 292 L256 292 C254 254 231 244 231 218 C231 190 250 184 254 152 Z" fill="var(--a1)" class="ns"/><path d="M176 120 C176 180 201 190 201 218 C201 244 176 254 176 292 L256 292 C256 254 231 244 231 218 C231 190 256 180 256 120 Z" fill="none"/><path d="M200 96 q-13 -16 0 -32 q13 -16 0 -32" fill="none" class="thin"/><path d="M232 96 q-13 -16 0 -32 q13 -16 0 -32" fill="none" class="thin"/><path d="M330 150 C350 180 384 204 384 238 C384 266 356 278 330 278 C304 278 276 266 276 238 C276 204 310 180 330 150 Z" fill="var(--paper)"/><path d="M330 160 L308 226 M330 160 L330 234 M330 160 L352 226" fill="none" class="thin"/><path d="M340 50 Q343.6 66.4 360 70 Q343.6 73.6 340 90 Q336.4 73.6 320 70 Q336.4 66.4 340 50Z" fill="var(--a1)"/></svg><a class="badge map" href="#"><span><b>4.3</b><small>Google ★</small></span></a></div>
+ </div>
+ <div class="board" id="menu"><div class="wrap">
+  <h2 data-s="svH"></h2><p class="note" id="menuNote"></p>
+  <div class="cols" id="menuCols"></div>
+ </div></div>
+ <section class="find">
+  <h2 data-x="find"></h2>
+  <div class="two">
+   <div class="mapbox"><div class="pin" aria-hidden="true"></div><p>Davit Aghmashenebeli Ave 142, Tbilisi</p><a class="btn alt map" href="#" data-x="openMap"></a></div>
+   <div class="card">
+    <p><b data-u="cA"></b><br>Davit Aghmashenebeli Ave 142, Tbilisi</p>
+    <p><b data-u="cP"></b><br><a class="tel" href="#">+995 593 32 83 82</a></p>
+    <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul>
+    <a class="btn map" href="#" data-u="dir"></a>
+   </div>
+  </div>
+ </section>
+ <div class="rev"><div class="wrap revin">
+  <div class="big">4.3</div>
+  <div><div class="stars" aria-hidden="true">★★★★★</div><p><b>828</b> <span data-x="revN"></span></p></div>
+  <div class="revbtns"><a class="btn map" href="#" data-x="revRead"></a><a class="btn alt" id="revWrite" href="#" data-x="revWrite"></a></div>
+ </div></div>
+ <section class="ways">
+  <h2 id="waysH"></h2>
+  <div class="waygrid">
+   <a class="way tel" href="#"><b data-x="wCall"></b><span>+995 593 32 83 82</span></a>
+   <a class="way wa" href="#"><b data-x="wWa"></b><span>WhatsApp</span></a>
+   <a class="way map" href="#"><b data-x="wCome"></b><span>Aghmashenebeli 142</span></a>
+  </div>
+  <p class="deliv" id="deliv"></p>
+ </section>
+ <div class="mbar"><a class="btn tel" href="#" data-u="call"></a><a class="btn alt map" href="#" data-u="dir"></a></div>
+ <footer>© <span id="y"></span> Sultan Sofrasi Restaurant, Tbilisi</footer>
+</div>
+<script>
+const BIZ={"phone": "995593328382", "phoneShow": "+995 593 32 83 82", "open": 9, "close": 22, "h24": false, "pid": "ChIJU2d9iPJyREAR9rXuqVlFYUo", "reviews": 828, "rating": 4.3, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=Sultan+Sofrasi+Restaurant+Tbilisi&query_place_id=ChIJU2d9iPJyREAR9rXuqVlFYUo"}, UI={"tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}, "en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}}, S={"form": "table", "tr": {"lead": "Ağmaşenebeli Caddesi'nde Türk mutfağı: kebap, pide, döner ve tatlı. Masa ayırtmak için yazmanız yeterli.", "cta": "WhatsApp'tan masa ayırt", "svH": "Menüden", "svL": "Menünün tamamı ve fiyatlar için WhatsApp'tan yazın.", "bH": "Rezervasyon", "bL": "Formu doldurun, mesajınız WhatsApp'ta hazır açılsın.", "pick": "", "sv": [["İskender ve kebaplar", "Izgarada, günlük"], ["Pide ve lahmacun", "Taş fırından"], ["Hinkali ve haçapuri", "Gürcü mutfağının klasikleri"], ["Baklava ve tatlılar", "Türk çayı ile"], ["Kahvaltı", "Sabah erken saatten itibaren"]]}, "en": {"lead": "Turkish food on Agmashenebeli Avenue: kebabs, pide, doner and dessert. Message us to reserve a table.", "cta": "Reserve on WhatsApp", "svH": "From the menu", "svL": "Message us on WhatsApp for the full menu and prices.", "bH": "Reservations", "bL": "Fill in the form and your message opens in WhatsApp, ready to send.", "pick": "", "sv": [["Iskender and kebabs", "From the grill, made daily"], ["Pide and lahmacun", "From the stone oven"], ["Khinkali and khachapuri", "Georgian classics"], ["Baklava and desserts", "With Turkish tea"], ["Breakfast", "From early morning"]]}, "ru": {"lead": "Турецкая кухня на проспекте Агмашенебели: кебабы, пиде, донер и десерты. Напишите, чтобы забронировать стол.", "cta": "Забронировать в WhatsApp", "svH": "Из меню", "svL": "Полное меню и цены уточняйте в WhatsApp.", "bH": "Бронирование", "bL": "Заполните форму, и готовое сообщение откроется в WhatsApp.", "pick": "", "sv": [["Искендер и кебабы", "На гриле, каждый день"], ["Пиде и лахмаджун", "Из каменной печи"], ["Хинкали и хачапури", "Грузинская классика"], ["Пахлава и десерты", "С турецким чаем"], ["Завтрак", "С раннего утра"]]}, "ka": {"lead": "თურქული სამზარეულო აღმაშენებლის გამზირზე: ქაბაბი, ფიდე, დონერი და დესერტი. მაგიდის დასაჯავშნად მოგვწერეთ.", "cta": "დაჯავშნა WhatsApp-ით", "svH": "მენიუდან", "svL": "სრული მენიუსა და ფასებისთვის მოგვწერეთ WhatsApp-ზე.", "bH": "ჯავშანი", "bL": "შეავსეთ ფორმა და შეტყობინება WhatsApp-ში მზად გაიხსნება.", "pick": "", "sv": [["ისქენდერი და ქაბაბები", "გრილზე, ყოველდღე"], ["ფიდე და ლაჰმაჯუნი", "ქვის ღუმელიდან"], ["ხინკალი და ხაჭაპური", "ქართული კლასიკა"], ["ფახლავა და დესერტები", "თურქულ ჩაისთან ერთად"], ["საუზმე", "დილიდანვე"]]}}, ORDER=["tr", "en", "ru", "ka"], MENU={"tr": [["Kebaplar", ["Adana kebap", "Urfa kebap", "Kuzu şiş"]], ["Döner ve İskender", ["İskender", "Et döner porsiyon", "Tavuk döner porsiyon"]], ["Fırından", ["Kıymalı pide", "Lahmacun", "Kaşarlı pide"]], ["Tatlı ve çay", ["Baklava", "Künefe", "Türk çayı"]]], "en": [["Kebabs", ["Adana kebab", "Urfa kebab", "Lamb shish"]], ["Doner and Iskender", ["Iskender", "Beef doner plate", "Chicken doner plate"]], ["From the oven", ["Minced meat pide", "Lahmacun", "Cheese pide"]], ["Dessert and tea", ["Baklava", "Kunefe", "Turkish tea"]]], "ru": [["Кебабы", ["Адана-кебаб", "Урфа-кебаб", "Шиш из баранины"]], ["Донер и искендер", ["Искендер", "Донер из говядины, порция", "Донер из курицы, порция"]], ["Из печи", ["Пиде с фаршем", "Лахмаджун", "Пиде с сыром"]], ["Десерт и чай", ["Пахлава", "Кюнефе", "Турецкий чай"]]], "ka": [["ქაბაბები", ["ადანა ქაბაბი", "ურფა ქაბაბი", "ცხვრის შიში"]], ["დონერი და ისქენდერი", ["ისქენდერი", "საქონლის დონერი, ულუფა", "ქათმის დონერი, ულუფა"]], ["ღუმელიდან", ["ფიდე ფარშით", "ლაჰმაჯუნი", "ფიდე ყველით"]], ["დესერტი და ჩაი", ["ფახლავა", "ქუნეფე", "თურქული ჩაი"]]]}, STEPS={"tr": ["Masa nasıl ayırtılır", ["WhatsApp'tan yazın", "Gün, saat ve kaç kişi olduğunuzu yazın."], ["Onaylayalım", "Kısa sürede dönüp masanızı ayıralım."], ["Masanız hazır", "Geldiğinizde adınızı söylemeniz yeterli."], "Kişi", "Saat", "Menü örnektir, ürünleri ve fiyatları siz belirlersiniz."], "en": ["How to reserve", ["Message us on WhatsApp", "Tell us the day, time and how many of you."], ["We confirm", "We reply shortly and hold your table."], ["Your table is ready", "Just give your name when you arrive."], "People", "Time", "The menu is an example, you decide the items and prices."], "ru": ["Как забронировать", ["Напишите в WhatsApp", "Укажите день, время и число гостей."], ["Мы подтвердим", "Быстро ответим и оставим стол за вами."], ["Стол готов", "Назовите имя, когда придёте."], "Гостей", "Время", "Меню приведено для примера, блюда и цены задаёте вы."], "ka": ["როგორ დავჯავშნოთ", ["მოგვწერეთ WhatsApp-ზე", "მიუთითეთ დღე, დრო და სტუმრების რაოდენობა."], ["დაგიდასტურებთ", "მალე გიპასუხებთ და მაგიდას შეგინახავთ."], ["მაგიდა მზადაა", "მოსვლისას უბრალოდ თქვით თქვენი სახელი."], "სტუმარი", "დრო", "მენიუ მაგალითია, კერძებსა და ფასებს თქვენ ადგენთ."]}, FX={"tr": {"openMap": "Haritada aç", "seeMenu": "Menüyü gör", "find": "Bizi bulun", "revN": "Google yorumu", "revRead": "Yorumları oku", "revWrite": "Yorum yaz", "waysOrder": "Sipariş vermek için", "waysTable": "Masa ayırtmak için", "wCall": "Arayın", "wWa": "Yazın", "wCome": "Uğrayın", "deliv": "Wolt, Glovo ve Bolt Food linkleriniz buraya eklenir."}, "en": {"openMap": "Open in Maps", "seeMenu": "See the menu", "find": "Find us", "revN": "reviews on Google", "revRead": "Read reviews", "revWrite": "Write a review", "waysOrder": "To order", "waysTable": "To reserve a table", "wCall": "Call us", "wWa": "Message us", "wCome": "Drop by", "deliv": "Your Wolt, Glovo and Bolt Food links go here."}, "ru": {"openMap": "Открыть на карте", "seeMenu": "Смотреть меню", "find": "Как нас найти", "revN": "отзывов в Google", "revRead": "Читать отзывы", "revWrite": "Оставить отзыв", "waysOrder": "Чтобы заказать", "waysTable": "Чтобы забронировать стол", "wCall": "Позвоните", "wWa": "Напишите", "wCome": "Заходите", "deliv": "Сюда добавим ваши ссылки на Wolt, Glovo и Bolt Food."}, "ka": {"openMap": "რუკაზე გახსნა", "seeMenu": "მენიუს ნახვა", "find": "როგორ მოგვაგნოთ", "revN": "შეფასება Google-ზე", "revRead": "შეფასებების ნახვა", "revWrite": "შეფასების დაწერა", "waysOrder": "შესაკვეთად", "waysTable": "მაგიდის დასაჯავშნად", "wCall": "დაგვირეკეთ", "wWa": "მოგვწერეთ", "wCome": "გვეწვიეთ", "deliv": "აქ დაემატება თქვენი Wolt, Glovo და Bolt Food ბმულები."}};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wa=m=>"https://wa.me/"+BIZ.phone+"?text="+encodeURIComponent(m);
+const hm=x=>{const h=Math.floor(x)%24,m=Math.round((x-Math.floor(x))*60);return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")};
+function render(l){
+ const u=UI[l],s=S[l],st=STEPS[l],x=FX[l];document.documentElement.lang=l;
+ $$("[data-u]").forEach(e=>e.textContent=u[e.dataset.u]);
+ $$("[data-s]").forEach(e=>e.textContent=s[e.dataset.s]);
+ $$("[data-x]").forEach(e=>e.textContent=x[e.dataset.x]);
+ $$("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+ $("#menuNote").textContent=st[6];
+ $("#menuCols").innerHTML=MENU[l].map(c=>`<div class="cat"><h3>${c[0]}</h3>${c[1].map(n=>`<div class="item"><span>${n}</span><i></i><em>₾ ··</em></div>`).join("")}</div>`).join("");
+ $("#waysH").textContent=S.form==="order"?x.waysOrder:x.waysTable;
+ $("#deliv").textContent=S.form==="order"?x.deliv:"";
+ $$(".wa").forEach(a=>{a.href=wa(u.hi);a.target="_blank";a.rel="noopener"});
+ const sEl=$("#status"),span=BIZ.h24?"24/7":(BIZ.open==null?"":hm(BIZ.open)+" – "+hm(BIZ.close));
+ if(BIZ.h24){sEl.className="status open";$("#statusText").textContent=u.open+" · 24/7"}
+ else if(BIZ.open==null){sEl.style.visibility="hidden"}
+ else{const p=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
+  const now=(+p[0])+(+p[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
+  sEl.className="status "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
+ {const fmt=new Intl.DateTimeFormat(l,{weekday:"long",timeZone:"UTC"});const today=new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Asia/Tbilisi"}).format(new Date());const keys=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  $("#hoursList").innerHTML=keys.map((k,i)=>{const d=fmt.format(new Date(Date.UTC(2024,0,1+i)));return `<li class="${k===today?"now":""}"><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span><span>${span||"–"}</span></li>`}).join("")}
+}
+$("#langs").innerHTML=ORDER.map(l=>`<button data-l="${l}">${UI[l].lang}</button>`).join("");
+$$("#langs button").forEach(b=>b.addEventListener("click",()=>render(b.dataset.l)));
+$$(".map").forEach(a=>{a.href=BIZ.map;a.target="_blank";a.rel="noopener"});
+$$(".tel").forEach(a=>a.href="tel:+"+BIZ.phone);
+{const w=$("#revWrite");w.href="https://search.google.com/local/writereview?placeid="+BIZ.pid;w.target="_blank";w.rel="noopener"}
+$("#y").textContent=new Date().getFullYear();
+const pref=(navigator.language||"").slice(0,2);render(ORDER.includes(pref)&&ORDER[0]!=="tr"?pref:ORDER[0]);
+</script>
+</body>
+</html>

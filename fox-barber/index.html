@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Barber Shop Fox | Tbilisi</title>
+<meta name="description" content="The Barber Shop Fox, Irakli Abashidze Street 1, Tbilisi.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/unbounded@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/700.css">
+<style>
+:root{--paper:#fff;--bg:#F2F0EB;--white:#fff;--solid:#17130F;--onsolid:#fff;--ink:#17130F;--mute:#625B52;--a1:#A8431A;--a2:#17130F;--rule:#DAD5CA;
+ --display:"Unbounded Variable","Noto Sans Georgian","Arial Narrow",sans-serif;
+ --body:"Onest Variable","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;padding-left:34px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
+.band{position:fixed;left:0;top:0;bottom:0;width:34px;z-index:5;border-right:3px solid var(--ink);background:repeating-linear-gradient(135deg,#17130F 0 22px,#F2F0EB 22px 44px);background-size:100% 62.23px}
+.band{animation:spin 5s linear infinite}@keyframes spin{to{background-position:0 62.23px}}@media(prefers-reduced-motion:reduce){.band{animation:none}}
+.wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+.demo{background:var(--solid);color:var(--onsolid);font-size:13px;text-align:center;padding:7px 14px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0}
+.status{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--mute)}
+.status.open .dot{background:#1E9E57;box-shadow:0 0 0 4px rgba(30,158,87,.2)}
+.status.closed .dot{background:#C3272B}
+.langs{display:flex;gap:2px;background:var(--white);border:1px solid var(--rule);border-radius:8px;padding:3px}
+.langs button{font:inherit;font-size:13px;font-weight:600;border:0;background:none;color:var(--mute);padding:5px 10px;border-radius:6px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--solid);color:var(--onsolid)}
+.hero{padding:26px 0 60px;border-bottom:3px solid var(--ink)}
+.hero h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(30px,8.6vw,65px);line-height:.95;letter-spacing:-1px;overflow-wrap:anywhere}
+.hero h1 span{display:block}
+.hero-top{display:grid;grid-template-columns:1fr minmax(220px,330px);gap:28px;align-items:center}
+.illus svg{width:100%;height:auto;display:block;overflow:visible}
+.illus svg *{stroke:var(--ink);stroke-width:6;stroke-linejoin:round;stroke-linecap:round}
+.illus svg .ns{stroke:none}
+.illus svg .thin{stroke-width:4}
+.hero h1 .l2{color:var(--a1)}
+.hero-row{display:grid;grid-template-columns:1.2fr auto;gap:30px;align-items:end;margin-top:30px}
+.lead{font-size:20px;max-width:46ch;color:var(--mute)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:700;text-decoration:none;display:inline-block;border:0;cursor:pointer;padding:16px 26px;border-radius:6px;background:var(--solid);color:var(--onsolid)}
+.btn:hover{filter:brightness(1.18)}
+.btn.alt{background:var(--white);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.alt:hover{background:var(--solid);color:var(--onsolid);filter:none}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--rule)}
+.strip div{padding:26px 24px 26px 0}
+.strip div+div{padding-left:24px;border-left:1px solid var(--rule)}
+.strip b{font-family:var(--display);font-size:30px;font-weight:600;display:block;line-height:1.15}
+.strip span{color:var(--mute);font-size:15px}
+.strip a{text-underline-offset:3px}
+section{padding:70px 0 0}
+h2{font-family:var(--display);font-weight:600;text-transform:uppercase;font-size:clamp(32px,5vw,54px);line-height:1.05;margin-bottom:10px}
+.sub{color:var(--mute);max-width:58ch;margin-bottom:26px}
+.menu{padding:0;margin:0;background:var(--white);border:2px solid var(--ink);border-radius:6px}
+.menu li{list-style:none;display:grid;grid-template-columns:40px 1fr auto;gap:18px;padding:18px 24px;align-items:baseline}
+.menu li+li{border-top:1px dashed var(--rule)}
+.menu b{font-size:19px}
+.menu .ic{align-self:center}
+.menu .ic svg{width:34px;height:34px;display:block;color:var(--a1)}
+.menu small{display:block;color:var(--mute);font-size:15px;font-weight:400}
+.menu .p{font-family:var(--display);font-size:20px;color:var(--mute);white-space:nowrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;padding-bottom:80px}
+.card{background:var(--white);border:1px solid var(--rule);border-radius:6px;padding:26px}
+.card p{margin-bottom:10px}
+.card a{color:var(--a2);font-weight:600}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+select,input,textarea{font:inherit;padding:13px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+footer{border-top:1px solid var(--rule);padding:20px 0 30px;font-size:14px;color:var(--mute)}
+@media(max-width:800px){
+ body{padding-left:18px}.band{width:18px;border-right-width:2px}
+ .wrap{padding:0 18px}
+ .hero-row,.two,.hero-top{grid-template-columns:1fr;gap:24px}
+ .illus{max-width:230px;order:-1}
+ .strip{grid-template-columns:1fr}.strip div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+ .strip div{padding:18px 0}
+}
+
+/* ---------- v2 polish ---------- */
+.btn{border-radius:12px}
+.card{border-radius:16px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;text-decoration:none}
+.chip svg{width:16px;height:16px;fill:var(--a1)}
+.topleft{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.hero{border-bottom:0;padding-bottom:44px}
+.illus{position:relative;padding:6%}
+.illus::before{content:"";position:absolute;inset:0;border-radius:50%;background:color-mix(in srgb,var(--a1) 16%,transparent)}
+.illus::after{content:"";position:absolute;inset:-5%;border-radius:50%;border:3px dashed color-mix(in srgb,var(--ink) 30%,transparent);animation:ring 60s linear infinite}
+.illus svg{position:relative;z-index:1}
+@keyframes ring{to{transform:rotate(360deg)}}
+.ticker{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;margin:0 calc(50% - 50vw);padding:16px 0;font-family:var(--display);font-size:22px;font-weight:600;text-transform:uppercase;}
+.ticker div{display:inline-block;animation:tick 38s linear infinite;padding-left:24px}
+.ticker span{margin:0 22px}
+.ticker i{font-style:normal;opacity:.55}
+@keyframes tick{to{transform:translateX(-50%)}}
+.strip{border-bottom:0;gap:16px;margin-top:40px}
+.strip div,.strip div+div{background:var(--white);border:1px solid var(--rule);border-radius:16px;padding:24px;border-left:1px solid var(--rule)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:14px;border:0;background:none}
+.menu li,.menu li+li{background:var(--white);border:1px solid var(--rule);border-radius:16px;padding:20px 22px;grid-template-columns:52px 1fr auto;align-items:center}
+.menu .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--a1) 14%,transparent)}
+.menu .ic svg{width:30px;height:30px}
+.menu li:hover{border-color:var(--ink)}
+.rate{background:var(--ink);color:var(--bg);margin:80px calc(50% - 50vw) 0;padding:64px 0}
+.rate .in{max-width:1060px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center}
+.rate .num{font-family:var(--display);font-weight:800;font-size:clamp(84px,13vw,160px);line-height:.9}
+.rate .stars{display:flex;gap:6px;margin-bottom:10px}
+.rate .stars svg{width:34px;height:34px}
+.rate p{font-size:20px;opacity:.85}
+.rate .btn{background:var(--bg);color:var(--ink)}
+.hours{list-style:none;padding:0;margin:0 0 14px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.hours li.now{font-weight:700}
+.hours li.now span:first-child::after{content:" •";color:var(--a1)}
+.mbar{display:none}
+@media(prefers-reduced-motion:reduce){.illus::after,.ticker div{animation:none}}
+@media(max-width:800px){
+ .menu{grid-template-columns:1fr}
+ .chip{display:none}
+ .status{font-size:14px}
+ .rate .in{grid-template-columns:1fr;gap:18px;padding:0 18px}
+ .rate{margin-top:56px;padding:44px 0}
+ .ticker{font-size:18px;padding:12px 0}
+ .strip{gap:12px}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:18px;right:0;bottom:0;z-index:6;padding:10px 12px;background:var(--bg);border-top:1px solid var(--rule)}
+ .mbar .btn{text-align:center;padding:13px 10px}
+ body{padding-bottom:74px}
+}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<div class="demo" data-u="demo"></div>
+<div class="wrap">
+ <header class="top">
+  <div class="topleft"><div class="status" id="status"><i class="dot"></i><span id="statusText"></span></div><a class="chip map" href="#"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>4.5 · <span id="chipRev"></span></a></div>
+  <div class="langs" role="group" aria-label="Language" id="langs"></div>
+ </header>
+ <div class="hero">
+  <div class="hero-top"><h1><span>The Barber</span><span class="l2">Shop Fox</span></h1><div class="illus" aria-hidden="true"><svg viewBox="0 0 400 380"><g transform="rotate(12 338 190)"><rect x="320" y="84" width="38" height="212" rx="11" fill="var(--a2)"/><rect x="278" y="96" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="112" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="128" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="144" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="160" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="176" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="192" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="208" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="224" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="240" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="256" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/><rect x="278" y="272" width="44" height="8" rx="3" fill="var(--a2)" class="thin"/></g><path d="M178 180 L52 42 L30 70 Z" fill="var(--paper)"/><path d="M162 180 L288 42 L310 70 Z" fill="var(--paper)"/><path d="M170 176 L226 250" fill="none" style="stroke-width:13"/><path d="M170 176 L114 250" fill="none" style="stroke-width:13"/><circle cx="244" cy="276" r="38" fill="var(--a1)"/><circle cx="244" cy="276" r="16" fill="var(--bg)"/><circle cx="96" cy="276" r="38" fill="var(--a1)"/><circle cx="96" cy="276" r="16" fill="var(--bg)"/><circle cx="170" cy="176" r="9" fill="var(--ink)"/><path d="M170 350 C152 334 124 334 104 350 C124 356 140 368 170 360 C200 368 216 356 236 350 C216 334 188 334 170 350Z" fill="var(--ink)"/><path d="M330 22 Q334.68 43.32 356 48 Q334.68 52.68 330 74 Q325.32 52.68 304 48 Q325.32 43.32 330 22Z" fill="var(--a1)"/><path d="M36 175 Q38.7 187.3 51 190 Q38.7 192.7 36 205 Q33.3 192.7 21 190 Q33.3 187.3 36 175Z" fill="var(--a1)"/></svg></div></div>
+  <div class="hero-row">
+   <p class="lead" data-s="lead"></p>
+   <div class="cta"><a class="btn wa" href="#" data-s="cta"></a><a class="btn alt map" href="#" data-u="dir"></a></div>
+  </div>
+ </div>
+ <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+ <div class="strip">
+  <div><b id="hoursBig"></b><span id="hoursSub"></span></div>
+  <div><b>I. Abashidze 1</b><span>Tbilisi</span></div>
+  <div><b>4.5 / 5</b><span><a class="map" href="#" id="rev"></a></span></div>
+ </div>
+ <section><h2 data-s="svH"></h2><p class="sub" data-s="svL"></p><ul class="menu" id="menu"></ul></section>
+ <div class="rate"><div class="in">
+  <div class="num">4.5</div>
+  <div><div class="stars" id="stars"></div><p><span data-u="rate"></span>, <span id="rateRev"></span></p></div>
+  <a class="btn map" href="#" data-u="revBtn"></a>
+ </div></div>
+ <section><div class="two">
+  <div><h2 data-s="bH"></h2><p class="sub" data-s="bL"></p>
+   <div class="card">
+    <p><b data-u="cA"></b><br>Irakli Abashidze Street 1, Tbilisi</p>
+    <p><b data-u="cP"></b><br><a class="tel" href="#">+995 555 40 10 42</a></p>
+    <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul><span id="hoursLine" hidden></span>
+    <a class="map" href="#" data-u="dir"></a>
+   </div></div>
+  <form class="card" id="f"></form>
+ </div></section>
+ <div class="mbar"><a class="btn wa" href="#">WhatsApp</a><a class="btn alt tel" href="#" data-u="call"></a></div>
+ <footer>© <span id="y"></span> The Barber Shop Fox, Tbilisi</footer>
+</div>
+<script>
+const ICONS=["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M40.2,95.8a28,28,0,1,1,39.6,0A28,28,0,0,1,40.2,95.8Zm0,64.4a28,28,0,1,0,39.6,0A28,28,0,0,0,40.2,160.2Z\" opacity=\"0.2\"/><path d=\"M157.73,113.13A8,8,0,0,1,159.82,102L227.48,55.7a8,8,0,0,1,9,13.21l-67.67,46.3a7.92,7.92,0,0,1-4.51,1.4A8,8,0,0,1,157.73,113.13Zm80.87,85.09a8,8,0,0,1-11.12,2.08L136,137.7,93.49,166.78a36,36,0,1,1-9-13.19L121.83,128,84.44,102.41a35.86,35.86,0,1,1,9-13.19l143,97.87A8,8,0,0,1,238.6,198.22ZM80,180a20,20,0,1,0-5.86,14.14A19.85,19.85,0,0,0,80,180ZM74.14,90.13a20,20,0,1,0-28.28,0A19.85,19.85,0,0,0,74.14,90.13Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M226.2,65.8,174,118,146,90l52.2-52.2a19.8,19.8,0,0,1,28,0h0A19.8,19.8,0,0,1,226.2,65.8Z\" opacity=\"0.2\"/><path d=\"M231.87,32.13a27.84,27.84,0,0,0-39.32,0L18.34,206.4a8,8,0,0,0,3.86,13.45A160.67,160.67,0,0,0,58.4,224c32.95,0,65.92-10.2,96.95-30.23,31.76-20.5,50.19-43.82,51-44.81a8,8,0,0,0-.64-10.59L185.32,118l46.55-46.56A27.85,27.85,0,0,0,231.87,32.13ZM189.1,144.44a220.41,220.41,0,0,1-42.86,36.16c-34.43,22.1-69.94,30.92-105.77,26.3L146,101.33Zm31.46-84.3L174,106.7,157.32,90l46.55-46.56a11.8,11.8,0,0,1,16.69,16.69Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M160,112a32,32,0,1,1-32-32A32,32,0,0,1,160,112Z\" opacity=\"0.2\"/><path d=\"M224,40V76a8,8,0,0,1-16,0V48H180a8,8,0,0,1,0-16h36A8,8,0,0,1,224,40Zm-8,132a8,8,0,0,0-8,8v28H180a8,8,0,0,0,0,16h36a8,8,0,0,0,8-8V180A8,8,0,0,0,216,172ZM76,208H48V180a8,8,0,0,0-16,0v36a8,8,0,0,0,8,8H76a8,8,0,0,0,0-16ZM40,84a8,8,0,0,0,8-8V48H76a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8V76A8,8,0,0,0,40,84Zm136,92a8,8,0,0,1-6.41-3.19,52,52,0,0,0-83.2,0,8,8,0,1,1-12.8-9.62A67.94,67.94,0,0,1,101,141.51a40,40,0,1,1,53.94,0,67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,176,176Zm-48-40a24,24,0,1,0-24-24A24,24,0,0,0,128,136Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M194.82,151.43l-55.09,20.3-20.3,55.09a7.92,7.92,0,0,1-14.86,0l-20.3-55.09-55.09-20.3a7.92,7.92,0,0,1,0-14.86l55.09-20.3,20.3-55.09a7.92,7.92,0,0,1,14.86,0l20.3,55.09,55.09,20.3A7.92,7.92,0,0,1,194.82,151.43Z\" opacity=\"0.2\"/><path d=\"M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z\" opacity=\"0.2\"/><path d=\"M92,140a12,12,0,1,1,12-12A12,12,0,0,1,92,140Zm72-24a12,12,0,1,0,12,12A12,12,0,0,0,164,116Zm-12.27,45.23a45,45,0,0,1-47.46,0,8,8,0,0,0-8.54,13.54,61,61,0,0,0,64.54,0,8,8,0,0,0-8.54-13.54ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88.11,88.11,0,0,0-84.09-87.91C120.32,56.38,120,71.88,120,72a8,8,0,0,0,16,0,8,8,0,0,1,16,0,24,24,0,0,1-48,0c0-.73.13-14.3,8.46-30.63A88,88,0,1,0,216,128Z\"/></svg>"];
+const BIZ={"phone": "995555401042", "phoneShow": "+995 555 40 10 42", "open": 11.0, "close": 20.0, "h24": false, "pid": "ChIJx80hXjRzREARN8V6gbTOLBU", "reviews": 496, "rating": 4.5, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=The+Barber+Shop+Fox+Tbilisi&query_place_id=ChIJx80hXjRzREARN8V6gbTOLBU"}, UI={"en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}}, S={"form": "booking", "tr": {"lead": "Saç kesimi, fade ve sakal. Randevu için yazmanız yeterli.", "cta": "WhatsApp'tan randevu al", "svH": "Hizmetler", "svL": "Güncel fiyat için WhatsApp'tan yazın, hemen dönelim.", "bH": "Randevu", "bL": "Formu doldurun, mesajınız WhatsApp'ta hazır açılsın. Randevusuz da gelebilirsiniz.", "pick": "Hizmet", "sv": [["Saç kesimi", "Makas ya da makine, yıkama dahil"], ["Sakal tıraşı", "Sıcak havlu ve ustura ile"], ["Saç ve sakal", "İkisi birlikte"], ["Cilt bakımı", "Maske ve yüz masajı"], ["Çocuk tıraşı", "12 yaşa kadar"]]}, "en": {"lead": "Haircuts, fades and beard work. Message us to book a chair.", "cta": "Book on WhatsApp", "svH": "Services", "svL": "Message us on WhatsApp for current prices and we will reply right away.", "bH": "Appointments", "bL": "Fill in the form and your message opens in WhatsApp, ready to send. Walk-ins are welcome too.", "pick": "Service", "sv": [["Haircut", "Scissors or clippers, wash included"], ["Beard shave", "Hot towel and straight razor"], ["Hair and beard", "Both together"], ["Face care", "Mask and face massage"], ["Kids' haircut", "Up to 12 years old"]]}, "ru": {"lead": "Стрижки, фейд и борода. Напишите нам, чтобы записаться.", "cta": "Записаться в WhatsApp", "svH": "Услуги", "svL": "Актуальные цены уточняйте в WhatsApp, ответим сразу.", "bH": "Запись", "bL": "Заполните форму, и готовое сообщение откроется в WhatsApp. Можно прийти и без записи.", "pick": "Услуга", "sv": [["Стрижка", "Ножницы или машинка, мытьё включено"], ["Бритьё бороды", "Горячее полотенце и опасная бритва"], ["Стрижка и борода", "Вместе"], ["Уход за лицом", "Маска и массаж лица"], ["Детская стрижка", "До 12 лет"]]}, "ka": {"lead": "თმის შეჭრა, ფეიდი და წვერი. ჩასაწერად მოგვწერეთ.", "cta": "ჩაწერა WhatsApp-ით", "svH": "მომსახურება", "svL": "მიმდინარე ფასებისთვის მოგვწერეთ WhatsApp-ზე, მალევე გიპასუხებთ.", "bH": "ჩაწერა", "bL": "შეავსეთ ფორმა და შეტყობინება WhatsApp-ში მზად გაიხსნება. ჩაწერის გარეშეც შეგიძლიათ მოსვლა.", "pick": "მომსახურება", "sv": [["თმის შეჭრა", "მაკრატლით ან მანქანით, დაბანით"], ["წვერის გაპარსვა", "ცხელი პირსახოცით და სამართებლით"], ["თმა და წვერი", "ერთად"], ["სახის მოვლა", "ნიღაბი და სახის მასაჟი"], ["ბავშვის თმის შეჭრა", "12 წლამდე"]]}}, ORDER=["en", "ka", "ru", "tr"];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wa=m=>"https://wa.me/"+BIZ.phone+"?text="+encodeURIComponent(m);
+const hm=x=>{const h=Math.floor(x)%24,m=Math.round((x-Math.floor(x))*60);return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")};
+let lang=ORDER[0];
+function go(u){const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove()}
+function render(l){
+ lang=l;const u=UI[l],s=S[l];document.documentElement.lang=l;
+ $$("[data-u]").forEach(e=>e.textContent=u[e.dataset.u]);
+ $$("[data-s]").forEach(e=>e.textContent=s[e.dataset.s]);
+ $$("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+ $("#menu").innerHTML=s.sv.map((x,i)=>`<li><i class="ic">${ICONS[i]||""}</i><b>${x[0]}<small>${x[1]}</small></b><span class="p">${BIZ.prices&&BIZ.prices[i]?BIZ.prices[i]:u.ask}</span></li>`).join("");
+ $("#rev").textContent=u.rev.replace("{n}",BIZ.reviews);
+ $("#chipRev").textContent=u.rev.replace("{n}",BIZ.reviews);$("#rateRev").textContent=u.rev.replace("{n}",BIZ.reviews);
+ const one=s.sv.map(x=>`<span>${x[0]}</span><i>✦</i>`).join("");$("#tick").innerHTML=one+one+one+one;
+ const full=Math.round(BIZ.rating);$("#stars").innerHTML=Array.from({length:5},(_,i)=>`<svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z" fill="${i<full?"currentColor":"none"}" stroke="currentColor" stroke-width="1.5"/></svg>`).join("");
+ {const fmt=new Intl.DateTimeFormat(l,{weekday:"long",timeZone:"UTC"});const today=new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Asia/Tbilisi"}).format(new Date());const keys=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  const val=BIZ.h24?"24/7":(BIZ.open==null?"–":hm(BIZ.open)+" – "+hm(BIZ.close));
+  $("#hoursList").innerHTML=keys.map((k,i)=>{const d=fmt.format(new Date(Date.UTC(2024,0,1+i)));return `<li class="${k===today?"now":""}"><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span><span>${val}</span></li>`}).join("")}
+ $$(".wa").forEach(a=>{a.href=wa(u.hi);a.target="_blank";a.rel="noopener"});
+ // hours + live status
+ const st=$("#status");
+ if(BIZ.h24){$("#hoursBig").textContent="24/7";$("#hoursSub").textContent=u.h24;$("#hoursLine").textContent=u.h24;st.className="status open";$("#statusText").textContent=u.open}
+ else if(BIZ.open==null){$("#hoursBig").textContent=BIZ.phoneShow;$("#hoursSub").textContent=u.hask;$("#hoursLine").textContent=u.hask;st.style.visibility="hidden"}
+ else{const span=hm(BIZ.open)+" – "+hm(BIZ.close);$("#hoursBig").textContent=span;$("#hoursSub").textContent=u.every;$("#hoursLine").textContent=span+", "+u.every;
+  const p=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
+  const now=(+p[0])+(+p[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
+  st.className="status "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
+ // form
+ const opts=s.sv.map(x=>`<option>${x[0]}</option>`).join("");
+ const times=()=>{if(BIZ.open==null||BIZ.h24)return Array.from({length:13},(_,i)=>`<option>${9+i}:00</option>`).join("");
+  return Array.from({length:Math.max(1,Math.floor(Math.min(BIZ.close,24)-BIZ.open))},(_,i)=>`<option>${hm(BIZ.open+i)}</option>`).join("")};
+ let h="";
+ if(S.form==="booking")h=`<label>${s.pick}<select id="fa">${opts}</select></label><div class="row"><label>${u.day}<input type="date" id="fb" required></label><label>${u.time}<select id="fc">${times()}</select></label></div>`;
+ if(S.form==="order")h=`<label>${s.pick}<select id="fa">${opts}</select></label><label>${u.note}<textarea id="fb" rows="3" required></textarea></label>`;
+ if(S.form==="table")h=`<div class="row"><label>${u.day}<input type="date" id="fa" required></label><label>${u.time}<select id="fb">${times()}</select></label></div><label>${u.ppl}<select id="fc"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8+</option></select></label>`;
+ $("#f").innerHTML=h+`<label>${u.name}<input id="fn" required autocomplete="name"></label><button class="btn">${u.send}</button>`;
+}
+$("#langs").innerHTML=ORDER.map(l=>`<button data-l="${l}">${UI[l].lang}</button>`).join("");
+$$("#langs button").forEach(b=>b.addEventListener("click",()=>render(b.dataset.l)));
+$$(".map").forEach(a=>{a.href=BIZ.map;a.target="_blank";a.rel="noopener"});
+$$(".tel").forEach(a=>a.href="tel:+"+BIZ.phone);
+$("#f").addEventListener("submit",e=>{e.preventDefault();const u=UI[lang],s=S[lang],v=id=>{const x=document.getElementById(id);return x?x.value:""};
+ let m=u.m_hello+" "+v("fn")+".\n";
+ if(S.form==="booking")m+=s.bH+": "+v("fa")+"\n"+u.day+": "+v("fb")+"\n"+u.time+": "+v("fc");
+ if(S.form==="order")m+=s.pick+": "+v("fa")+"\n"+v("fb");
+ if(S.form==="table")m+=s.bH+"\n"+u.day+": "+v("fa")+"\n"+u.time+": "+v("fb")+"\n"+u.ppl+": "+v("fc");
+ go(wa(m))});
+$("#y").textContent=new Date().getFullYear();
+const pref=(navigator.language||"").slice(0,2);render(ORDER.includes(pref)&&ORDER[0]!=="tr"?pref:ORDER[0]);
+</script>
+</body>
+</html>
