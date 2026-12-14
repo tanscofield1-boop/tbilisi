@@ -1,284 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MA NA VAN Tours | Batumi</title>
-<meta name="description" content="MA NA VAN Tours, Tchaikovsky St 40, Batumi.">
-<meta name="robots" content="noindex">
-<link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/playfair-display@5/index.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5/index.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/700.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MA NA VAN Tours | Batumi</title><meta name="description" content="MA NA VAN Tours, Tchaikovsky St 40, Batumi."><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/manrope/index.css">
 <style>
-:root{--bg:#F2F7F8;--card:#fff;--ink:#0F2530;--mute:#566C77;--a1:#E0752D;--a2:#0E6E8C;--rule:#D5E3E7;--dark:#0B1C24;--light:#F7F4EE;
- --display:"Playfair Display Variable","Noto Sans Georgian","Arial Narrow",sans-serif;
- --body:"Onest Variable","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;overflow-x:clip}
-html{overflow-x:clip}
-a{color:inherit}img{display:block;max-width:100%}
-:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-.demo{background:#000;color:#fff;font-size:12.5px;text-align:center;padding:6px 14px;position:relative;z-index:30}
-/* nav */
-.nav{position:fixed;left:0;right:0;top:0;z-index:20;transition:background .3s,box-shadow .3s,transform .3s;color:#fff}
-.nav.solid{background:var(--dark);box-shadow:0 6px 30px rgba(0,0,0,.25)}
-.navin{display:flex;align-items:center;gap:22px;height:68px}
-.brand{font-family:var(--display);font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.2px;white-space:nowrap}
-.brand b{color:var(--a1h,#E0752D)}
-.links{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:600}
-.links a{text-decoration:none;opacity:.85;position:relative;padding:6px 0}
-.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--a1h,#E0752D);transition:right .25s}
-.links a:hover{opacity:1}.links a:hover::after{right:0}
-.langsel{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border-radius:999px;padding:8px 12px 8px 14px;backdrop-filter:blur(6px);cursor:pointer}
-.langsel select{font:inherit;font-size:14px;font-weight:700;color:#fff;background:transparent;border:0;cursor:pointer;padding-right:4px;outline-offset:6px}
-.langsel select option{color:#111;background:#fff}
-.btn{font:inherit;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;padding:16px 28px;border-radius:999px;background:var(--a1);color:var(--on1,#111111);transition:transform .15s,box-shadow .15s,filter .15s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.28);filter:brightness(1.08)}
-.btn.ghost{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);backdrop-filter:blur(6px)}
-.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.btn.sm{padding:10px 18px;font-size:14px}
+:root{--bg:#F2F7F8;--ink:#0F2530;--mute:#566C77;--a1:#E0752D;--a2:#0E6E8C;--deep:#082a30;--rule:#D5E3E7;--card:#ffffff;--on1:#111111;
+ --disp:"Bricolage Grotesque Variable","Manrope Variable",system-ui,sans-serif;--body:"Manrope Variable",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit}
+:focus-visible{outline:3px solid var(--a1);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.demo{background:#0b0f0d;color:#cfd8d2;font-size:12.5px;text-align:center;padding:7px 14px}
+nav{position:fixed;left:0;right:0;top:0;z-index:50;transition:background .3s,box-shadow .3s}
+nav .wrap{display:flex;align-items:center;gap:22px;height:68px}
+nav.solid{background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.brand{font-family:var(--disp);font-weight:800;font-size:19px;color:#fff;letter-spacing:-.01em;white-space:nowrap}
+.brand b{color:var(--a1);font-weight:800}
+.links{display:flex;gap:22px;margin-left:auto;font-size:14.5px;font-weight:600;color:#e9efe9}
+.links a:hover{color:var(--a1)}
+select{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:8px 12px;font:600 13.5px var(--body)}
+select option{color:#111}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:99px;padding:14px 22px;font-weight:700;font-size:15.5px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--a1);color:var(--on1);box-shadow:0 10px 30px -10px var(--a1)}
+.btn.g{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+.btn.d{background:var(--deep);color:#fff}
+.btn.sm{padding:10px 16px;font-size:14px}
+.btn svg{width:19px;height:19px;flex:none}
+
 /* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--dark)}
-.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0,rgba(0,0,0,.32) 28%,rgba(0,0,0,.62) 60%,rgba(0,0,0,.93) 100%)}
-.heroin{position:relative;z-index:2;width:100%;padding:150px 0 70px}
-.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
-.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;text-decoration:none}
-.dot{width:10px;height:10px;border-radius:50%;background:#aaa}
-.open .dot{background:#35D07F;animation:pulse 1.8s infinite}.closed .dot{background:#FF5A5F}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(44px,calc(16.9vw*.92),190px);line-height:.92;letter-spacing:-1.5px}
-h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
-h1 .ln i{display:block;font-style:normal}
-h1 .l2 i{color:transparent;-webkit-text-stroke:2px #fff}
-@supports not (-webkit-text-stroke:2px #fff){h1 .l2 i{color:var(--a1h,#E0752D)}}
-.lead{font-size:clamp(18px,1.6vw,22px);max-width:52ch;margin:24px 0 30px;opacity:.92}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.spin{position:absolute;right:5vw;bottom:70px;z-index:2;width:150px;height:150px}
-.spin svg{width:100%;height:100%;animation:rot 22s linear infinite}
-.spin text{font-family:var(--body);font-weight:700;font-size:13.5px;letter-spacing:3px;fill:#fff;text-transform:uppercase}
-.spin .core{position:absolute;inset:38px;border-radius:50%;background:var(--a1);color:var(--on1,#111111);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:30px;text-decoration:none}
-/* marquee */
-.mq{background:var(--a1);color:var(--on1,#111111);overflow:hidden;padding:18px 0;transform:rotate(-1.2deg) scale(1.03);margin-top:-22px;position:relative;z-index:3;box-shadow:0 14px 40px rgba(0,0,0,.25)}
-.mq div{display:flex;gap:44px;width:max-content;animation:slide 30s linear infinite;font-family:var(--display);font-weight:700;font-size:clamp(22px,2.6vw,34px);white-space:nowrap}
-.mq span::after{content:"✦";margin-left:44px;opacity:.7}
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--deep)}
+.hero .ph{position:absolute;inset:-6% 0 0 0;background:url("https://images.unsplash.com/photo-1622383693127-a8d29be7ab7d?w=2000&fit=crop&q=70&auto=format") center/cover;animation:kb 26s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translateY(-1.5%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,11,.55) 0,rgba(6,14,11,.15) 34%,rgba(6,14,11,.78) 82%,var(--deep) 100%)}
+.ridge{position:absolute;left:-2%;right:-2%;bottom:-2px;width:104%;z-index:2;pointer-events:none;will-change:transform}
+.hero .in{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:end;padding:150px 0 120px;width:min(1180px,100% - 40px);margin-inline:auto}
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(44px,11vw,150px);line-height:.92;letter-spacing:-.035em;text-wrap:balance}
+h1 span{display:block}h1 .l2{color:var(--a1)}
+.lead{margin-top:22px;font-size:clamp(16px,1.35vw,19px);max-width:52ch;color:#e6ece7}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.tkwrap{perspective:1100px;justify-self:end;width:min(360px,100%)}
+.ticket{--rx:0deg;--ry:0deg;position:relative;border-radius:22px;background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(14px);padding:22px 22px 18px;transform:rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;transition:transform .25s ease-out;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.ticket>*{transform:translateZ(34px)}
+.ticket .row{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px}
+.ticket small{display:block;font-size:12px;color:#cfe0d6;font-weight:600}
+.ticket strong{font-family:var(--disp);font-size:22px;font-weight:800;line-height:1.15}
+.ticket .big strong{font-size:40px;color:var(--a1)}
+.ticket hr{border:0;border-top:2px dashed rgba(255,255,255,.35);margin:18px -22px;position:relative}
+.ticket hr::before,.ticket hr::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--deep);opacity:.75}
+.ticket hr::before{left:-11px}.ticket hr::after{right:-11px}
+.stars{color:var(--a1);letter-spacing:2px;font-size:15px}
+
 /* sections */
-section{padding:110px 0}
-.eyebrowless{}
-h2{font-family:var(--display);font-weight:800;font-size:clamp(38px,5.6vw,76px);line-height:.98;letter-spacing:-1px;margin-bottom:14px}
-.sub{color:var(--mute);font-size:18px;max-width:56ch}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-block:1px solid var(--rule);margin-top:0}
-.stat{padding:44px 26px;border-right:1px solid var(--rule)}.stat:last-child{border-right:0}
-.stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--a1t,#E0752D)}
-.stat b.sm{font-size:clamp(30px,3.7vw,54px);line-height:1.56;white-space:nowrap}
-.stat span{color:var(--mute);font-weight:600}
-.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;margin-top:48px}
-.frame{position:sticky;top:96px}
-.frame .ph{border-radius:26px;overflow:hidden;aspect-ratio:9/11;position:relative;z-index:1}
-.frame .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.frame:hover .ph img{transform:scale(1.06)}
-.frame::before{content:"";position:absolute;inset:26px -22px -22px 26px;border:3px solid var(--a1);border-radius:26px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
-.tabs button{font:inherit;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;border:2px solid var(--rule);background:none;color:var(--ink);cursor:pointer;transition:all .2s}
-.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.items{min-height:230px}
-.item{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:clamp(19px,2vw,24px);font-weight:600;animation:up .45s both}
-.item:nth-child(2){animation-delay:.06s}.item:nth-child(3){animation-delay:.12s}
-.item i{flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-6px)}
-.item em{font-style:normal;font-family:var(--display);color:var(--a1t,#E0752D)}
-.note{color:var(--mute);font-size:14.5px;margin-top:18px}
-.cards{display:grid;gap:14px}
-.sv{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:20px 22px;transition:transform .2s,box-shadow .2s,border-color .2s}
-.sv:hover{transform:translateX(8px);border-color:var(--a1);box-shadow:0 14px 34px rgba(0,0,0,.1)}
-.sv .ic{width:64px;height:64px;border-radius:16px;background:var(--a1);color:var(--on1,#111111);display:grid;place-items:center}
-.sv .ic svg{width:32px;height:32px}
-.sv b{font-size:20px;display:block}.sv p{color:var(--mute);font-size:15px}
-.sv em{font-style:normal;font-family:var(--display);font-weight:700;color:var(--a1t,#E0752D);font-size:18px;white-space:nowrap}
-.dark{background:var(--dark);color:var(--light)}
-.dark .sub{color:rgba(247,244,238,.7)}
-.grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:44px}
-.grid figure{border-radius:22px;overflow:hidden;position:relative}
-.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:2/4}
-.grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s}
-.grid figure:hover img{transform:scale(1.08)}
-.rev{background:var(--a1);color:var(--on1,#111111);padding:70px 0;position:relative;overflow:hidden}
-.rev::before{content:"★";position:absolute;right:-40px;top:-120px;font-size:520px;line-height:1;opacity:.1;animation:rot 60s linear infinite}
-.revin{display:flex;align-items:center;gap:30px;flex-wrap:wrap;position:relative}
-.rev .big{font-family:var(--display);font-weight:800;font-size:clamp(84px,13vw,170px);line-height:.85}
-.stars{font-size:34px;letter-spacing:5px}
-.stars span{display:inline-block;opacity:0;transform:scale(0) rotate(-90deg)}
-.in .stars span{animation:star .45s cubic-bezier(.3,1.6,.5,1) forwards}
-.in .stars span:nth-child(2){animation-delay:.1s}.in .stars span:nth-child(3){animation-delay:.2s}.in .stars span:nth-child(4){animation-delay:.3s}.in .stars span:nth-child(5){animation-delay:.4s}
-.rev p{font-size:19px;font-weight:600}
-.revbtns{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
-.rev .btn{background:var(--dark);color:#fff}.rev .btn.w{background:#fff;color:#111}
-.find{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;margin-top:44px;align-items:stretch}
-.mapbox{position:relative;min-height:440px;border-radius:26px;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;padding:20px;font-weight:700;color:var(--ink);
- background:linear-gradient(115deg,transparent 46%,#fff 46% 50%,transparent 50%),linear-gradient(25deg,transparent 60%,#fff 60% 63%,transparent 63%),repeating-linear-gradient(0deg,transparent 0 86px,#fff 86px 96px),repeating-linear-gradient(90deg,transparent 0 120px,#fff 120px 132px),#E4DED2}
-.mapbox{color:#111}.mapbox .btn.line{color:#111;box-shadow:inset 0 0 0 2px #111}
-.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.info{background:var(--card);border:1px solid var(--rule);border-radius:26px;padding:30px}
-.info p{margin-bottom:12px}.info a.tel{color:var(--a1t,#E0752D);font-weight:800;font-size:22px;text-decoration:none}
-.hours{list-style:none;padding:0;margin:0 0 18px}
-.hours li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--rule);font-size:15px}
-.hours li.now{font-weight:800;color:var(--a1t,#E0752D)}
-.end{text-align:center;padding:120px 0 110px}
-.end h2{font-size:clamp(46px,9vw,130px)}
-.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;text-align:left}
-.way{display:block;text-decoration:none;border:1px solid rgba(247,244,238,.25);border-radius:22px;padding:28px;transition:background .25s,transform .25s,color .25s}
-.way:hover{background:var(--a1);color:var(--on1,#111111);transform:translateY(-6px)}
-.way b{display:block;font-family:var(--display);font-size:28px;line-height:1.1;margin-bottom:6px}.way span{opacity:.75}
-footer{background:var(--dark);color:rgba(247,244,238,.6);border-top:1px solid rgba(247,244,238,.14);padding:22px 0 28px;font-size:14px}
-.mbar{display:none}
-/* motion */
-.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+section{padding:clamp(70px,9vw,120px) 0}
+h2{font-family:var(--disp);font-weight:800;font-size:clamp(34px,5vw,64px);line-height:.98;letter-spacing:-.03em;text-wrap:balance}
+.sub{color:var(--mute);margin-top:12px;font-size:17px;max-width:56ch}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+
+/* tours */
+.tours{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;perspective:1600px}
+.tc{--rx:0deg;--ry:0deg;position:relative;grid-column:span 2;aspect-ratio:3/4;border-radius:24px;overflow:hidden;color:#fff;transform:rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .3s;box-shadow:0 24px 50px -28px rgba(10,25,20,.65);background:var(--deep)}
+.tc:nth-child(1),.tc:nth-child(2){grid-column:span 3;aspect-ratio:16/11}
+.tc img{position:absolute;inset:-5%;width:110%;height:110%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1);transform:translateZ(0) scale(1.02)}
+.tc:hover img{transform:scale(1.1)}
+.tc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(5,12,10,.88) 100%)}
+.tc .chip{position:absolute;top:16px;left:16px;z-index:2;background:rgba(255,255,255,.92);color:#12201a;font-weight:700;font-size:13px;border-radius:99px;padding:6px 12px;transform:translateZ(40px)}
+.tc .tx{position:absolute;left:20px;right:20px;bottom:18px;z-index:2;transform:translateZ(50px)}
+.tc h3{font-family:var(--disp);font-size:clamp(22px,2.2vw,30px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.tc p{font-size:14.5px;color:#dbe5de;margin-top:6px;min-height:1.5em}
+.tc .go{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;font-size:14.5px;background:var(--a1);color:var(--on1);padding:10px 15px;border-radius:99px}
+.tc .go svg{width:17px;height:17px}
+.note{color:var(--mute);font-size:14px;margin-top:22px}
+
+/* 3d map */
+.mapsec{background:var(--deep);color:#fff;overflow:hidden;position:relative}
+.mapsec .sub{color:#b9c8bf}
+.stage{perspective:1500px;margin-top:10px;padding:40px 0 10px}
+.plane{--rx:56deg;--rz:-7deg;position:relative;width:min(1000px,100%);aspect-ratio:1000/526;margin:0 auto;transform:rotateX(var(--rx)) rotateZ(var(--rz));transform-style:preserve-3d;transition:transform .3s ease-out}
+.plane svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.land{fill:color-mix(in srgb,var(--a2) 55%,#0a1512);stroke:color-mix(in srgb,var(--a2) 60%,#fff);stroke-width:2;filter:drop-shadow(0 30px 30px rgba(0,0,0,.55))}
+.land2{fill:none;stroke:rgba(255,255,255,.13);stroke-width:1.2}
+.rt{fill:none;stroke:var(--a1);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.in .rt{animation:draw 1.6s cubic-bezier(.3,.7,.2,1) forwards;animation-delay:calc(var(--i)*.14s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pin{position:absolute;transform:translate(-50%,-100%) rotateZ(calc(var(--rz)*-1)) rotateX(calc(var(--rx)*-1));transform-origin:50% 100%;display:flex;flex-direction:column;align-items:center;opacity:0;transition:opacity .5s calc(.5s + var(--i)*.14s)}
+.in .pin{opacity:1}
+.pin b{font:700 14px var(--body);background:#fff;color:#12201a;border-radius:99px;padding:5px 11px;white-space:nowrap;box-shadow:0 8px 18px rgba(0,0,0,.4)}
+.pin i{width:2px;height:34px;background:linear-gradient(#fff,rgba(255,255,255,.2))}
+.pin u{width:10px;height:10px;border-radius:50%;background:var(--a1);box-shadow:0 0 0 5px color-mix(in srgb,var(--a1) 35%,transparent)}
+.pin.base b{background:var(--a1);color:var(--on1);font-size:15px}.pin.base i{height:54px}
+.pin.base u{animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 12px color-mix(in srgb,var(--a1) 0%,transparent)}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--rule);border-radius:22px;padding:28px 26px 30px;counter-increment:s;position:relative}
+.step::before{content:counter(s);font-family:var(--disp);font-weight:800;font-size:64px;line-height:1;color:var(--a1);display:block;margin-bottom:14px}
+.step h3{font-family:var(--disp);font-size:23px;font-weight:800;letter-spacing:-.015em}
+.step p{color:var(--mute);margin-top:8px}
+
+/* reviews */
+.rev{background:var(--a1);color:var(--on1)}
+.rev .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.rev h2{font-size:clamp(34px,5.4vw,72px)}
+.rev p{font-size:18px;font-weight:600;margin-top:10px}
+.rev .stars{color:var(--on1);font-size:22px}
+
+/* contact */
+.con{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.mapbox{border-radius:24px;overflow:hidden;min-height:380px;border:1px solid var(--rule);background:var(--card)}
+.mapbox iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+.info{background:var(--deep);color:#fff;border-radius:24px;padding:clamp(26px,4vw,44px);display:flex;flex-direction:column;gap:18px}
+.info h2{font-size:clamp(30px,3.6vw,46px)}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:15.5px;margin-top:6px}
+.info dt{color:#a9bab0}.info dd{font-weight:600}
+footer{padding:28px 0 110px;color:var(--mute);font-size:13.5px;text-align:center}
+.bar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
-.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
-.hero .bg{animation:ken 20s ease-in-out infinite alternate}
-h1 .ln i{animation:lift .9s cubic-bezier(.2,.8,.2,1) both}h1 .l2 i{animation-delay:.12s}
-.pills,.lead,.cta{animation:up .8s .35s both}.cta{animation-delay:.5s}.spin{animation:up .8s .7s both}
-@keyframes ken{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
-@keyframes lift{from{transform:translateY(110%)}}
-@keyframes up{from{opacity:0;transform:translateY(26px)}}
-@keyframes rot{to{transform:rotate(360deg)}}
-@keyframes slide{to{transform:translateX(-50%)}}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(53,208,127,.6)}100%{box-shadow:0 0 0 12px rgba(53,208,127,0)}}
-@keyframes star{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.stars span{opacity:1;transform:none}}
-@media(max-width:1100px){.links{display:none}.langsel{margin-left:auto}}
-@media(max-width:860px){
- .links{display:none}.navin{height:58px;gap:10px}.langsel{margin-left:auto}.nav .btn{display:none}
- .heroin{padding:120px 0 96px}.cta .map{display:none}.spin{width:104px;height:104px;right:16px;bottom:auto;top:92px}.spin .core{inset:26px;font-size:21px}.spin text{font-size:15px}
- h1{font-size:clamp(40px,calc(16.9vw*.8),120px)}h1 .l2 i{-webkit-text-stroke-width:1.5px}
- section{padding:70px 0}.split,.find{grid-template-columns:1fr;gap:34px}.frame{position:relative;top:0;margin-right:22px}
- .stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--rule);padding:26px 6px}.stat:last-child{border-bottom:0}
- .grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:1/3}
- .ways{grid-template-columns:1fr}.revbtns{margin-left:0}.sv{grid-template-columns:52px 1fr}.sv em{display:none}.sv .ic{width:52px;height:52px}
- .mapbox{min-height:320px}.end{padding:80px 0}
- .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 12px;background:var(--dark)}
- .mbar .btn{justify-content:center;padding:13px 10px}body{padding-bottom:72px}
-}
+.tc.rv{transition:opacity .8s calc(var(--i)*.07s),transform .2s ease-out}
+@media(max-width:1000px){.links{display:none}nav .wrap{gap:10px}select{margin-left:auto}
+ .hero .in{grid-template-columns:1fr;padding:120px 0 96px;gap:30px}.tkwrap{justify-self:start}
+ .tours{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-20px;padding:6px 20px 18px;perspective:none}
+ .tc,.tc:nth-child(1),.tc:nth-child(2){flex:0 0 78%;aspect-ratio:3/4;scroll-snap-align:center}
+ .steps,.con{grid-template-columns:1fr}
+ .plane{--rx:50deg}.pin b{font-size:11.5px;padding:4px 8px}.pin i{height:22px}.pin.base i{height:34px}
+ .bar{display:flex;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:60}.bar .btn{flex:1;justify-content:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.5)}
+ nav .btn{display:none}}
+@media(max-width:560px){.ticket .big strong{font-size:34px}.plane{width:118%;margin-left:-9%}}
+@media(prefers-reduced-motion:reduce){.hero .ph{animation:none}.rv{opacity:1;transform:none}.in .rt{animation:none;stroke-dashoffset:0}.pin{opacity:1}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="demo" data-u="demo"></div>
-<nav class="nav" id="nav"><div class="wrap navin">
+<div class="demo" data-t="demo"></div>
+<nav id="nav"><div class="wrap">
  <a class="brand" href="#top">MA NA VAN <b>Tours</b></a>
- <div class="links"><a href="#main" data-s="svH"></a><a href="#gallery" data-p="nav2"></a><a href="#reviews" data-p="nav3"></a><a href="#find" data-p="nav4"></a></div>
- <label class="langsel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.800 0 18M12 3c-3 3.2-3 14.800 0 18"/></svg><select id="langs" aria-label="Language"></select></label>
- <a class="btn sm tel" href="#" data-u="call"></a>
+ <div class="links"><a href="#tours" data-t="nTours"></a><a href="#routes" data-t="nRoute"></a><a href="#reviews" data-t="nRev"></a><a href="#contact" data-t="nCon"></a></div>
+ <select id="langs" aria-label="Language"></select>
+ <a class="btn p sm wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-2-1.200 7.400 7.400 0 0 1-1.400-1.700c-.1-.2 0-.4.1-.5l.4-.4.200-.4a.500.500 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.800 2.800 0 0 0-.9 2.100 4.900 4.900 0 0 0 1 2.600 11.200 11.200 0 0 0 4.300 3.800c.6.300 1.100.4 1.400.5a3.400 3.400 0 0 0 1.600.1 2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .1-1.200c0-.1-.2-.2-.4-.3z"/></svg><span>WhatsApp</span></a>
 </div></nav>
+
 <header class="hero" id="top">
- <img class="bg" src="https://images.unsplash.com/photo-1622383693127-a8d29be7ab7d?w=1800&fit=crop&q=70&auto=format" alt="" fetchpriority="high">
- <div class="heroin"><div class="wrap">
-  <div class="pills"><span class="pill" id="status"><i class="dot"></i><span id="statusText"></span></span><a class="pill map" href="#">★ 5.0 · 113 <span data-p="stReviews"></span></a></div>
-  <h1><span class="ln"><i>MA NA VAN</i></span><span class="ln l2"><i>Tours</i></span></h1>
-  <p class="lead" data-s="lead"></p>
-  <div class="cta"><a class="btn" href="#main" id="cta1"></a><a class="btn ghost tel" href="#" data-u="call"></a><a class="btn ghost map" href="#" data-u="dir"></a></div>
- </div></div>
- <div class="spin" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#c" textLength="508">MA NA VAN TOURS ✦ BATUMI ✦ MA NA VAN TOURS ✦ BATUMI ✦ </textPath></text></svg><a class="core map" href="#" tabindex="-1">5.0</a></div>
-</header>
-<div class="mq" aria-hidden="true"><div id="mq"></div></div>
-<div class="wrap"><div class="stats">
- <div class="stat rv"><b data-count="5.0" data-dec="1">5.0</b><span data-p="stRating"></span></div>
- <div class="stat rv d1"><b data-count="113" data-dec="0">113</b><span data-p="stReviews"></span></div>
- <div class="stat rv d2"><b id="stH"></b><span id="stHL"></span></div>
-</div></div>
-<section id="main"><div class="wrap">
- <h2 class="rv" data-s="svH"></h2><p class="sub rv d1" id="mainSub"></p>
- <div class="split">
-  <div class="frame rv"><div class="ph"><img src="https://images.unsplash.com/photo-1761927206868-58fedbcdaf0d?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></div></div>
-  <div class="rv d1" id="mainBody"></div>
- </div>
-</div></section>
-<section class="dark" id="gallery"><div class="wrap">
- <h2 class="rv" data-p="gal"></h2><p class="sub rv d1" data-p="galNote"></p>
- <div class="grid"><figure class="rv d0"><img src="https://images.unsplash.com/photo-1761927206868-58fedbcdaf0d?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d1"><img src="https://images.unsplash.com/photo-1563284223-333497472e88?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d2"><img src="https://images.unsplash.com/photo-1643792412669-f7900db4e0c1?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d0"><img src="https://images.unsplash.com/photo-1625566360146-918001e76064?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure></div>
-</div></section>
-<div class="rev" id="reviews"><div class="wrap revin rv">
- <div class="big" data-count="5.0" data-dec="1">5.0</div>
- <div><div class="stars" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p><b>113</b> <span data-p="stReviews"></span></p></div>
- <div class="revbtns"><a class="btn map" href="#" data-x="revRead"></a><a class="btn w" id="revWrite" href="#" data-x="revWrite"></a></div>
-</div></div>
-<section id="find"><div class="wrap">
- <h2 class="rv" data-x="find"></h2>
- <div class="find">
-  <div class="mapbox rv"><p>Tchaikovsky St 40, Batumi</p><a class="btn line map" href="#" data-x="openMap"></a><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=MA+NA+VAN+Tours%2C+Tchaikovsky+St+40%2C+Batumi&z=16&output=embed"></iframe></div>
-  <div class="info rv d1">
-   <p><b data-u="cA"></b><br>Tchaikovsky St 40, Batumi</p>
-   <p><b data-u="cP"></b><br><a class="tel" href="#">+995 511 71 85 16</a></p>
-   <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul>
-   <a class="btn map" href="#" data-u="dir"></a>
+ <div class="ph" id="ph"></div>
+ <svg class="ridge" id="r1" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path fill="#082a30" fill-opacity=".45" d="M0 220V150l120-70 90 50 130-110 110 90 100-60 140 100 120-120 130 110 110-70 120 90 130-80 140 70v100z"/></svg>
+ <svg class="ridge" id="r2" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path fill="#082a30" d="M0 160v-50l160-60 120 50 150-80 130 70 170-50 140 60 160-70 150 60 130-40 130 50v60z"/></svg>
+ <div class="in">
+  <div>
+   <h1><span>MA NA VAN</span><span class="l2">Tours</span></h1>
+   <p class="lead" id="lead"></p>
+   <div class="acts"><a class="btn p wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-2-1.200 7.400 7.400 0 0 1-1.400-1.700c-.1-.2 0-.4.1-.5l.4-.4.200-.4a.500.500 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.800 2.800 0 0 0-.9 2.100 4.900 4.900 0 0 0 1 2.600 11.200 11.200 0 0 0 4.300 3.800c.6.300 1.100.4 1.400.5a3.400 3.400 0 0 0 1.600.1 2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .1-1.200c0-.1-.2-.2-.4-.3z"/></svg><span data-t="cta"></span></a><a class="btn g" href="#tours" data-t="cta2"></a></div>
   </div>
+  <div class="tkwrap"><div class="ticket" id="ticket">
+   <div class="row"><div class="big"><small data-t="tk2"></small><strong>5.0</strong><div class="stars" aria-hidden="true">★★★★★</div></div><div class="big"><small data-t="tk3"></small><strong data-count="113">113</strong></div></div>
+   <hr>
+   <div class="row"><div><small data-t="tk1"></small><strong data-t="tk1v"></strong></div><div><small data-t="tk4"></small><strong data-t="tk4v"></strong></div></div>
+  </div></div>
+ </div>
+</header>
+
+<section id="tours"><div class="wrap">
+ <div class="head rv"><div><h2 data-t="nTours"></h2><p class="sub" id="toursL"></p></div></div>
+ <div class="tours" id="tourGrid"></div>
+ <p class="note" data-t="note"></p>
+</div></section>
+
+<section class="mapsec" id="routes"><div class="wrap">
+ <div class="rv"><h2 data-t="mapH"></h2><p class="sub" id="mapL"></p></div>
+ <div class="stage rv" id="stage"><div class="plane" id="plane">
+  <svg viewBox="0 0 1000 526" aria-hidden="true"><path class="land" d="M15.9 60.4 L50.7 23.4 L144.9 35.1 L246.4 91.6 L318.8 97.4 L405.8 97.4 L521.7 163.6 L587.0 222.1 L666.7 185.1 L724.6 185.1 L768.1 194.8 L840.6 233.8 L826.1 292.2 L913.0 340.9 L949.3 360.4 L927.5 409.1 L985.5 467.6 L949.3 516.3 L869.6 487.0 L782.6 438.3 L739.1 471.5 L710.1 487.0 L623.2 487.0 L521.7 502.6 L478.3 467.6 L427.5 428.6 L376.8 438.3 L304.3 428.6 L239.1 424.7 L246.4 399.4 L268.1 350.7 L260.9 302.0 L224.6 194.8 L173.9 146.1 L58.0 97.4Z"/><path class="land2" d="M15.9 60.4 L50.7 23.4 L144.9 35.1 L246.4 91.6 L318.8 97.4 L405.8 97.4 L521.7 163.6 L587.0 222.1 L666.7 185.1 L724.6 185.1 L768.1 194.8 L840.6 233.8 L826.1 292.2 L913.0 340.9 L949.3 360.4 L927.5 409.1 L985.5 467.6 L949.3 516.3 L869.6 487.0 L782.6 438.3 L739.1 471.5 L710.1 487.0 L623.2 487.0 L521.7 502.6 L478.3 467.6 L427.5 428.6 L376.8 438.3 L304.3 428.6 L239.1 424.7 L246.4 399.4 L268.1 350.7 L260.9 302.0 L224.6 194.8 L173.9 146.1 L58.0 97.4Z" transform="translate(500 263) scale(.86) translate(-500 -263)"/><path class="land2" d="M15.9 60.4 L50.7 23.4 L144.9 35.1 L246.4 91.6 L318.8 97.4 L405.8 97.4 L521.7 163.6 L587.0 222.1 L666.7 185.1 L724.6 185.1 L768.1 194.8 L840.6 233.8 L826.1 292.2 L913.0 340.9 L949.3 360.4 L927.5 409.1 L985.5 467.6 L949.3 516.3 L869.6 487.0 L782.6 438.3 L739.1 471.5 L710.1 487.0 L623.2 487.0 L521.7 502.6 L478.3 467.6 L427.5 428.6 L376.8 438.3 L304.3 428.6 L239.1 424.7 L246.4 399.4 L268.1 350.7 L260.9 302.0 L224.6 194.8 L173.9 146.1 L58.0 97.4Z" transform="translate(500 263) scale(.7) translate(-500 -263)"/><path class="rt" style="--i:0" d="M252.2 399.4 Q300.8 366.8 349.3 401.3"/><path class="rt" style="--i:1" d="M252.2 399.4 Q305.8 290.2 359.4 251.3"/><path class="rt" style="--i:2" d="M252.2 399.4 Q329.0 296.4 405.8 278.6"/><path class="rt" style="--i:3" d="M252.2 399.4 Q331.1 219.7 410.1 126.6"/><path class="rt" style="--i:4" d="M252.2 399.4 Q378.2 322.6 504.3 362.4"/><path class="rt" style="--i:5" d="M252.2 399.4 Q480.5 301.5 708.7 385.7"/><path class="rt" style="--i:6" d="M252.2 399.4 Q469.6 213.4 687.0 202.6"/></svg>
+  <div class="pin" style="--i:0;left:34.93%;top:76.29%"><b>Khulo</b><i></i><u></u></div><div class="pin" style="--i:1;left:35.94%;top:47.78%"><b>Martvili</b><i></i><u></u></div><div class="pin" style="--i:2;left:40.58%;top:52.97%"><b>Kutaisi</b><i></i><u></u></div><div class="pin" style="--i:3;left:41.01%;top:24.07%"><b>Mestia</b><i></i><u></u></div><div class="pin" style="--i:4;left:50.43%;top:68.9%"><b>Borjomi</b><i></i><u></u></div><div class="pin" style="--i:5;left:70.87%;top:73.33%"><b>Tbilisi</b><i></i><u></u></div><div class="pin" style="--i:6;left:68.7%;top:38.52%"><b>Kazbegi</b><i></i><u></u></div><div class="pin base" style="--i:0;left:25.22%;top:75.93%"><b>Batumi</b><i></i><u></u></div>
+ </div></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head rv"><h2 data-t="stH"></h2></div>
+ <div class="steps rv" id="steps"></div>
+</div></section>
+
+<section class="rev" id="reviews"><div class="wrap">
+ <div class="rv"><div class="stars" aria-hidden="true">★★★★★</div><h2 id="rvH"></h2><p id="rvL"></p></div>
+ <div class="acts rv"><a class="btn d map" data-t="read"></a><a class="btn d" id="revWrite" data-t="write"></a></div>
+</div></section>
+
+<section id="contact"><div class="wrap con">
+ <div class="mapbox rv"><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=MA+NA+VAN+Tours%2C+Tchaikovsky+St+40%2C+Batumi&z=15&output=embed"></iframe></div>
+ <div class="info rv">
+  <h2 data-t="conH"></h2><p data-t="conL" style="color:#c9d6cd"></p>
+  <dl><dt data-t="hours"></dt><dd id="hrs"></dd><dt data-t="nCon"></dt><dd>+995 511 71 85 16</dd><dt>📍</dt><dd>Tchaikovsky St 40, Batumi</dd></dl>
+  <div class="acts"><a class="btn p wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-2-1.200 7.400 7.400 0 0 1-1.400-1.700c-.1-.2 0-.4.1-.5l.4-.4.200-.4a.500.500 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.800 2.800 0 0 0-.9 2.100 4.900 4.900 0 0 0 1 2.600 11.200 11.200 0 0 0 4.300 3.800c.6.300 1.100.4 1.400.5a3.400 3.400 0 0 0 1.600.1 2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .1-1.200c0-.1-.2-.2-.4-.3z"/></svg><span data-t="wa"></span></a><a class="btn g tel" data-t="call"></a><a class="btn g map" data-t="dir"></a></div>
  </div>
 </div></section>
-<section class="dark end"><div class="wrap">
- <h2 class="rv" id="endH"></h2>
- <div class="ways">
-  <a class="way tel rv" href="#"><b data-x="wCall"></b><span>+995 511 71 85 16</span></a>
-  <a class="way wa rv d1" href="#"><b data-x="wWa"></b><span>WhatsApp</span></a>
-  <a class="way map rv d2" href="#"><b data-x="wCome"></b><span>Tchaikovsky 40</span></a>
- </div>
-</div></section>
-<footer><div class="wrap">© <span id="y"></span> MA NA VAN Tours, Batumi</div></footer>
-<div class="mbar"><a class="btn tel" href="#" data-u="call"></a><a class="btn ghost wa" href="#">WhatsApp</a></div>
+<footer>© <span id="y"></span> MA NA VAN Tours · Batumi</footer>
+<div class="bar"><a class="btn p wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-2-1.200 7.400 7.400 0 0 1-1.400-1.700c-.1-.2 0-.4.1-.5l.4-.4.200-.4a.500.500 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.800 2.800 0 0 0-.9 2.100 4.900 4.900 0 0 0 1 2.600 11.200 11.200 0 0 0 4.300 3.800c.6.300 1.100.4 1.400.5a3.400 3.400 0 0 0 1.600.1 2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .1-1.200c0-.1-.2-.2-.4-.3z"/></svg><span>WhatsApp</span></a><a class="btn d tel" data-t="call"></a></div>
+
 <script>
-const BIZ={"phone": "995511718516", "phoneShow": "+995 511 71 85 16", "open": 8.0, "close": 23.5, "h24": false, "pid": "ChIJ25vFldmHZ0ARNWYBcWmVpsQ", "reviews": 113, "rating": 5.0, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=MA+NA+VAN+Tours+Batumi&query_place_id=ChIJ25vFldmHZ0ARNWYBcWmVpsQ"}, UI={"en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}, "tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}, "hy": {"rate": "Google վարկանիշ", "revBtn": "Read the reviews on Google", "call": "Զանգել", "today": "Today", "demo": "Ցուցադրական տարբերակ։ Ցանկը օրինակ է, բովանդակությունն ու գները որոշում եք դուք։", "dir": "Երթուղի", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Հասցե", "cP": "Հեռախոս", "cH": "Աշխատանքային ժամեր", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Հիմա բաց է", "closed": "Հիմա փակ է", "hi": "Բարև ձեզ, կցանկանայի տեղեկություն ստանալ։", "m_hello": "Hello, this is", "lang": "HY"}, "zh": {"rate": "Google 评分", "revBtn": "Read the reviews on Google", "call": "致电", "today": "Today", "demo": "演示预览。列表仅为示例,内容和价格由您决定。", "dir": "查看路线", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "地址", "cP": "电话", "cH": "营业时间", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "营业中", "closed": "已打烊", "hi": "您好,我想咨询一下。", "m_hello": "Hello, this is", "lang": "中文"}, "es": {"rate": "Valoración en Google", "revBtn": "Read the reviews on Google", "call": "Llamar", "today": "Today", "demo": "Vista previa de demostración. La lista es un ejemplo; usted decide el contenido y los precios.", "dir": "Cómo llegar", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Dirección", "cP": "Teléfono", "cH": "Horario", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Abierto ahora", "closed": "Cerrado ahora", "hi": "Hola, quisiera información.", "m_hello": "Hello, this is", "lang": "ES"}, "hi": {"rate": "Google रेटिंग", "revBtn": "Read the reviews on Google", "call": "कॉल करें", "today": "Today", "demo": "डेमो प्रीव्यू। सूची केवल उदाहरण है, सामग्री और कीमतें आप तय करते हैं।", "dir": "रास्ता देखें", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "पता", "cP": "फ़ोन", "cH": "खुलने का समय", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "अभी खुला है", "closed": "अभी बंद है", "hi": "नमस्ते, मुझे कुछ जानकारी चाहिए।", "m_hello": "Hello, this is", "lang": "हिं"}}, S={"form": "booking", "tr": {"lead": "Günübirlik ve çok günlü turlar, özel şoför ve havalimanı transferi. Tarihinizi yazın, programı ve fiyatı hemen gönderelim.", "cta": "WhatsApp'tan yer ayırt", "svH": "Turlar", "svL": "Tarih ve kişi sayısını WhatsApp'tan yazın, fiyatı hemen iletelim.", "bH": "Rezervasyon", "bL": "", "pick": "Tur", "sv": [["Dağlık Acara", "Mahuntseti şelalesi ve Kraliçe Tamara köprüsü"], ["Batum şehir turu", "Eski şehir, bulvar ve botanik bahçesi"], ["Martvili ve Prometheus", "Kanyon ve mağara, günübirlik"], ["Gonio ve Sarpi", "Kale ve sahil"], ["Özel şoför ve transfer", "Havalimanı karşılama, şehirler arası yolculuk"], ["Çok günlü turlar", "Svaneti, Tiflis ve Kazbegi"]]}, "en": {"lead": "Day trips and multi-day tours, private drivers and airport transfers. Send us your dates and we reply with a plan and a price.", "cta": "Book on WhatsApp", "svH": "Tours", "svL": "Send your dates and group size on WhatsApp for a price.", "bH": "Booking", "bL": "", "pick": "Tour", "sv": [["Mountainous Adjara", "Makhuntseti waterfall and Queen Tamar bridge"], ["Batumi city tour", "Old town, the boulevard and the botanical garden"], ["Martvili and Prometheus", "Canyon and cave in one day"], ["Gonio and Sarpi", "The fortress and the coast"], ["Private driver and transfers", "Airport pick-up and rides between cities"], ["Multi-day tours", "Svaneti, Tbilisi and Kazbegi"]]}, "ru": {"lead": "Однодневные и многодневные туры, частный водитель и трансфер из аэропорта. Напишите даты, и мы пришлём программу и цену.", "cta": "Забронировать в WhatsApp", "svH": "Туры", "svL": "Напишите в WhatsApp даты и количество человек, и мы назовём цену.", "bH": "Бронирование", "bL": "", "pick": "Тур", "sv": [["Горная Аджария", "Водопад Махунцети и мост царицы Тамары"], ["Обзорная экскурсия по Батуми", "Старый город, бульвар и ботанический сад"], ["Мартвили и Прометей", "Каньон и пещера за один день"], ["Гонио и Сарпи", "Крепость и побережье"], ["Частный водитель и трансфер", "Встреча в аэропорту и поездки между городами"], ["Многодневные туры", "Сванетия, Тбилиси и Казбеги"]]}, "ka": {"lead": "ერთდღიანი და მრავალდღიანი ტურები, პირადი მძღოლი და აეროპორტის ტრანსფერი. მოგვწერეთ თარიღები და გამოგიგზავნით პროგრამასა და ფასს.", "cta": "დაჯავშნა WhatsApp-ით", "svH": "ტურები", "svL": "მოგვწერეთ თარიღები და ადამიანების რაოდენობა WhatsApp-ზე და გეტყვით ფასს.", "bH": "დაჯავშნა", "bL": "", "pick": "ტური", "sv": [["მთიანი აჭარა", "მახუნცეთის ჩანჩქერი და თამარის ხიდი"], ["ბათუმის ტური", "ძველი ქალაქი, ბულვარი და ბოტანიკური ბაღი"], ["მარტვილი და პრომეთე", "კანიონი და მღვიმე ერთ დღეში"], ["გონიო და სარფი", "ციხე და სანაპირო"], ["პირადი მძღოლი და ტრანსფერი", "აეროპორტში დახვედრა და ქალაქებს შორის მგზავრობა"], ["მრავალდღიანი ტურები", "სვანეთი, თბილისი და ყაზბეგი"]]}, "hy": {"lead": "Մեկօրյա և բազմօրյա տուրեր, անձնական վարորդ և օդանավակայանի տրանսֆեր։ Գրեք ձեր ամսաթվերը, և մենք կուղարկենք ծրագիրն ու գինը։", "svH": "Տուրեր", "svL": "Գինն իմանալու համար WhatsApp-ով գրեք ամսաթվերը և մարդկանց թիվը։", "sv": [["Լեռնային Աջարիա", ""], ["Բաթումիի քաղաքային տուր", ""], ["Մարտվիլի և Պրոմեթևս", ""], ["Գոնիո և Սարփի", ""], ["Անձնական վարորդ և տրանսֆեր", ""], ["Բազմօրյա տուրեր", ""]]}, "zh": {"lead": "一日游和多日游、私人司机和机场接送。告诉我们您的日期,我们会回复行程和价格。", "svH": "旅游线路", "svL": "请通过 WhatsApp 告知日期和人数,获取报价。", "sv": [["阿扎尔山区", ""], ["巴统城市游", ""], ["马尔特维利峡谷和普罗米修斯洞", ""], ["戈尼奥和萨尔皮", ""], ["私人司机和接送", ""], ["多日游", ""]]}, "es": {"lead": "Excursiones de un día y de varios días, conductor privado y traslados al aeropuerto. Envíenos sus fechas y le respondemos con un plan y un precio.", "svH": "Tours", "svL": "Envíenos sus fechas y el número de personas por WhatsApp y le damos precio.", "sv": [["Ayaria de montaña", ""], ["Visita por Batumi", ""], ["Martvili y Prometeo", ""], ["Gonio y Sarpi", ""], ["Conductor privado y traslados", ""], ["Tours de varios días", ""]]}, "hi": {"lead": "एक दिन और कई दिनों के टूर, निजी ड्राइवर और एयरपोर्ट ट्रांसफ़र। अपनी तारीखें भेजें, हम योजना और कीमत बताएँगे।", "svH": "टूर", "svL": "कीमत के लिए WhatsApp पर अपनी तारीखें और लोगों की संख्या भेजें।", "sv": [["पहाड़ी अजारा", ""], ["बटूमी सिटी टूर", ""], ["मार्टविली और प्रोमेथियस", ""], ["गोनियो और सरपी", ""], ["निजी ड्राइवर और ट्रांसफ़र", ""], ["कई दिनों के टूर", ""]]}}, ORDER=["en", "ru", "ka", "tr", "hy", "zh", "es", "hi"], MENU={}, NOTE={"en": "The list is an example, you decide the services and prices.", "ru": "Список приведён для примера, услуги и цены задаёте вы.", "ka": "სია მაგალითია, მომსახურებასა და ფასებს თქვენ ადგენთ.", "tr": "Liste örnektir; hizmetleri ve fiyatları siz belirlersiniz.", "hy": "Ցանկը օրինակ է, ծառայություններն ու գները որոշում եք դուք։", "zh": "列表仅为示例,服务和价格由您决定。", "es": "La lista es un ejemplo; usted decide los servicios y los precios.", "hi": "सूची केवल उदाहरण है, सेवाएँ और कीमतें आप तय करते हैं।"}, FX={"en": {"openMap": "Open in Maps", "seeMenu": "See the menu", "find": "Find us", "revN": "reviews on Google", "revRead": "Read reviews", "revWrite": "Write a review", "waysOrder": "To order", "waysTable": "To reserve a table", "wCall": "Call us", "wWa": "Message us", "wCome": "Drop by", "deliv": "Your Wolt, Glovo and Bolt Food links go here."}, "ru": {"openMap": "Открыть на карте", "seeMenu": "Смотреть меню", "find": "Как нас найти", "revN": "отзывов в Google", "revRead": "Читать отзывы", "revWrite": "Оставить отзыв", "waysOrder": "Чтобы заказать", "waysTable": "Чтобы забронировать стол", "wCall": "Позвоните", "wWa": "Напишите", "wCome": "Заходите", "deliv": "Сюда добавим ваши ссылки на Wolt, Glovo и Bolt Food."}, "ka": {"openMap": "რუკაზე გახსნა", "seeMenu": "მენიუს ნახვა", "find": "როგორ მოგვაგნოთ", "revN": "შეფასება Google-ზე", "revRead": "შეფასებების ნახვა", "revWrite": "შეფასების დაწერა", "waysOrder": "შესაკვეთად", "waysTable": "მაგიდის დასაჯავშნად", "wCall": "დაგვირეკეთ", "wWa": "მოგვწერეთ", "wCome": "გვეწვიეთ", "deliv": "აქ დაემატება თქვენი Wolt, Glovo და Bolt Food ბმულები."}, "tr": {"openMap": "Haritada aç", "seeMenu": "Menüyü gör", "find": "Bizi bulun", "revN": "Google yorumu", "revRead": "Yorumları oku", "revWrite": "Yorum yaz", "waysOrder": "Sipariş vermek için", "waysTable": "Masa ayırtmak için", "wCall": "Arayın", "wWa": "Yazın", "wCome": "Uğrayın", "deliv": "Wolt, Glovo ve Bolt Food linkleriniz buraya eklenir."}, "hy": {"openMap": "Բացել քարտեզում", "seeMenu": "Տեսնել ճաշացանկը", "find": "Ինչպես գտնել մեզ", "revN": "կարծիք Google-ում", "revRead": "Կարդալ կարծիքները", "revWrite": "Գրել կարծիք", "waysOrder": "Պատվիրելու համար", "waysTable": "Սեղան պատվիրելու համար", "wCall": "Զանգահարեք", "wWa": "Գրեք մեզ", "wCome": "Այցելեք մեզ", "deliv": "Այստեղ կավելացվեն ձեր Wolt, Glovo և Bolt Food հղումները։"}, "zh": {"openMap": "在地图中打开", "seeMenu": "查看菜单", "find": "如何找到我们", "revN": "条 Google 评价", "revRead": "查看评价", "revWrite": "写评价", "waysOrder": "如何下单", "waysTable": "如何订位", "wCall": "致电我们", "wWa": "给我们留言", "wCome": "到店光临", "deliv": "这里将添加您的 Wolt、Glovo 和 Bolt Food 链接。"}, "es": {"openMap": "Abrir en Maps", "seeMenu": "Ver la carta", "find": "Dónde estamos", "revN": "reseñas en Google", "revRead": "Leer reseñas", "revWrite": "Escribir una reseña", "waysOrder": "Para pedir", "waysTable": "Para reservar mesa", "wCall": "Llámenos", "wWa": "Escríbanos", "wCome": "Visítenos", "deliv": "Aquí irán sus enlaces de Wolt, Glovo y Bolt Food."}, "hi": {"openMap": "मैप में खोलें", "seeMenu": "मेन्यू देखें", "find": "हमें कैसे ढूँढें", "revN": "Google समीक्षाएँ", "revRead": "समीक्षाएँ पढ़ें", "revWrite": "समीक्षा लिखें", "waysOrder": "ऑर्डर करने के लिए", "waysTable": "टेबल बुक करने के लिए", "wCall": "कॉल करें", "wWa": "संदेश भेजें", "wCome": "आइए", "deliv": "यहाँ आपके Wolt, Glovo और Bolt Food लिंक जोड़े जाएँगे।"}}, PX={"en": {"svNote": "The list is an example, you decide the services and prices.", "stRating": "Google rating", "stReviews": "Google reviews", "stHours": "Opening hours", "stOpen": "7 days a week", "gal": "Gallery", "galNote": "Sample photos. The real site uses your own.", "contact": "Get in touch", "book": "Message on WhatsApp", "scroll": "Scroll down", "nav2": "Gallery", "nav3": "Reviews", "nav4": "Contact"}, "ru": {"svNote": "Список приведён для примера, услуги и цены задаёте вы.", "stRating": "Рейтинг в Google", "stReviews": "отзывов в Google", "stHours": "Часы работы", "stOpen": "7 дней в неделю", "gal": "Галерея", "galNote": "Фото для примера. На настоящем сайте будут ваши.", "contact": "Свяжитесь с нами", "book": "Написать в WhatsApp", "scroll": "Листайте вниз", "nav2": "Галерея", "nav3": "Отзывы", "nav4": "Контакты"}, "ka": {"svNote": "სია მაგალითია, მომსახურებასა და ფასებს თქვენ ადგენთ.", "stRating": "Google რეიტინგი", "stReviews": "შეფასება Google-ზე", "stHours": "სამუშაო საათები", "stOpen": "კვირაში 7 დღე", "gal": "გალერეა", "galNote": "ფოტოები მაგალითია. ნამდვილ საიტზე თქვენი ფოტოები იქნება.", "contact": "დაგვიკავშირდით", "book": "მოგვწერეთ WhatsApp-ზე", "scroll": "ჩამოსქროლეთ", "nav2": "გალერეა", "nav3": "შეფასებები", "nav4": "კონტაქტი"}, "tr": {"svNote": "Liste örnektir; hizmetleri ve fiyatları siz belirlersiniz.", "stRating": "Google puanı", "stReviews": "Google yorumu", "stHours": "Çalışma saatleri", "stOpen": "Haftanın 7 günü", "gal": "Galeri", "galNote": "Fotoğraflar örnektir. Asıl sitede sizin fotoğraflarınız yer alır.", "contact": "Bize ulaşın", "book": "WhatsApp'tan yazın", "scroll": "Aşağı kaydır", "nav2": "Galeri", "nav3": "Yorumlar", "nav4": "İletişim"}, "hy": {"svNote": "Ցանկը օրինակ է, ծառայություններն ու գները որոշում եք դուք։", "stRating": "Google վարկանիշ", "stReviews": "կարծիք Google-ում", "stHours": "Աշխատանքային ժամեր", "stOpen": "Շաբաթը 7 օր", "gal": "Պատկերասրահ", "galNote": "Լուսանկարները օրինակ են։ Իրական կայքում կլինեն ձեր լուսանկարները։", "contact": "Կապվեք մեզ հետ", "book": "Գրել WhatsApp-ով", "scroll": "Ոլորեք ներքև", "nav2": "Պատկերասրահ", "nav3": "Կարծիքներ", "nav4": "Կապ"}, "zh": {"svNote": "列表仅为示例,服务和价格由您决定。", "stRating": "Google 评分", "stReviews": "条 Google 评价", "stHours": "营业时间", "stOpen": "每周七天", "gal": "图库", "galNote": "图片仅为示例,正式网站将使用您自己的照片。", "contact": "联系我们", "book": "WhatsApp 留言", "scroll": "向下滚动", "nav2": "图库", "nav3": "评价", "nav4": "联系"}, "es": {"svNote": "La lista es un ejemplo; usted decide los servicios y los precios.", "stRating": "Valoración en Google", "stReviews": "reseñas en Google", "stHours": "Horario", "stOpen": "7 días a la semana", "gal": "Galería", "galNote": "Fotos de ejemplo. El sitio real usará las suyas.", "contact": "Contacto", "book": "Escribir por WhatsApp", "scroll": "Desplácese hacia abajo", "nav2": "Galería", "nav3": "Reseñas", "nav4": "Contacto"}, "hi": {"svNote": "सूची केवल उदाहरण है, सेवाएँ और कीमतें आप तय करते हैं।", "stRating": "Google रेटिंग", "stReviews": "Google समीक्षाएँ", "stHours": "खुलने का समय", "stOpen": "हफ़्ते के सातों दिन", "gal": "गैलरी", "galNote": "तस्वीरें केवल उदाहरण हैं। असली साइट पर आपकी अपनी तस्वीरें होंगी।", "contact": "संपर्क करें", "book": "WhatsApp पर संदेश", "scroll": "नीचे स्क्रॉल करें", "nav2": "गैलरी", "nav3": "समीक्षाएँ", "nav4": "संपर्क"}}, ICONS=["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M144,52a20,20,0,1,1,20,20A20,20,0,0,1,144,52Zm49.44,55.92a8,8,0,0,0-13.77,0l-33,55.75-21-35.67H50.35L8,200H248Z\" opacity=\"0.2\"/><path d=\"M164,80a28,28,0,1,0-28-28A28,28,0,0,0,164,80Zm0-40a12,12,0,1,1-12,12A12,12,0,0,1,164,40Zm90.88,155.92-54.56-92.08A15.87,15.87,0,0,0,186.55,96h0a15.85,15.85,0,0,0-13.76,7.84L146.63,148l-44.84-76.1a16,16,0,0,0-27.58,0L1.11,195.94A8,8,0,0,0,8,208H248a8,8,0,0,0,6.88-12.08ZM88,80l23.57,40H64.43ZM22,192l33-56h66l33,56Zm150.57,0-16.66-28.28L186.55,112,234,192Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M128,32a96,96,0,1,0,96,96A96,96,0,0,0,128,32Zm16,112L80,176l32-64,64-32Z\" opacity=\"0.2\"/><path d=\"M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216ZM172.42,72.84l-64,32a8.05,8.05,0,0,0-3.58,3.58l-32,64A8,8,0,0,0,80,184a8.1,8.1,0,0,0,3.58-.84l64-32a8.05,8.05,0,0,0,3.58-3.58l32-64a8,8,0,0,0-10.74-10.74ZM138,138,97.89,158.11,118,118l40.15-20.07Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,200a24,24,0,1,1-24-24A24,24,0,0,1,224,200Z\" opacity=\"0.2\"/><path d=\"M200,168a32.06,32.06,0,0,0-31,24H72a32,32,0,0,1,0-64h96a40,40,0,0,0,0-80H72a8,8,0,0,0,0,16h96a24,24,0,0,1,0,48H72a48,48,0,0,0,0,96h97a32,32,0,1,0,31-40Zm0,48a16,16,0,1,1,16-16A16,16,0,0,1,200,216Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,48V92.69a8,8,0,0,1-2.34,5.65L192,112V224H152V168a24,24,0,0,0-48,0v56H64V112L50.34,98.34A8,8,0,0,1,48,92.69V48a8,8,0,0,1,8-8H80V72h32V40h32V72h32V40h24A8,8,0,0,1,208,48Z\" opacity=\"0.2\"/><path d=\"M216,216H200V115.31L211.31,104A15.86,15.86,0,0,0,216,92.69V48a16,16,0,0,0-16-16H176a8,8,0,0,0-8,8V64H152V40a8,8,0,0,0-8-8H112a8,8,0,0,0-8,8V64H88V40a8,8,0,0,0-8-8H56A16,16,0,0,0,40,48V92.69A15.86,15.86,0,0,0,44.69,104L56,115.31V216H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16ZM69.66,106.34,56,92.69V48H72V72a8,8,0,0,0,8,8h32a8,8,0,0,0,8-8V48h16V72a8,8,0,0,0,8,8h32a8,8,0,0,0,8-8V48h16V92.69l-13.66,13.65A8,8,0,0,0,184,112V216H160V168a32,32,0,0,0-64,0v48H72V112A8,8,0,0,0,69.66,106.34ZM144,216H112V168a16,16,0,0,1,32,0Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M88,176a24,24,0,1,1-24-24A24,24,0,0,1,88,176Zm104-24a24,24,0,1,0,24,24A24,24,0,0,0,192,152ZM162.34,74.34A8,8,0,0,0,156.69,72H44.28a8,8,0,0,0-6.66,3.56L8,120H208Z\" opacity=\"0.2\"/><path d=\"M240,112H211.31L168,68.69A15.86,15.86,0,0,0,156.69,64H44.28A16,16,0,0,0,31,71.12L1.34,115.56A8.07,8.07,0,0,0,0,120v48a16,16,0,0,0,16,16H33a32,32,0,0,0,62,0h66a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V128A16,16,0,0,0,240,112ZM44.28,80H156.69l32,32H23ZM64,192a16,16,0,1,1,16-16A16,16,0,0,1,64,192Zm128,0a16,16,0,1,1,16-16A16,16,0,0,1,192,192Zm48-24H223a32,32,0,0,0-62,0H95a32,32,0,0,0-62,0H16V128H240Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M160,72V216L96,184V40Z\" opacity=\"0.2\"/><path d=\"M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM104,52.94l48,24V203.06l-48-24ZM40,62.25l48-12v127.5l-48,12Zm176,131.5-48,12V78.25l48-12Z\"/></svg>"], KIND="service";
+const BIZ={"phone": "995511718516", "open": 8.0, "close": 23.5, "h24": false, "pid": "ChIJ25vFldmHZ0ARNWYBcWmVpsQ", "reviews": 113, "rating": 5.0, "city": "Batumi", "map": "https://www.google.com/maps/search/?api=1&query=MA+NA+VAN+Tours+Batumi&query_place_id=ChIJ25vFldmHZ0ARNWYBcWmVpsQ"}, T={"en": {"nTours": "Tours", "nRoute": "Routes", "nRev": "Reviews", "nCon": "Contact", "call": "Call", "cta": "Plan my trip on WhatsApp", "cta2": "See the tours", "tk1": "Pick-up", "tk1v": "From your hotel", "tk2": "Google rating", "tk3": "Reviews", "tk4": "Reply", "tk4v": "On WhatsApp", "ask": "Ask about this tour", "dur": ["Full day", "Half day", "Any time", "2 to 7 days"], "mapH": "Where we go", "mapL": "Every route starts at your hotel in {city}.", "stH": "How booking works", "st": [["Send your dates", "Write on WhatsApp with your dates and the number of people."], ["Get a plan and a price", "We reply with the route, the car and the price."], ["We pick you up", "Your driver meets you at your hotel at the agreed time."]], "rvH": "Rated {r} on Google", "rvL": "{n} reviews from guests", "read": "Read reviews", "write": "Write a review", "conH": "Tell us your dates", "conL": "We answer on WhatsApp every day.", "hours": "Hours", "dir": "Directions", "wa": "WhatsApp", "demo": "Sample page. Tours, photos and prices are placeholders until you send yours.", "waT": "Hello! I'd like to ask about this tour: {t}. My dates: ", "waH": "Hello! I'd like to plan a trip. My dates: ", "note": "Prices on request, per car or per person."}, "ru": {"nTours": "Туры", "nRoute": "Маршруты", "nRev": "Отзывы", "nCon": "Контакты", "call": "Позвонить", "cta": "Спланировать поездку в WhatsApp", "cta2": "Смотреть туры", "tk1": "Встреча", "tk1v": "У вашего отеля", "tk2": "Рейтинг в Google", "tk3": "Отзывы", "tk4": "Ответ", "tk4v": "В WhatsApp", "ask": "Спросить об этом туре", "dur": ["Целый день", "Полдня", "В любое время", "От 2 до 7 дней"], "mapH": "Куда мы ездим", "mapL": "Каждый маршрут начинается от вашего отеля ({city}).", "stH": "Как забронировать", "st": [["Напишите даты", "Напишите в WhatsApp даты поездки и количество человек."], ["Получите план и цену", "Мы пришлём маршрут, автомобиль и цену."], ["Мы заберём вас", "Водитель встретит вас у отеля в назначенное время."]], "rvH": "Оценка {r} в Google", "rvL": "{n} отзывов гостей", "read": "Читать отзывы", "write": "Оставить отзыв", "conH": "Напишите нам даты", "conL": "Отвечаем в WhatsApp каждый день.", "hours": "Часы работы", "dir": "Маршрут", "wa": "WhatsApp", "demo": "Пример страницы. Туры, фото и цены условные, пока вы не пришлёте свои.", "waT": "Здравствуйте! Хочу узнать об этом туре: {t}. Мои даты: ", "waH": "Здравствуйте! Хочу спланировать поездку. Мои даты: ", "note": "Цены по запросу, за автомобиль или за человека."}, "ka": {"nTours": "ტურები", "nRoute": "მარშრუტები", "nRev": "შეფასებები", "nCon": "კონტაქტი", "call": "დარეკვა", "cta": "დაგეგმეთ მოგზაურობა WhatsApp-ით", "cta2": "ტურების ნახვა", "tk1": "დახვედრა", "tk1v": "თქვენი სასტუმროდან", "tk2": "Google რეიტინგი", "tk3": "შეფასებები", "tk4": "პასუხი", "tk4v": "WhatsApp-ზე", "ask": "იკითხეთ ამ ტურზე", "dur": ["მთელი დღე", "ნახევარი დღე", "ნებისმიერ დროს", "2-დან 7 დღემდე"], "mapH": "სად დავდივართ", "mapL": "ყველა მარშრუტი იწყება თქვენი სასტუმროდან ({city}).", "stH": "როგორ დავჯავშნოთ", "st": [["მოგვწერეთ თარიღები", "მოგვწერეთ WhatsApp-ზე თარიღები და ადამიანების რაოდენობა."], ["მიიღეთ გეგმა და ფასი", "გამოგიგზავნით მარშრუტს, მანქანასა და ფასს."], ["ჩვენ წაგიყვანთ", "მძღოლი დაგხვდებათ სასტუმროსთან შეთანხმებულ დროს."]], "rvH": "Google-ზე შეფასება {r}", "rvL": "სტუმრების {n} შეფასება", "read": "შეფასებების ნახვა", "write": "შეფასების დაწერა", "conH": "მოგვწერეთ თქვენი თარიღები", "conL": "WhatsApp-ზე ყოველდღე გპასუხობთ.", "hours": "სამუშაო საათები", "dir": "მარშრუტი", "wa": "WhatsApp", "demo": "ნიმუში გვერდი. ტურები, ფოტოები და ფასები პირობითია, სანამ თქვენსას გამოგვიგზავნით.", "waT": "გამარჯობა! მაინტერესებს ეს ტური: {t}. ჩემი თარიღები: ", "waH": "გამარჯობა! მინდა მოგზაურობის დაგეგმვა. ჩემი თარიღები: ", "note": "ფასები მოთხოვნით, მანქანაზე ან ერთ ადამიანზე."}, "tr": {"nTours": "Turlar", "nRoute": "Rotalar", "nRev": "Yorumlar", "nCon": "İletişim", "call": "Ara", "cta": "Gezimi WhatsApp'tan planla", "cta2": "Turlara bak", "tk1": "Karşılama", "tk1v": "Otelinizden", "tk2": "Google puanı", "tk3": "Yorum", "tk4": "Yanıt", "tk4v": "WhatsApp'tan", "ask": "Bu turu sor", "dur": ["Tam gün", "Yarım gün", "Her zaman", "2 ile 7 gün"], "mapH": "Nerelere gidiyoruz", "mapL": "Her rota {city} şehrindeki otelinizden başlar.", "stH": "Rezervasyon nasıl yapılır", "st": [["Tarihinizi yazın", "WhatsApp'tan tarihlerinizi ve kişi sayısını yazın."], ["Programı ve fiyatı alın", "Rotayı, aracı ve fiyatı size iletelim."], ["Sizi alalım", "Şoförünüz kararlaştırılan saatte otelinizde olur."]], "rvH": "Google'da {r} puan", "rvL": "Misafirlerden {n} yorum", "read": "Yorumları oku", "write": "Yorum yaz", "conH": "Tarihinizi bize yazın", "conL": "WhatsApp'tan her gün yanıt veriyoruz.", "hours": "Çalışma saatleri", "dir": "Yol tarifi", "wa": "WhatsApp", "demo": "Örnek sayfa. Siz kendinizinkileri gönderene kadar turlar, fotoğraflar ve fiyatlar temsilidir.", "waT": "Merhaba! Şu tur hakkında bilgi almak istiyorum: {t}. Tarihlerim: ", "waH": "Merhaba! Bir gezi planlamak istiyorum. Tarihlerim: ", "note": "Fiyatlar araç ya da kişi başı, talep üzerine."}, "hy": {"nTours": "Տուրեր", "nRoute": "Երթուղիներ", "nRev": "Կարծիքներ", "nCon": "Կապ", "call": "Զանգել", "cta": "Պլանավորել ուղևորությունը WhatsApp-ով", "cta2": "Տեսնել տուրերը", "tk1": "Դիմավորում", "tk1v": "Ձեր հյուրանոցից", "tk2": "Google վարկանիշ", "tk3": "Կարծիքներ", "tk4": "Պատասխան", "tk4v": "WhatsApp-ով", "ask": "Հարցնել այս տուրի մասին", "dur": ["Ամբողջ օր", "Կես օր", "Ցանկացած ժամանակ", "2-ից 7 օր"], "mapH": "Ուր ենք գնում", "mapL": "Բոլոր երթուղիները սկսվում են ձեր հյուրանոցից ({city})։", "stH": "Ինչպես ամրագրել", "st": [["Գրեք ձեր ամսաթվերը", "Գրեք WhatsApp-ով ամսաթվերը և մարդկանց թիվը։"], ["Ստացեք ծրագիր և գին", "Կուղարկենք երթուղին, մեքենան և գինը։"], ["Մենք կդիմավորենք ձեզ", "Վարորդը կսպասի ձեր հյուրանոցի մոտ պայմանավորված ժամին։"]], "rvH": "Գնահատական {r} Google-ում", "rvL": "{n} կարծիք հյուրերից", "read": "Կարդալ կարծիքները", "write": "Գրել կարծիք", "conH": "Գրեք մեզ ձեր ամսաթվերը", "conL": "Պատասխանում ենք WhatsApp-ով ամեն օր։", "hours": "Աշխատանքային ժամեր", "dir": "Երթուղի", "wa": "WhatsApp", "demo": "Նմուշ էջ։ Տուրերը, լուսանկարները և գները պայմանական են, մինչև ուղարկեք ձերը։", "waT": "Բարև Ձեզ։ Ուզում եմ հարցնել այս տուրի մասին՝ {t}։ Իմ ամսաթվերը՝ ", "waH": "Բարև Ձեզ։ Ուզում եմ ուղևորություն պլանավորել։ Իմ ամսաթվերը՝ ", "note": "Գները՝ ըստ հարցման, մեքենայի կամ մեկ անձի համար։"}, "zh": {"nTours": "线路", "nRoute": "路线图", "nRev": "评价", "nCon": "联系", "call": "致电", "cta": "通过 WhatsApp 规划行程", "cta2": "查看线路", "tk1": "接送", "tk1v": "从您的酒店出发", "tk2": "Google 评分", "tk3": "评价", "tk4": "回复", "tk4v": "通过 WhatsApp", "ask": "咨询这条线路", "dur": ["全天", "半天", "随时", "2 至 7 天"], "mapH": "我们去哪里", "mapL": "每条线路都从您在{city}的酒店出发。", "stH": "如何预订", "st": [["发送您的日期", "通过 WhatsApp 告诉我们日期和人数。"], ["获取行程和价格", "我们会回复路线、车辆和价格。"], ["我们来接您", "司机会在约定时间到酒店接您。"]], "rvH": "Google 评分 {r}", "rvL": "{n} 条游客评价", "read": "查看评价", "write": "写评价", "conH": "告诉我们您的日期", "conL": "我们每天通过 WhatsApp 回复。", "hours": "营业时间", "dir": "导航", "wa": "WhatsApp", "demo": "示例页面。在您提供资料之前,线路、照片和价格仅为示例。", "waT": "您好!我想咨询这条线路:{t}。我的日期:", "waH": "您好!我想规划一次行程。我的日期:", "note": "价格请咨询,按车或按人计费。"}, "es": {"nTours": "Tours", "nRoute": "Rutas", "nRev": "Opiniones", "nCon": "Contacto", "call": "Llamar", "cta": "Planear mi viaje por WhatsApp", "cta2": "Ver los tours", "tk1": "Recogida", "tk1v": "En su hotel", "tk2": "Valoración en Google", "tk3": "Opiniones", "tk4": "Respuesta", "tk4v": "Por WhatsApp", "ask": "Preguntar por este tour", "dur": ["Día completo", "Medio día", "Cuando quiera", "De 2 a 7 días"], "mapH": "A dónde vamos", "mapL": "Todas las rutas salen de su hotel en {city}.", "stH": "Cómo reservar", "st": [["Envíe sus fechas", "Escríbanos por WhatsApp con sus fechas y el número de personas."], ["Reciba un plan y un precio", "Le respondemos con la ruta, el coche y el precio."], ["Le recogemos", "Su conductor le espera en el hotel a la hora acordada."]], "rvH": "Valorado con {r} en Google", "rvL": "{n} opiniones de viajeros", "read": "Leer opiniones", "write": "Escribir una opinión", "conH": "Díganos sus fechas", "conL": "Respondemos por WhatsApp todos los días.", "hours": "Horario", "dir": "Cómo llegar", "wa": "WhatsApp", "demo": "Página de muestra. Los tours, fotos y precios son de ejemplo hasta que envíe los suyos.", "waT": "¡Hola! Quiero preguntar por este tour: {t}. Mis fechas: ", "waH": "¡Hola! Quiero planear un viaje. Mis fechas: ", "note": "Precios a consultar, por coche o por persona."}, "hi": {"nTours": "टूर", "nRoute": "रूट", "nRev": "समीक्षाएँ", "nCon": "संपर्क", "call": "कॉल करें", "cta": "WhatsApp पर यात्रा की योजना बनाएँ", "cta2": "टूर देखें", "tk1": "पिक-अप", "tk1v": "आपके होटल से", "tk2": "Google रेटिंग", "tk3": "समीक्षाएँ", "tk4": "जवाब", "tk4v": "WhatsApp पर", "ask": "इस टूर के बारे में पूछें", "dur": ["पूरा दिन", "आधा दिन", "किसी भी समय", "2 से 7 दिन"], "mapH": "हम कहाँ जाते हैं", "mapL": "हर रूट {city} में आपके होटल से शुरू होता है।", "stH": "बुकिंग कैसे करें", "st": [["अपनी तारीखें भेजें", "WhatsApp पर अपनी तारीखें और लोगों की संख्या लिखें।"], ["योजना और कीमत पाएँ", "हम रूट, गाड़ी और कीमत बताएँगे।"], ["हम आपको लेने आएँगे", "ड्राइवर तय समय पर आपके होटल पर मिलेगा।"]], "rvH": "Google पर {r} रेटिंग", "rvL": "मेहमानों की {n} समीक्षाएँ", "read": "समीक्षाएँ पढ़ें", "write": "समीक्षा लिखें", "conH": "हमें अपनी तारीखें बताएँ", "conL": "हम हर दिन WhatsApp पर जवाब देते हैं।", "hours": "समय", "dir": "रास्ता", "wa": "WhatsApp", "demo": "नमूना पेज। जब तक आप अपने नहीं भेजते, टूर, फ़ोटो और कीमतें केवल उदाहरण हैं।", "waT": "नमस्ते! मैं इस टूर के बारे में पूछना चाहता हूँ: {t}। मेरी तारीखें: ", "waH": "नमस्ते! मैं यात्रा की योजना बनाना चाहता हूँ। मेरी तारीखें: ", "note": "कीमतें पूछने पर, प्रति गाड़ी या प्रति व्यक्ति।"}}, S={"en": {"lead": "Day trips and multi-day tours, private drivers and airport transfers. Send us your dates and we reply with a plan and a price.", "svL": "Send your dates and group size on WhatsApp for a price.", "sv": [["Mountainous Adjara", "Makhuntseti waterfall and Queen Tamar bridge"], ["Batumi city tour", "Old town, the boulevard and the botanical garden"], ["Martvili and Prometheus", "Canyon and cave in one day"], ["Gonio and Sarpi", "The fortress and the coast"], ["Private driver and transfers", "Airport pick-up and rides between cities"], ["Multi-day tours", "Svaneti, Tbilisi and Kazbegi"]]}, "ru": {"lead": "Однодневные и многодневные туры, частный водитель и трансфер из аэропорта. Напишите даты, и мы пришлём программу и цену.", "svL": "Напишите в WhatsApp даты и количество человек, и мы назовём цену.", "sv": [["Горная Аджария", "Водопад Махунцети и мост царицы Тамары"], ["Обзорная экскурсия по Батуми", "Старый город, бульвар и ботанический сад"], ["Мартвили и Прометей", "Каньон и пещера за один день"], ["Гонио и Сарпи", "Крепость и побережье"], ["Частный водитель и трансфер", "Встреча в аэропорту и поездки между городами"], ["Многодневные туры", "Сванетия, Тбилиси и Казбеги"]]}, "ka": {"lead": "ერთდღიანი და მრავალდღიანი ტურები, პირადი მძღოლი და აეროპორტის ტრანსფერი. მოგვწერეთ თარიღები და გამოგიგზავნით პროგრამასა და ფასს.", "svL": "მოგვწერეთ თარიღები და ადამიანების რაოდენობა WhatsApp-ზე და გეტყვით ფასს.", "sv": [["მთიანი აჭარა", "მახუნცეთის ჩანჩქერი და თამარის ხიდი"], ["ბათუმის ტური", "ძველი ქალაქი, ბულვარი და ბოტანიკური ბაღი"], ["მარტვილი და პრომეთე", "კანიონი და მღვიმე ერთ დღეში"], ["გონიო და სარფი", "ციხე და სანაპირო"], ["პირადი მძღოლი და ტრანსფერი", "აეროპორტში დახვედრა და ქალაქებს შორის მგზავრობა"], ["მრავალდღიანი ტურები", "სვანეთი, თბილისი და ყაზბეგი"]]}, "tr": {"lead": "Günübirlik ve çok günlü turlar, özel şoför ve havalimanı transferi. Tarihinizi yazın, programı ve fiyatı hemen gönderelim.", "svL": "Tarih ve kişi sayısını WhatsApp'tan yazın, fiyatı hemen iletelim.", "sv": [["Dağlık Acara", "Mahuntseti şelalesi ve Kraliçe Tamara köprüsü"], ["Batum şehir turu", "Eski şehir, bulvar ve botanik bahçesi"], ["Martvili ve Prometheus", "Kanyon ve mağara, günübirlik"], ["Gonio ve Sarpi", "Kale ve sahil"], ["Özel şoför ve transfer", "Havalimanı karşılama, şehirler arası yolculuk"], ["Çok günlü turlar", "Svaneti, Tiflis ve Kazbegi"]]}, "hy": {"lead": "Մեկօրյա և բազմօրյա տուրեր, անձնական վարորդ և օդանավակայանի տրանսֆեր։ Գրեք ձեր ամսաթվերը, և մենք կուղարկենք ծրագիրն ու գինը։", "svL": "Գինն իմանալու համար WhatsApp-ով գրեք ամսաթվերը և մարդկանց թիվը։", "sv": [["Լեռնային Աջարիա", ""], ["Բաթումիի քաղաքային տուր", ""], ["Մարտվիլի և Պրոմեթևս", ""], ["Գոնիո և Սարփի", ""], ["Անձնական վարորդ և տրանսֆեր", ""], ["Բազմօրյա տուրեր", ""]]}, "zh": {"lead": "一日游和多日游、私人司机和机场接送。告诉我们您的日期,我们会回复行程和价格。", "svL": "请通过 WhatsApp 告知日期和人数,获取报价。", "sv": [["阿扎尔山区", ""], ["巴统城市游", ""], ["马尔特维利峡谷和普罗米修斯洞", ""], ["戈尼奥和萨尔皮", ""], ["私人司机和接送", ""], ["多日游", ""]]}, "es": {"lead": "Excursiones de un día y de varios días, conductor privado y traslados al aeropuerto. Envíenos sus fechas y le respondemos con un plan y un precio.", "svL": "Envíenos sus fechas y el número de personas por WhatsApp y le damos precio.", "sv": [["Ayaria de montaña", ""], ["Visita por Batumi", ""], ["Martvili y Prometeo", ""], ["Gonio y Sarpi", ""], ["Conductor privado y traslados", ""], ["Tours de varios días", ""]]}, "hi": {"lead": "एक दिन और कई दिनों के टूर, निजी ड्राइवर और एयरपोर्ट ट्रांसफ़र। अपनी तारीखें भेजें, हम योजना और कीमत बताएँगे।", "svL": "कीमत के लिए WhatsApp पर अपनी तारीखें और लोगों की संख्या भेजें।", "sv": [["पहाड़ी अजारा", ""], ["बटूमी सिटी टूर", ""], ["मार्टविली और प्रोमेथियस", ""], ["गोनियो और सरपी", ""], ["निजी ड्राइवर और ट्रांसफ़र", ""], ["कई दिनों के टूर", ""]]}}, ORDER=["en", "ru", "ka", "tr", "hy", "zh", "es", "hi"], CARDS=["https://images.unsplash.com/photo-1622727000710-e2845bf37f68?w=1100&h=1100&fit=crop&q=70&auto=format", "https://images.unsplash.com/photo-1761927206868-58fedbcdaf0d?w=1100&h=1100&fit=crop&q=70&auto=format", "https://images.unsplash.com/photo-1631042602884-fc2156c6a902?w=1100&h=1100&fit=crop&q=70&auto=format", "https://images.unsplash.com/photo-1643792412669-f7900db4e0c1?w=1100&h=1100&fit=crop&q=70&auto=format", "https://images.unsplash.com/photo-1780572996344-496dc19d0114?w=1100&h=1100&fit=crop&q=70&auto=format", "https://images.unsplash.com/photo-1569498283068-140e58143192?w=1100&h=1100&fit=crop&q=70&auto=format"], DUR=[0, 1, 0, 1, 2, 3];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const wa=m=>"https://wa.me/"+BIZ.phone+"?text="+encodeURIComponent(m);
 const hm=x=>{const h=Math.floor(x)%24,m=Math.round((x-Math.floor(x))*60);return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")};
-let lang=ORDER[0],tab=0;
-function items(){const c=MENU[lang][tab];$("#items").innerHTML=c[1].map(n=>`<div class="item"><span>${n}</span><i></i><em>₾ ··</em></div>`).join("")}
+const WAI=`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-2-1.200 7.400 7.400 0 0 1-1.400-1.700c-.1-.2 0-.4.1-.5l.4-.4.200-.4a.500.500 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.800 2.800 0 0 0-.9 2.100 4.900 4.900 0 0 0 1 2.600 11.200 11.200 0 0 0 4.300 3.800c.6.300 1.100.4 1.400.5a3.400 3.400 0 0 0 1.600.1 2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .1-1.200c0-.1-.2-.2-.4-.3z"/></svg>`;
+const fine=matchMedia("(hover:hover) and (pointer:fine)").matches,still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function tilt(el,max){if(!fine||still)return;el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.setProperty("--ry",(x*max)+"deg");el.style.setProperty("--rx",(-y*max)+"deg")});el.addEventListener("pointerleave",()=>{el.style.setProperty("--rx","0deg");el.style.setProperty("--ry","0deg")})}
 function render(l){
- lang=l;const u=UI[l],s=S[l],x=FX[l],p=PX[l];document.documentElement.lang=l;
- $$("[data-u]").forEach(e=>e.textContent=u[e.dataset.u]);
- $$("[data-s]").forEach(e=>e.textContent=s[e.dataset.s]);
- $$("[data-x]").forEach(e=>e.textContent=x[e.dataset.x]);
- $$("[data-p]").forEach(e=>e.textContent=p[e.dataset.p]);
- $("#langs").value=l;
- const span=BIZ.h24?"24/7":(BIZ.open==null?"":hm(BIZ.open)+" – "+hm(BIZ.close));
- $("#stH").textContent=span||"7/7";$("#stH").classList.toggle("sm",span.length>5);$("#stHL").textContent=span?p.stHours:p.stOpen;
- let names;
- if(KIND==="food"){
-  $("#cta1").textContent=x.seeMenu;$("#mainSub").textContent=NOTE[l];
-  $("#mainBody").innerHTML=`<div class="tabs" role="tablist">${MENU[l].map((c,i)=>`<button role="tab" aria-selected="${i===tab}" data-i="${i}">${c[0]}</button>`).join("")}</div><div class="items" id="items"></div>`;
-  items();$$(".tabs button").forEach(b=>b.addEventListener("click",()=>{tab=+b.dataset.i;$$(".tabs button").forEach(o=>o.setAttribute("aria-selected",o===b));items()}));
-  names=MENU[l].flatMap(c=>c[1]);$("#endH").textContent=S.form==="order"?x.waysOrder:x.waysTable;
- }else{
-  $("#cta1").textContent=s.svH;$("#mainSub").textContent=s.svL;
-  $("#mainBody").innerHTML=`<div class="cards">${s.sv.map((v,i)=>`<div class="sv"><div class="ic">${ICONS[i%ICONS.length]}</div><div><b>${v[0]}</b><p>${v[1]}</p></div><em>${BIZ.prices&&BIZ.prices[i]?BIZ.prices[i]:"₾ ··"}</em></div>`).join("")}</div><p class="note">${NOTE[l]}</p>`;
-  names=s.sv.map(v=>v[0]);$("#endH").textContent=p.contact;
- }
- const m=names.map(n=>`<span>${n}</span>`).join("");$("#mq").innerHTML=m+m+m+m;
- $$(".wa").forEach(a=>{a.href=wa(u.hi);a.target="_blank";a.rel="noopener"});
- const sEl=$("#status");
- if(BIZ.h24){sEl.className="pill open";$("#statusText").textContent=u.open+" · 24/7"}
- else if(BIZ.open==null){sEl.style.display="none"}
- else{const t=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
-  const now=(+t[0])+(+t[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
-  sEl.className="pill "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
- {const fmt=new Intl.DateTimeFormat(l,{weekday:"long",timeZone:"UTC"});const today=new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Asia/Tbilisi"}).format(new Date());const keys=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
-  $("#hoursList").innerHTML=keys.map((k,i)=>{const d=fmt.format(new Date(Date.UTC(2024,0,1+i)));return `<li class="${k===today?"now":""}"><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span><span>${span||"–"}</span></li>`}).join("")}
+ const t=T[l],s=S[l];document.documentElement.lang=l;$("#langs").value=l;
+ $$("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+ $("#lead").textContent=s.lead;$("#toursL").textContent=s.svL;$("#mapL").textContent=t.mapL.replace("{city}",BIZ.city);
+ $("#rvH").textContent=t.rvH.replace("{r}",BIZ.rating.toFixed(1));$("#rvL").textContent=t.rvL.replace("{n}",BIZ.reviews);
+ $("#hrs").textContent=BIZ.h24?"24/7":hm(BIZ.open)+" – "+hm(BIZ.close);
+ $("#tourGrid").innerHTML=s.sv.map((v,i)=>`<article class="tc rv in" style="--i:${i}"><img src="${CARDS[i]}" alt="" loading="lazy"><span class="chip">${t.dur[DUR[i]]}</span><div class="tx"><h3>${v[0]}</h3><p>${v[1]||""}</p><a class="go" target="_blank" rel="noopener" href="${wa(t.waT.replace("{t}",v[0]))}">${WAI}${t.ask}</a></div></article>`).join("");
+ $$(".tc").forEach(c=>tilt(c,9));
+ $("#steps").innerHTML=t.st.map(x=>`<div class="step"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join("");
+ $$(".wa").forEach(a=>{a.href=wa(t.waH);a.target="_blank";a.rel="noopener"});
 }
 const NAMES={ka:"ქართული",en:"English",ru:"Русский",tr:"Türkçe",hy:"Հայերեն",zh:"中文",es:"Español",hi:"हिन्दी"};
 $("#langs").innerHTML=ORDER.map(l=>`<option value="${l}">${NAMES[l]||l}</option>`).join("");
-$("#langs").addEventListener("change",e=>{tab=0;render(e.target.value)});
+$("#langs").addEventListener("change",e=>render(e.target.value));
 $$(".map").forEach(a=>{a.href=BIZ.map;a.target="_blank";a.rel="noopener"});
 $$(".tel").forEach(a=>a.href="tel:+"+BIZ.phone);
 {const w=$("#revWrite");w.href="https://search.google.com/local/writereview?placeid="+BIZ.pid;w.target="_blank";w.rel="noopener"}
 $("#y").textContent=new Date().getFullYear();
 const qp=new URLSearchParams(location.search).get("lang");render(ORDER.includes(qp)?qp:ORDER[0]);
-// nav
-const nav=$("#nav"),dm=$(".demo");const onS=()=>{nav.classList.toggle("solid",scrollY>60);nav.style.top=Math.max(0,dm.offsetHeight-scrollY)+"px"};addEventListener("scroll",onS,{passive:true});onS();
-// reveal + counters
-const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
-function count(el){const to=parseFloat(el.dataset.count),dec=+el.dataset.dec;if(still||!isFinite(to))return;const t0=performance.now(),d=1400;
- (function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(f);else el.textContent=dec?to.toFixed(dec):String(to)})(t0)}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-count]").forEach(count);if(e.target.matches("[data-count]"))count(e.target);io.unobserve(e.target)}}),{threshold:.15});
-$$(".rv").forEach(e=>io.observe(e));
+tilt($("#ticket"),14);
+// nav + hero parallax
+const nav=$("#nav"),dm=$(".demo"),ph=$("#ph"),r1=$("#r1"),r2=$("#r2");
+const onS=()=>{const y=scrollY;nav.classList.toggle("solid",y>60);nav.style.top=Math.max(0,dm.offsetHeight-y)+"px";if(!still&&y<innerHeight*1.2){ph.style.translate="0 "+(y*.22)+"px";r1.style.transform="translateY("+(y*.12)+"px)";r2.style.transform="translateY("+(y*.04)+"px)"}};
+addEventListener("scroll",onS,{passive:true});onS();
+// 3d map follows the pointer
+const plane=$("#plane"),stage=$("#stage");
+$$(".rt").forEach(p=>{p.setAttribute("pathLength","1")});
+if(fine&&!still){stage.addEventListener("pointermove",e=>{const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;plane.style.setProperty("--rz",(-7+x*16)+"deg");plane.style.setProperty("--rx",(56-y*12)+"deg")});stage.addEventListener("pointerleave",()=>{plane.style.setProperty("--rz","-7deg");plane.style.setProperty("--rx","56deg")})}
+function count(el){const to=parseFloat(el.dataset.count);if(still||!isFinite(to))return;const t0=performance.now(),d=1500;(function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=Math.round(to*e);if(k<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+$$(".rv:not(.tc)").forEach(e=>io.observe(e));$$("[data-count]").forEach(count);
 </script>
 </body>
 </html>
