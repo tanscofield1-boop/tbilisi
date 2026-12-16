@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACE Barbershop | Tbilisi</title>
+<meta name="description" content="ACE Barbershop, Zakaria Paliashvili St 85, Tbilisi.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/oswald@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/onest@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-sans-georgian@5/700.css">
+<style>
+:root{--bg:#0F1420;--card:#19202F;--ink:#F1EEE6;--mute:#A5ADBD;--a1:#F2B33D;--a2:#F2B33D;--rule:#2A3346;--dark:#0F1420;--light:#F7F4EE;
+ --display:"Oswald Variable","Noto Sans Georgian","Arial Narrow",sans-serif;
+ --body:"Onest Variable","Noto Sans Georgian",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.55;overflow-x:clip}
+html{overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.demo{background:#000;color:#fff;font-size:12.5px;text-align:center;padding:6px 14px;position:relative;z-index:30}
+/* nav */
+.nav{position:fixed;left:0;right:0;top:0;z-index:20;transition:background .3s,box-shadow .3s,transform .3s;color:#fff}
+.nav.solid{background:var(--dark);box-shadow:0 6px 30px rgba(0,0,0,.25)}
+.navin{display:flex;align-items:center;gap:22px;height:68px}
+.brand{font-family:var(--display);font-weight:700;font-size:22px;text-decoration:none;text-transform:uppercase;letter-spacing:.2px;white-space:nowrap}
+.brand b{color:var(--a1h,#F2B33D)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;font-weight:600}
+.links a{text-decoration:none;opacity:.85;position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--a1h,#F2B33D);transition:right .25s}
+.links a:hover{opacity:1}.links a:hover::after{right:0}
+.langsel{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border-radius:999px;padding:8px 12px 8px 14px;backdrop-filter:blur(6px);cursor:pointer}
+.langsel select{font:inherit;font-size:14px;font-weight:700;color:#fff;background:transparent;border:0;cursor:pointer;padding-right:4px;outline-offset:6px}
+.langsel select option{color:#111;background:#fff}
+.btn{font:inherit;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;padding:16px 28px;border-radius:999px;background:var(--a1);color:var(--on1,#111111);transition:transform .15s,box-shadow .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.28);filter:brightness(1.08)}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7);backdrop-filter:blur(6px)}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.sm{padding:10px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--dark)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0,rgba(0,0,0,.32) 28%,rgba(0,0,0,.62) 60%,rgba(0,0,0,.93) 100%)}
+.heroin{position:relative;z-index:2;width:100%;padding:150px 0 70px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;text-decoration:none}
+.dot{width:10px;height:10px;border-radius:50%;background:#aaa}
+.open .dot{background:#35D07F;animation:pulse 1.8s infinite}.closed .dot{background:#FF5A5F}
+h1{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(44px,calc(14.0vw*.92),190px);line-height:.92;letter-spacing:-1.5px}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .ln i{display:block;font-style:normal}
+h1 .l2 i{color:transparent;-webkit-text-stroke:2px #fff}
+@supports not (-webkit-text-stroke:2px #fff){h1 .l2 i{color:var(--a1h,#F2B33D)}}
+.lead{font-size:clamp(18px,1.6vw,22px);max-width:52ch;margin:24px 0 30px;opacity:.92}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.spin{position:absolute;right:5vw;bottom:70px;z-index:2;width:150px;height:150px}
+.spin svg{width:100%;height:100%;animation:rot 22s linear infinite}
+.spin text{font-family:var(--body);font-weight:700;font-size:13.5px;letter-spacing:3px;fill:#fff;text-transform:uppercase}
+.spin .core{position:absolute;inset:38px;border-radius:50%;background:var(--a1);color:var(--on1,#111111);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:30px;text-decoration:none}
+/* marquee */
+.mq{background:var(--a1);color:var(--on1,#111111);overflow:hidden;padding:18px 0;transform:rotate(-1.2deg) scale(1.03);margin-top:-22px;position:relative;z-index:3;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.mq div{display:flex;gap:44px;width:max-content;animation:slide 30s linear infinite;font-family:var(--display);font-weight:700;font-size:clamp(22px,2.6vw,34px);text-transform:uppercase;white-space:nowrap}
+.mq span::after{content:"✦";margin-left:44px;opacity:.7}
+/* sections */
+section{padding:110px 0}
+.eyebrowless{}
+h2{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(38px,5.6vw,76px);line-height:.98;letter-spacing:-1px;margin-bottom:14px}
+.sub{color:var(--mute);font-size:18px;max-width:56ch}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-block:1px solid var(--rule);margin-top:0}
+.stat{padding:44px 26px;border-right:1px solid var(--rule)}.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--a1t,#F2B33D)}
+.stat b.sm{font-size:clamp(30px,3.7vw,54px);line-height:1.56;white-space:nowrap}
+.stat span{color:var(--mute);font-weight:600}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start;margin-top:48px}
+.frame{position:sticky;top:96px}
+.frame .ph{border-radius:26px;overflow:hidden;aspect-ratio:9/11;position:relative;z-index:1}
+.frame .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.frame:hover .ph img{transform:scale(1.06)}
+.frame::before{content:"";position:absolute;inset:26px -22px -22px 26px;border:3px solid var(--a1);border-radius:26px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;border:2px solid var(--rule);background:none;color:var(--ink);cursor:pointer;transition:all .2s}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.items{min-height:230px}
+.item{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid var(--rule);font-size:clamp(19px,2vw,24px);font-weight:600;animation:up .45s both}
+.item:nth-child(2){animation-delay:.06s}.item:nth-child(3){animation-delay:.12s}
+.item i{flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-6px)}
+.item em{font-style:normal;font-family:var(--display);color:var(--a1t,#F2B33D)}
+.note{color:var(--mute);font-size:14.5px;margin-top:18px}
+.cards{display:grid;gap:14px}
+.sv{display:grid;grid-template-columns:64px 1fr auto;gap:18px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:20px 22px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.sv:hover{transform:translateX(8px);border-color:var(--a1);box-shadow:0 14px 34px rgba(0,0,0,.1)}
+.sv .ic{width:64px;height:64px;border-radius:16px;background:var(--a1);color:var(--on1,#111111);display:grid;place-items:center}
+.sv .ic svg{width:32px;height:32px}
+.sv b{font-size:20px;display:block}.sv p{color:var(--mute);font-size:15px}
+.sv em{font-style:normal;font-family:var(--display);font-weight:700;color:var(--a1t,#F2B33D);font-size:18px;white-space:nowrap}
+.dark{background:var(--dark);color:var(--light)}
+.dark .sub{color:rgba(247,244,238,.7)}
+.grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:44px}
+.grid figure{border-radius:22px;overflow:hidden;position:relative}
+.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:2/4}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s}
+.grid figure:hover img{transform:scale(1.08)}
+.rev{background:var(--a1);color:var(--on1,#111111);padding:70px 0;position:relative;overflow:hidden}
+.rev::before{content:"★";position:absolute;right:-40px;top:-120px;font-size:520px;line-height:1;opacity:.1;animation:rot 60s linear infinite}
+.revin{display:flex;align-items:center;gap:30px;flex-wrap:wrap;position:relative}
+.rev .big{font-family:var(--display);font-weight:700;font-size:clamp(84px,13vw,170px);line-height:.85}
+.stars{font-size:34px;letter-spacing:5px}
+.stars span{display:inline-block;opacity:0;transform:scale(0) rotate(-90deg)}
+.in .stars span{animation:star .45s cubic-bezier(.3,1.6,.5,1) forwards}
+.in .stars span:nth-child(2){animation-delay:.1s}.in .stars span:nth-child(3){animation-delay:.2s}.in .stars span:nth-child(4){animation-delay:.3s}.in .stars span:nth-child(5){animation-delay:.4s}
+.rev p{font-size:19px;font-weight:600}
+.revbtns{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.rev .btn{background:var(--dark);color:#fff}.rev .btn.w{background:#fff;color:#111}
+.find{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;margin-top:44px;align-items:stretch}
+.mapbox{position:relative;min-height:440px;border-radius:26px;overflow:hidden;display:grid;place-content:center;justify-items:center;gap:12px;text-align:center;padding:20px;font-weight:700;color:var(--ink);
+ background:linear-gradient(115deg,transparent 46%,#fff 46% 50%,transparent 50%),linear-gradient(25deg,transparent 60%,#fff 60% 63%,transparent 63%),repeating-linear-gradient(0deg,transparent 0 86px,#fff 86px 96px),repeating-linear-gradient(90deg,transparent 0 120px,#fff 120px 132px),#E4DED2}
+.mapbox{color:#111}.mapbox .btn.line{color:#111;box-shadow:inset 0 0 0 2px #111}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.info{background:var(--card);border:1px solid var(--rule);border-radius:26px;padding:30px}
+.info p{margin-bottom:12px}.info a.tel{color:var(--a1t,#F2B33D);font-weight:800;font-size:22px;text-decoration:none}
+.hours{list-style:none;padding:0;margin:0 0 18px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--rule);font-size:15px}
+.hours li.now{font-weight:800;color:var(--a1t,#F2B33D)}
+.end{text-align:center;padding:120px 0 110px}
+.end h2{font-size:clamp(46px,9vw,130px)}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;text-align:left}
+.way{display:block;text-decoration:none;border:1px solid rgba(247,244,238,.25);border-radius:22px;padding:28px;transition:background .25s,transform .25s,color .25s}
+.way:hover{background:var(--a1);color:var(--on1,#111111);transform:translateY(-6px)}
+.way b{display:block;font-family:var(--display);font-size:28px;line-height:1.1;margin-bottom:6px}.way span{opacity:.75}
+footer{background:var(--dark);color:rgba(247,244,238,.6);border-top:1px solid rgba(247,244,238,.14);padding:22px 0 28px;font-size:14px}
+.mbar{display:none}
+/* motion */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+.hero .bg{animation:ken 20s ease-in-out infinite alternate}
+h1 .ln i{animation:lift .9s cubic-bezier(.2,.8,.2,1) both}h1 .l2 i{animation-delay:.12s}
+.pills,.lead,.cta{animation:up .8s .35s both}.cta{animation-delay:.5s}.spin{animation:up .8s .7s both}
+@keyframes ken{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+@keyframes lift{from{transform:translateY(110%)}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+@keyframes rot{to{transform:rotate(360deg)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(53,208,127,.6)}100%{box-shadow:0 0 0 12px rgba(53,208,127,0)}}
+@keyframes star{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.stars span{opacity:1;transform:none}}
+@media(max-width:1100px){.links{display:none}.langsel{margin-left:auto}}
+@media(max-width:860px){
+ .links{display:none}.navin{height:58px;gap:10px}.langsel{margin-left:auto}.nav .btn{display:none}
+ .heroin{padding:120px 0 96px}.cta .map{display:none}.spin{width:104px;height:104px;right:16px;bottom:auto;top:92px}.spin .core{inset:26px;font-size:21px}.spin text{font-size:15px}
+ h1{font-size:clamp(40px,calc(14.0vw*.8),120px)}h1 .l2 i{-webkit-text-stroke-width:1.5px}
+ section{padding:70px 0}.split,.find{grid-template-columns:1fr;gap:34px}.frame{position:relative;top:0;margin-right:22px}
+ .stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--rule);padding:26px 6px}.stat:last-child{border-bottom:0}
+ .grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.grid figure:first-child{grid-row:1/3}.grid figure:last-child{grid-column:1/3}
+ .ways{grid-template-columns:1fr}.revbtns{margin-left:0}.sv{grid-template-columns:52px 1fr}.sv em{display:none}.sv .ic{width:52px;height:52px}
+ .mapbox{min-height:320px}.end{padding:80px 0}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 12px;background:var(--dark)}
+ .mbar .btn{justify-content:center;padding:13px 10px}body{padding-bottom:72px}
+}
+</style>
+</head>
+<body>
+<div class="demo" data-u="demo"></div>
+<nav class="nav" id="nav"><div class="wrap navin">
+ <a class="brand" href="#top">ACE <b>Barbershop</b></a>
+ <div class="links"><a href="#main" data-s="svH"></a><a href="#gallery" data-p="nav2"></a><a href="#reviews" data-p="nav3"></a><a href="#find" data-p="nav4"></a></div>
+ <label class="langsel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.800 0 18M12 3c-3 3.2-3 14.800 0 18"/></svg><select id="langs" aria-label="Language"></select></label>
+ <a class="btn sm tel" href="#" data-u="call"></a>
+</div></nav>
+<header class="hero" id="top">
+ <img class="bg" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1800&fit=crop&q=70&auto=format" alt="" fetchpriority="high">
+ <div class="heroin"><div class="wrap">
+  <div class="pills"><span class="pill" id="status"><i class="dot"></i><span id="statusText"></span></span><a class="pill map" href="#">★ 4.9 · 138 <span data-p="stReviews"></span></a></div>
+  <h1><span class="ln"><i>ACE</i></span><span class="ln l2"><i>Barbershop</i></span></h1>
+  <p class="lead" data-s="lead"></p>
+  <div class="cta"><a class="btn" href="#main" id="cta1"></a><a class="btn ghost tel" href="#" data-u="call"></a><a class="btn ghost map" href="#" data-u="dir"></a></div>
+ </div></div>
+ <div class="spin" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="c" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs><text><textPath href="#c" textLength="508">ACE BARBERSHOP ✦ TBILISI ✦ ACE BARBERSHOP ✦ TBILISI ✦ </textPath></text></svg><a class="core map" href="#" tabindex="-1">4.9</a></div>
+</header>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<div class="wrap"><div class="stats">
+ <div class="stat rv"><b data-count="4.9" data-dec="1">4.9</b><span data-p="stRating"></span></div>
+ <div class="stat rv d1"><b data-count="138" data-dec="0">138</b><span data-p="stReviews"></span></div>
+ <div class="stat rv d2"><b id="stH"></b><span id="stHL"></span></div>
+</div></div>
+<section id="main"><div class="wrap">
+ <h2 class="rv" data-s="svH"></h2><p class="sub rv d1" id="mainSub"></p>
+ <div class="split">
+  <div class="frame rv"><div class="ph"><img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></div></div>
+  <div class="rv d1" id="mainBody"></div>
+ </div>
+</div></section>
+<section class="dark" id="gallery"><div class="wrap">
+ <h2 class="rv" data-p="gal"></h2><p class="sub rv d1" data-p="galNote"></p>
+ <div class="grid"><figure class="rv d0"><img src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d1"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d2"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=900&h=700&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure><figure class="rv d0"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=900&h=1100&fit=crop&q=70&auto=format" alt="" loading="lazy"></figure></div>
+</div></section>
+<div class="rev" id="reviews"><div class="wrap revin rv">
+ <div class="big" data-count="4.9" data-dec="1">4.9</div>
+ <div><div class="stars" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div><p><b>138</b> <span data-p="stReviews"></span></p></div>
+ <div class="revbtns"><a class="btn map" href="#" data-x="revRead"></a><a class="btn w" id="revWrite" href="#" data-x="revWrite"></a></div>
+</div></div>
+<section id="find"><div class="wrap">
+ <h2 class="rv" data-x="find"></h2>
+ <div class="find">
+  <div class="mapbox rv"><p>Zakaria Paliashvili St 85, Tbilisi</p><a class="btn line map" href="#" data-x="openMap"></a><iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=ACE+Barbershop%2C+Zakaria+Paliashvili+St+85%2C+Tbilisi&z=16&output=embed"></iframe></div>
+  <div class="info rv d1">
+   <p><b data-u="cA"></b><br>Zakaria Paliashvili St 85, Tbilisi</p>
+   <p><b data-u="cP"></b><br><a class="tel" href="#">+995 598 44 44 96</a></p>
+   <p><b data-u="cH"></b></p><ul class="hours" id="hoursList"></ul>
+   <a class="btn map" href="#" data-u="dir"></a>
+  </div>
+ </div>
+</div></section>
+<section class="dark end"><div class="wrap">
+ <h2 class="rv" id="endH"></h2>
+ <div class="ways">
+  <a class="way tel rv" href="#"><b data-x="wCall"></b><span>+995 598 44 44 96</span></a>
+  <a class="way wa rv d1" href="#"><b data-x="wWa"></b><span>WhatsApp</span></a>
+  <a class="way map rv d2" href="#"><b data-x="wCome"></b><span>Paliashvili 85</span></a>
+ </div>
+</div></section>
+<footer><div class="wrap">© <span id="y"></span> ACE Barbershop, Tbilisi</div></footer>
+<div class="mbar"><a class="btn tel" href="#" data-u="call"></a><a class="btn ghost wa" href="#">WhatsApp</a></div>
+<script>
+const BIZ={"phone": "995598444496", "phoneShow": "+995 598 44 44 96", "open": 11.0, "close": 20.0, "h24": false, "pid": "ChIJtUiJIQBzREARklDpmCGYkQo", "reviews": 138, "rating": 4.9, "prices": null, "map": "https://www.google.com/maps/search/?api=1&query=ACE+Barbershop+Tbilisi&query_place_id=ChIJtUiJIQBzREARklDpmCGYkQo"}, UI={"en": {"rate": "Google rating", "revBtn": "Read the reviews on Google", "call": "Call", "today": "Today", "demo": "Demo preview. The list is an example, you decide the content and prices.", "dir": "Get directions", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Address", "cP": "Phone", "cH": "Opening hours", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Open now", "closed": "Closed now", "hi": "Hello, I would like some information.", "m_hello": "Hello, this is", "lang": "EN"}, "ru": {"rate": "Рейтинг в Google", "revBtn": "Читать отзывы в Google", "call": "Позвонить", "today": "Сегодня", "demo": "Демо-версия. Список приведён для примера, содержание и цены задаёте вы.", "dir": "Проложить маршрут", "every": "без выходных", "h24": "открыто круглосуточно", "hask": "часы работы уточняйте по телефону", "rev": "{n} отзывов в Google", "ask": "уточняйте", "cA": "Адрес", "cP": "Телефон", "cH": "Часы работы", "name": "Ваше имя", "send": "Открыть сообщение в WhatsApp", "day": "День", "time": "Время", "ppl": "Гостей", "note": "Комментарий", "open": "Сейчас открыто", "closed": "Сейчас закрыто", "hi": "Здравствуйте, хочу уточнить информацию.", "m_hello": "Здравствуйте, это", "lang": "RU"}, "ka": {"rate": "Google რეიტინგი", "revBtn": "შეფასებების ნახვა Google-ში", "call": "დარეკვა", "today": "დღეს", "demo": "სადემონსტრაციო ვერსია. სია მაგალითია, შინაარსს და ფასებს თქვენ ადგენთ.", "dir": "მარშრუტის ნახვა", "every": "კვირის ყოველ დღე", "h24": "ღიაა 24 საათი, ყოველდღე", "hask": "სამუშაო საათებისთვის დაგვირეკეთ", "rev": "{n} შეფასება Google-ში", "ask": "გვკითხეთ", "cA": "მისამართი", "cP": "ტელეფონი", "cH": "სამუშაო საათები", "name": "თქვენი სახელი", "send": "WhatsApp შეტყობინების გახსნა", "day": "დღე", "time": "დრო", "ppl": "სტუმარი", "note": "შენიშვნა", "open": "ახლა ღიაა", "closed": "ახლა დაკეტილია", "hi": "გამარჯობა, ინფორმაცია მაინტერესებს.", "m_hello": "გამარჯობა, მე ვარ", "lang": "ქარ"}, "tr": {"rate": "Google puanı", "revBtn": "Yorumları Google'da oku", "call": "Ara", "today": "Bugün", "demo": "Tanıtım amaçlı önizleme. Liste örnektir, içeriği ve fiyatları siz belirlersiniz.", "dir": "Yol tarifi al", "every": "haftanın her günü", "h24": "7 gün 24 saat açık", "hask": "saatler için arayın", "rev": "Google'da {n} yorum", "ask": "sorunuz", "cA": "Adres", "cP": "Telefon", "cH": "Çalışma saatleri", "name": "Adınız", "send": "WhatsApp mesajını aç", "day": "Gün", "time": "Saat", "ppl": "Kişi", "note": "Notunuz", "open": "Şu an açık", "closed": "Şu an kapalı", "hi": "Merhaba, bilgi almak istiyorum.", "m_hello": "Merhaba, ben", "lang": "TR"}, "hy": {"rate": "Google վարկանիշ", "revBtn": "Read the reviews on Google", "call": "Զանգել", "today": "Today", "demo": "Ցուցադրական տարբերակ։ Ցանկը օրինակ է, բովանդակությունն ու գները որոշում եք դուք։", "dir": "Երթուղի", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Հասցե", "cP": "Հեռախոս", "cH": "Աշխատանքային ժամեր", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Հիմա բաց է", "closed": "Հիմա փակ է", "hi": "Բարև ձեզ, կցանկանայի տեղեկություն ստանալ։", "m_hello": "Hello, this is", "lang": "HY"}, "zh": {"rate": "Google 评分", "revBtn": "Read the reviews on Google", "call": "致电", "today": "Today", "demo": "演示预览。列表仅为示例,内容和价格由您决定。", "dir": "查看路线", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "地址", "cP": "电话", "cH": "营业时间", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "营业中", "closed": "已打烊", "hi": "您好,我想咨询一下。", "m_hello": "Hello, this is", "lang": "中文"}, "es": {"rate": "Valoración en Google", "revBtn": "Read the reviews on Google", "call": "Llamar", "today": "Today", "demo": "Vista previa de demostración. La lista es un ejemplo; usted decide el contenido y los precios.", "dir": "Cómo llegar", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "Dirección", "cP": "Teléfono", "cH": "Horario", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "Abierto ahora", "closed": "Cerrado ahora", "hi": "Hola, quisiera información.", "m_hello": "Hello, this is", "lang": "ES"}, "hi": {"rate": "Google रेटिंग", "revBtn": "Read the reviews on Google", "call": "कॉल करें", "today": "Today", "demo": "डेमो प्रीव्यू। सूची केवल उदाहरण है, सामग्री और कीमतें आप तय करते हैं।", "dir": "रास्ता देखें", "every": "every day of the week", "h24": "open 24 hours, 7 days", "hask": "call for opening hours", "rev": "{n} reviews on Google", "ask": "ask us", "cA": "पता", "cP": "फ़ोन", "cH": "खुलने का समय", "name": "Your name", "send": "Open WhatsApp message", "day": "Day", "time": "Time", "ppl": "People", "note": "Your note", "open": "अभी खुला है", "closed": "अभी बंद है", "hi": "नमस्ते, मुझे कुछ जानकारी चाहिए।", "m_hello": "Hello, this is", "lang": "हिं"}}, S={"form": "booking", "tr": {"lead": "Türk usulü saç ve sakal tıraşı. Randevu için yazmanız yeterli.", "cta": "WhatsApp'tan randevu al", "svH": "Hizmetler", "svL": "Güncel fiyat için WhatsApp'tan yazın, hemen dönelim.", "bH": "Randevu", "bL": "Formu doldurun, mesajınız WhatsApp'ta hazır açılsın. Randevusuz da gelebilirsiniz.", "pick": "Hizmet", "sv": [["Saç kesimi", "Makas ya da makine, yıkama dahil"], ["Sakal tıraşı", "Sıcak havlu ve ustura ile"], ["Saç ve sakal", "İkisi birlikte"], ["Cilt bakımı", "Maske ve yüz masajı"], ["Çocuk tıraşı", "12 yaşa kadar"]]}, "en": {"lead": "Turkish-style haircuts and shaves. Message us to book.", "cta": "Book on WhatsApp", "svH": "Services", "svL": "Message us on WhatsApp for current prices and we will reply right away.", "bH": "Appointments", "bL": "Fill in the form and your message opens in WhatsApp, ready to send. Walk-ins are welcome too.", "pick": "Service", "sv": [["Haircut", "Scissors or clippers, wash included"], ["Beard shave", "Hot towel and straight razor"], ["Hair and beard", "Both together"], ["Face care", "Mask and face massage"], ["Kids' haircut", "Up to 12 years old"]]}, "ru": {"lead": "Стрижка и бритьё по-турецки. Напишите нам, чтобы записаться.", "cta": "Записаться в WhatsApp", "svH": "Услуги", "svL": "Актуальные цены уточняйте в WhatsApp, ответим сразу.", "bH": "Запись", "bL": "Заполните форму, и готовое сообщение откроется в WhatsApp. Можно прийти и без записи.", "pick": "Услуга", "sv": [["Стрижка", "Ножницы или машинка, мытьё включено"], ["Бритьё бороды", "Горячее полотенце и опасная бритва"], ["Стрижка и борода", "Вместе"], ["Уход за лицом", "Маска и массаж лица"], ["Детская стрижка", "До 12 лет"]]}, "ka": {"lead": "თურქული სტილის თმის შეჭრა და წვერის გაპარსვა. ჩასაწერად მოგვწერეთ.", "cta": "ჩაწერა WhatsApp-ით", "svH": "მომსახურება", "svL": "მიმდინარე ფასებისთვის მოგვწერეთ WhatsApp-ზე, მალევე გიპასუხებთ.", "bH": "ჩაწერა", "bL": "შეავსეთ ფორმა და შეტყობინება WhatsApp-ში მზად გაიხსნება. ჩაწერის გარეშეც შეგიძლიათ მოსვლა.", "pick": "მომსახურება", "sv": [["თმის შეჭრა", "მაკრატლით ან მანქანით, დაბანით"], ["წვერის გაპარსვა", "ცხელი პირსახოცით და სამართებლით"], ["თმა და წვერი", "ერთად"], ["სახის მოვლა", "ნიღაბი და სახის მასაჟი"], ["ბავშვის თმის შეჭრა", "12 წლამდე"]]}, "hy": {"lead": "Սանրվածք և մորուքի սափրում։ Գրանցվելու համար գրեք մեզ։", "svH": "Ծառայություններ", "svL": "Ընթացիկ գների համար գրեք WhatsApp-ով, անմիջապես կպատասխանենք։", "sv": [["Սանրվածք", ""], ["Մորուքի սափրում", ""], ["Մազեր և մորուք", ""], ["Դեմքի խնամք", ""], ["Մանկական սանրվածք", ""]]}, "zh": {"lead": "理发和修剪胡须。预约请给我们留言。", "svH": "服务项目", "svL": "最新价格请通过 WhatsApp 咨询,我们会马上回复。", "sv": [["理发", ""], ["剃须", ""], ["理发加修须", ""], ["面部护理", ""], ["儿童理发", ""]]}, "es": {"lead": "Cortes de pelo y afeitado de barba. Escríbanos para reservar.", "svH": "Servicios", "svL": "Escríbanos por WhatsApp para conocer los precios actuales; respondemos enseguida.", "sv": [["Corte de pelo", ""], ["Afeitado de barba", ""], ["Pelo y barba", ""], ["Cuidado facial", ""], ["Corte infantil", ""]]}, "hi": {"lead": "बाल कटाई और दाढ़ी की शेव। बुकिंग के लिए हमें संदेश भेजें।", "svH": "सेवाएँ", "svL": "मौजूदा कीमतों के लिए WhatsApp पर संदेश भेजें, हम तुरंत जवाब देंगे।", "sv": [["बाल कटाई", ""], ["दाढ़ी शेव", ""], ["बाल और दाढ़ी", ""], ["फेस केयर", ""], ["बच्चों की कटिंग", ""]]}}, ORDER=["en", "ru", "ka", "tr", "hy", "zh", "es", "hi"], MENU={}, NOTE={"en": "The list is an example, you decide the services and prices.", "ru": "Список приведён для примера, услуги и цены задаёте вы.", "ka": "სია მაგალითია, მომსახურებასა და ფასებს თქვენ ადგენთ.", "tr": "Liste örnektir; hizmetleri ve fiyatları siz belirlersiniz.", "hy": "Ցանկը օրինակ է, ծառայություններն ու գները որոշում եք դուք։", "zh": "列表仅为示例,服务和价格由您决定。", "es": "La lista es un ejemplo; usted decide los servicios y los precios.", "hi": "सूची केवल उदाहरण है, सेवाएँ और कीमतें आप तय करते हैं।"}, FX={"en": {"openMap": "Open in Maps", "seeMenu": "See the menu", "find": "Find us", "revN": "reviews on Google", "revRead": "Read reviews", "revWrite": "Write a review", "waysOrder": "To order", "waysTable": "To reserve a table", "wCall": "Call us", "wWa": "Message us", "wCome": "Drop by", "deliv": "Your Wolt, Glovo and Bolt Food links go here."}, "ru": {"openMap": "Открыть на карте", "seeMenu": "Смотреть меню", "find": "Как нас найти", "revN": "отзывов в Google", "revRead": "Читать отзывы", "revWrite": "Оставить отзыв", "waysOrder": "Чтобы заказать", "waysTable": "Чтобы забронировать стол", "wCall": "Позвоните", "wWa": "Напишите", "wCome": "Заходите", "deliv": "Сюда добавим ваши ссылки на Wolt, Glovo и Bolt Food."}, "ka": {"openMap": "რუკაზე გახსნა", "seeMenu": "მენიუს ნახვა", "find": "როგორ მოგვაგნოთ", "revN": "შეფასება Google-ზე", "revRead": "შეფასებების ნახვა", "revWrite": "შეფასების დაწერა", "waysOrder": "შესაკვეთად", "waysTable": "მაგიდის დასაჯავშნად", "wCall": "დაგვირეკეთ", "wWa": "მოგვწერეთ", "wCome": "გვეწვიეთ", "deliv": "აქ დაემატება თქვენი Wolt, Glovo და Bolt Food ბმულები."}, "tr": {"openMap": "Haritada aç", "seeMenu": "Menüyü gör", "find": "Bizi bulun", "revN": "Google yorumu", "revRead": "Yorumları oku", "revWrite": "Yorum yaz", "waysOrder": "Sipariş vermek için", "waysTable": "Masa ayırtmak için", "wCall": "Arayın", "wWa": "Yazın", "wCome": "Uğrayın", "deliv": "Wolt, Glovo ve Bolt Food linkleriniz buraya eklenir."}, "hy": {"openMap": "Բացել քարտեզում", "seeMenu": "Տեսնել ճաշացանկը", "find": "Ինչպես գտնել մեզ", "revN": "կարծիք Google-ում", "revRead": "Կարդալ կարծիքները", "revWrite": "Գրել կարծիք", "waysOrder": "Պատվիրելու համար", "waysTable": "Սեղան պատվիրելու համար", "wCall": "Զանգահարեք", "wWa": "Գրեք մեզ", "wCome": "Այցելեք մեզ", "deliv": "Այստեղ կավելացվեն ձեր Wolt, Glovo և Bolt Food հղումները։"}, "zh": {"openMap": "在地图中打开", "seeMenu": "查看菜单", "find": "如何找到我们", "revN": "条 Google 评价", "revRead": "查看评价", "revWrite": "写评价", "waysOrder": "如何下单", "waysTable": "如何订位", "wCall": "致电我们", "wWa": "给我们留言", "wCome": "到店光临", "deliv": "这里将添加您的 Wolt、Glovo 和 Bolt Food 链接。"}, "es": {"openMap": "Abrir en Maps", "seeMenu": "Ver la carta", "find": "Dónde estamos", "revN": "reseñas en Google", "revRead": "Leer reseñas", "revWrite": "Escribir una reseña", "waysOrder": "Para pedir", "waysTable": "Para reservar mesa", "wCall": "Llámenos", "wWa": "Escríbanos", "wCome": "Visítenos", "deliv": "Aquí irán sus enlaces de Wolt, Glovo y Bolt Food."}, "hi": {"openMap": "मैप में खोलें", "seeMenu": "मेन्यू देखें", "find": "हमें कैसे ढूँढें", "revN": "Google समीक्षाएँ", "revRead": "समीक्षाएँ पढ़ें", "revWrite": "समीक्षा लिखें", "waysOrder": "ऑर्डर करने के लिए", "waysTable": "टेबल बुक करने के लिए", "wCall": "कॉल करें", "wWa": "संदेश भेजें", "wCome": "आइए", "deliv": "यहाँ आपके Wolt, Glovo और Bolt Food लिंक जोड़े जाएँगे।"}}, PX={"en": {"svNote": "The list is an example, you decide the services and prices.", "stRating": "Google rating", "stReviews": "Google reviews", "stHours": "Opening hours", "stOpen": "7 days a week", "gal": "Gallery", "galNote": "Sample photos. The real site uses your own.", "contact": "Get in touch", "book": "Message on WhatsApp", "scroll": "Scroll down", "nav2": "Gallery", "nav3": "Reviews", "nav4": "Contact"}, "ru": {"svNote": "Список приведён для примера, услуги и цены задаёте вы.", "stRating": "Рейтинг в Google", "stReviews": "отзывов в Google", "stHours": "Часы работы", "stOpen": "7 дней в неделю", "gal": "Галерея", "galNote": "Фото для примера. На настоящем сайте будут ваши.", "contact": "Свяжитесь с нами", "book": "Написать в WhatsApp", "scroll": "Листайте вниз", "nav2": "Галерея", "nav3": "Отзывы", "nav4": "Контакты"}, "ka": {"svNote": "სია მაგალითია, მომსახურებასა და ფასებს თქვენ ადგენთ.", "stRating": "Google რეიტინგი", "stReviews": "შეფასება Google-ზე", "stHours": "სამუშაო საათები", "stOpen": "კვირაში 7 დღე", "gal": "გალერეა", "galNote": "ფოტოები მაგალითია. ნამდვილ საიტზე თქვენი ფოტოები იქნება.", "contact": "დაგვიკავშირდით", "book": "მოგვწერეთ WhatsApp-ზე", "scroll": "ჩამოსქროლეთ", "nav2": "გალერეა", "nav3": "შეფასებები", "nav4": "კონტაქტი"}, "tr": {"svNote": "Liste örnektir; hizmetleri ve fiyatları siz belirlersiniz.", "stRating": "Google puanı", "stReviews": "Google yorumu", "stHours": "Çalışma saatleri", "stOpen": "Haftanın 7 günü", "gal": "Galeri", "galNote": "Fotoğraflar örnektir. Asıl sitede sizin fotoğraflarınız yer alır.", "contact": "Bize ulaşın", "book": "WhatsApp'tan yazın", "scroll": "Aşağı kaydır", "nav2": "Galeri", "nav3": "Yorumlar", "nav4": "İletişim"}, "hy": {"svNote": "Ցանկը օրինակ է, ծառայություններն ու գները որոշում եք դուք։", "stRating": "Google վարկանիշ", "stReviews": "կարծիք Google-ում", "stHours": "Աշխատանքային ժամեր", "stOpen": "Շաբաթը 7 օր", "gal": "Պատկերասրահ", "galNote": "Լուսանկարները օրինակ են։ Իրական կայքում կլինեն ձեր լուսանկարները։", "contact": "Կապվեք մեզ հետ", "book": "Գրել WhatsApp-ով", "scroll": "Ոլորեք ներքև", "nav2": "Պատկերասրահ", "nav3": "Կարծիքներ", "nav4": "Կապ"}, "zh": {"svNote": "列表仅为示例,服务和价格由您决定。", "stRating": "Google 评分", "stReviews": "条 Google 评价", "stHours": "营业时间", "stOpen": "每周七天", "gal": "图库", "galNote": "图片仅为示例,正式网站将使用您自己的照片。", "contact": "联系我们", "book": "WhatsApp 留言", "scroll": "向下滚动", "nav2": "图库", "nav3": "评价", "nav4": "联系"}, "es": {"svNote": "La lista es un ejemplo; usted decide los servicios y los precios.", "stRating": "Valoración en Google", "stReviews": "reseñas en Google", "stHours": "Horario", "stOpen": "7 días a la semana", "gal": "Galería", "galNote": "Fotos de ejemplo. El sitio real usará las suyas.", "contact": "Contacto", "book": "Escribir por WhatsApp", "scroll": "Desplácese hacia abajo", "nav2": "Galería", "nav3": "Reseñas", "nav4": "Contacto"}, "hi": {"svNote": "सूची केवल उदाहरण है, सेवाएँ और कीमतें आप तय करते हैं।", "stRating": "Google रेटिंग", "stReviews": "Google समीक्षाएँ", "stHours": "खुलने का समय", "stOpen": "हफ़्ते के सातों दिन", "gal": "गैलरी", "galNote": "तस्वीरें केवल उदाहरण हैं। असली साइट पर आपकी अपनी तस्वीरें होंगी।", "contact": "संपर्क करें", "book": "WhatsApp पर संदेश", "scroll": "नीचे स्क्रॉल करें", "nav2": "गैलरी", "nav3": "समीक्षाएँ", "nav4": "संपर्क"}}, ICONS=["<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M40.2,95.8a28,28,0,1,1,39.6,0A28,28,0,0,1,40.2,95.8Zm0,64.4a28,28,0,1,0,39.6,0A28,28,0,0,0,40.2,160.2Z\" opacity=\"0.2\"/><path d=\"M157.73,113.13A8,8,0,0,1,159.82,102L227.48,55.7a8,8,0,0,1,9,13.21l-67.67,46.3a7.92,7.92,0,0,1-4.51,1.4A8,8,0,0,1,157.73,113.13Zm80.87,85.09a8,8,0,0,1-11.12,2.08L136,137.7,93.49,166.78a36,36,0,1,1-9-13.19L121.83,128,84.44,102.41a35.86,35.86,0,1,1,9-13.19l143,97.87A8,8,0,0,1,238.6,198.22ZM80,180a20,20,0,1,0-5.86,14.14A19.85,19.85,0,0,0,80,180ZM74.14,90.13a20,20,0,1,0-28.28,0A19.85,19.85,0,0,0,74.14,90.13Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M226.2,65.8,174,118,146,90l52.2-52.2a19.8,19.8,0,0,1,28,0h0A19.8,19.8,0,0,1,226.2,65.8Z\" opacity=\"0.2\"/><path d=\"M231.87,32.13a27.84,27.84,0,0,0-39.32,0L18.34,206.4a8,8,0,0,0,3.86,13.45A160.67,160.67,0,0,0,58.4,224c32.95,0,65.92-10.2,96.95-30.23,31.76-20.5,50.19-43.82,51-44.81a8,8,0,0,0-.64-10.59L185.32,118l46.55-46.56A27.85,27.85,0,0,0,231.87,32.13ZM189.1,144.44a220.41,220.41,0,0,1-42.86,36.16c-34.43,22.1-69.94,30.92-105.77,26.3L146,101.33Zm31.46-84.3L174,106.7,157.32,90l46.55-46.56a11.8,11.8,0,0,1,16.69,16.69Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M160,112a32,32,0,1,1-32-32A32,32,0,0,1,160,112Z\" opacity=\"0.2\"/><path d=\"M224,40V76a8,8,0,0,1-16,0V48H180a8,8,0,0,1,0-16h36A8,8,0,0,1,224,40Zm-8,132a8,8,0,0,0-8,8v28H180a8,8,0,0,0,0,16h36a8,8,0,0,0,8-8V180A8,8,0,0,0,216,172ZM76,208H48V180a8,8,0,0,0-16,0v36a8,8,0,0,0,8,8H76a8,8,0,0,0,0-16ZM40,84a8,8,0,0,0,8-8V48H76a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8V76A8,8,0,0,0,40,84Zm136,92a8,8,0,0,1-6.41-3.19,52,52,0,0,0-83.2,0,8,8,0,1,1-12.8-9.62A67.94,67.94,0,0,1,101,141.51a40,40,0,1,1,53.94,0,67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,176,176Zm-48-40a24,24,0,1,0-24-24A24,24,0,0,0,128,136Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M194.82,151.43l-55.09,20.3-20.3,55.09a7.92,7.92,0,0,1-14.86,0l-20.3-55.09-55.09-20.3a7.92,7.92,0,0,1,0-14.86l55.09-20.3,20.3-55.09a7.92,7.92,0,0,1,14.86,0l20.3,55.09,55.09,20.3A7.92,7.92,0,0,1,194.82,151.43Z\" opacity=\"0.2\"/><path d=\"M197.58,129.06,146,110l-19-51.62a15.92,15.92,0,0,0-29.88,0L78,110l-51.62,19a15.92,15.92,0,0,0,0,29.88L78,178l19,51.62a15.92,15.92,0,0,0,29.88,0L146,178l51.62-19a15.92,15.92,0,0,0,0-29.88ZM137,164.22a8,8,0,0,0-4.74,4.74L112,223.85,91.78,169A8,8,0,0,0,87,164.22L32.15,144,87,123.78A8,8,0,0,0,91.78,119L112,64.15,132.22,119a8,8,0,0,0,4.74,4.74L191.85,144ZM144,40a8,8,0,0,1,8-8h16V16a8,8,0,0,1,16,0V32h16a8,8,0,0,1,0,16H184V64a8,8,0,0,1-16,0V48H152A8,8,0,0,1,144,40ZM248,88a8,8,0,0,1-8,8h-8v8a8,8,0,0,1-16,0V96h-8a8,8,0,0,1,0-16h8V72a8,8,0,0,1,16,0v8h8A8,8,0,0,1,248,88Z\"/></svg>", "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z\" opacity=\"0.2\"/><path d=\"M92,140a12,12,0,1,1,12-12A12,12,0,0,1,92,140Zm72-24a12,12,0,1,0,12,12A12,12,0,0,0,164,116Zm-12.27,45.23a45,45,0,0,1-47.46,0,8,8,0,0,0-8.54,13.54,61,61,0,0,0,64.54,0,8,8,0,0,0-8.54-13.54ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88.11,88.11,0,0,0-84.09-87.91C120.32,56.38,120,71.88,120,72a8,8,0,0,0,16,0,8,8,0,0,1,16,0,24,24,0,0,1-48,0c0-.73.13-14.3,8.46-30.63A88,88,0,1,0,216,128Z\"/></svg>"], KIND="service";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wa=m=>"https://wa.me/"+BIZ.phone+"?text="+encodeURIComponent(m);
+const hm=x=>{const h=Math.floor(x)%24,m=Math.round((x-Math.floor(x))*60);return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")};
+let lang=ORDER[0],tab=0;
+function items(){const c=MENU[lang][tab];$("#items").innerHTML=c[1].map(n=>`<div class="item"><span>${n}</span><i></i><em>₾ ··</em></div>`).join("")}
+function render(l){
+ lang=l;const u=UI[l],s=S[l],x=FX[l],p=PX[l];document.documentElement.lang=l;
+ $$("[data-u]").forEach(e=>e.textContent=u[e.dataset.u]);
+ $$("[data-s]").forEach(e=>e.textContent=s[e.dataset.s]);
+ $$("[data-x]").forEach(e=>e.textContent=x[e.dataset.x]);
+ $$("[data-p]").forEach(e=>e.textContent=p[e.dataset.p]);
+ $("#langs").value=l;
+ const span=BIZ.h24?"24/7":(BIZ.open==null?"":hm(BIZ.open)+" – "+hm(BIZ.close));
+ $("#stH").textContent=span||"7/7";$("#stH").classList.toggle("sm",span.length>5);$("#stHL").textContent=span?p.stHours:p.stOpen;
+ let names;
+ if(KIND==="food"){
+  $("#cta1").textContent=x.seeMenu;$("#mainSub").textContent=NOTE[l];
+  $("#mainBody").innerHTML=`<div class="tabs" role="tablist">${MENU[l].map((c,i)=>`<button role="tab" aria-selected="${i===tab}" data-i="${i}">${c[0]}</button>`).join("")}</div><div class="items" id="items"></div>`;
+  items();$$(".tabs button").forEach(b=>b.addEventListener("click",()=>{tab=+b.dataset.i;$$(".tabs button").forEach(o=>o.setAttribute("aria-selected",o===b));items()}));
+  names=MENU[l].flatMap(c=>c[1]);$("#endH").textContent=S.form==="order"?x.waysOrder:x.waysTable;
+ }else{
+  $("#cta1").textContent=s.svH;$("#mainSub").textContent=s.svL;
+  $("#mainBody").innerHTML=`<div class="cards">${s.sv.map((v,i)=>`<div class="sv"><div class="ic">${ICONS[i%ICONS.length]}</div><div><b>${v[0]}</b><p>${v[1]}</p></div><em>${BIZ.prices&&BIZ.prices[i]?BIZ.prices[i]:"₾ ··"}</em></div>`).join("")}</div><p class="note">${NOTE[l]}</p>`;
+  names=s.sv.map(v=>v[0]);$("#endH").textContent=p.contact;
+ }
+ const m=names.map(n=>`<span>${n}</span>`).join("");$("#mq").innerHTML=m+m+m+m;
+ $$(".wa").forEach(a=>{a.href=wa(u.hi);a.target="_blank";a.rel="noopener"});
+ const sEl=$("#status");
+ if(BIZ.h24){sEl.className="pill open";$("#statusText").textContent=u.open+" · 24/7"}
+ else if(BIZ.open==null){sEl.style.display="none"}
+ else{const t=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Tbilisi"}).format(new Date()).split(":");
+  const now=(+t[0])+(+t[1])/60,isOpen=(now>=BIZ.open&&now<BIZ.close)||(BIZ.close>24&&now<BIZ.close-24);
+  sEl.className="pill "+(isOpen?"open":"closed");$("#statusText").textContent=(isOpen?u.open:u.closed)+" · "+span}
+ {const fmt=new Intl.DateTimeFormat(l,{weekday:"long",timeZone:"UTC"});const today=new Intl.DateTimeFormat("en-GB",{weekday:"short",timeZone:"Asia/Tbilisi"}).format(new Date());const keys=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+  $("#hoursList").innerHTML=keys.map((k,i)=>{const d=fmt.format(new Date(Date.UTC(2024,0,1+i)));return `<li class="${k===today?"now":""}"><span>${d.charAt(0).toUpperCase()+d.slice(1)}</span><span>${span||"–"}</span></li>`}).join("")}
+}
+const NAMES={ka:"ქართული",en:"English",ru:"Русский",tr:"Türkçe",hy:"Հայերեն",zh:"中文",es:"Español",hi:"हिन्दी"};
+$("#langs").innerHTML=ORDER.map(l=>`<option value="${l}">${NAMES[l]||l}</option>`).join("");
+$("#langs").addEventListener("change",e=>{tab=0;render(e.target.value)});
+$$(".map").forEach(a=>{a.href=BIZ.map;a.target="_blank";a.rel="noopener"});
+$$(".tel").forEach(a=>a.href="tel:+"+BIZ.phone);
+{const w=$("#revWrite");w.href="https://search.google.com/local/writereview?placeid="+BIZ.pid;w.target="_blank";w.rel="noopener"}
+$("#y").textContent=new Date().getFullYear();
+const qp=new URLSearchParams(location.search).get("lang");render(ORDER.includes(qp)?qp:ORDER[0]);
+// nav
+const nav=$("#nav"),dm=$(".demo");const onS=()=>{nav.classList.toggle("solid",scrollY>60);nav.style.top=Math.max(0,dm.offsetHeight-scrollY)+"px"};addEventListener("scroll",onS,{passive:true});onS();
+// reveal + counters
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function count(el){const to=parseFloat(el.dataset.count),dec=+el.dataset.dec;if(still||!isFinite(to))return;const t0=performance.now(),d=1400;
+ (function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(f);else el.textContent=dec?to.toFixed(dec):String(to)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-count]").forEach(count);if(e.target.matches("[data-count]"))count(e.target);io.unobserve(e.target)}}),{threshold:.15});
+$$(".rv").forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
