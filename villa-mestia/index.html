@@ -160,7 +160,7 @@ function set(l){
  $$(".wa").forEach(a=>{a.href=wa(t.waH);a.target="_blank";a.rel="noopener"});
  const h=$("#here");if(h)h.textContent=t.n.here+" · "+B.alt+" "+t.n.uM;
  $$("[data-f]").forEach(e=>{const k=e.dataset.f;e.querySelector("b").textContent=k=="alt"?B.alt.toLocaleString("en").replace(","," ")+" "+t.n.uM:k=="km"?B.km+" "+t.n.uKm:"≈"+B.hrs+" "+t.n.uH;e.querySelector("span").textContent=t.n[{alt:"fAlt",km:"fKm",dr:"fDr"}[k]]});
- $("#track").innerHTML=t.rooms.map((x,i)=>`<a class="room" href="${wa(t.waT.replace("{t}",x[0]))}" target="_blank" rel="noopener"><div class="ph"><img src="${RI[i%RI.length]}" alt="" loading="lazy"><span class="g">${esc(t.dur[[0,1,2,0,3,3][i]])}</span></div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p><div class="t">${t.inc.map(s=>`<span>${esc(s)}</span>`).join("")}</div><span class="ask">${esc(t.ask)}</span></a>`).join("");
+ $("#track").innerHTML=t.rooms.map((x,i)=>`<a class="room" href="${wa(t.waT.replace("{t}",x[0]))}" target="_blank" rel="noopener"><div class="ph"><img src="${RI[i%RI.length]}" alt="" loading="lazy"><span class="g">${esc(t.dur[(t.di||[0,1,2,0,3,3])[i]])}</span></div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p><div class="t">${t.inc.map(s=>`<span>${esc(s)}</span>`).join("")}</div><span class="ask">${esc(t.ask)}</span></a>`).join("");
  const li=(sel,arr,fn)=>{const e=$(sel);if(e)e.innerHTML=arr.map(fn).join("")};
  li("#abbox",t.ab,x=>`<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`);
  li("#stepbox",t.st,x=>`<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`);
