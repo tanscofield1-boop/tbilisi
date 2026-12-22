@@ -1,152 +1,73 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Georgian Canyoning — Kutaisi, Georgia</title>
-<meta name="description" content="Waterfalls, natural slides and jumps in the canyons near Kutaisi. No experience needed.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1690292005170-c86f1ebe9acc?auto=format&fit=crop&w=1200&q=72">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+Georgian:wght@400;700;800&family=Oswald:wght@600;700&family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{--moss:#14231A;--bone:#EEEAE0;--fog:#B7C2B3;--mud:#7A4E2E;--sig:#F2622E;--ink:#0F1A13}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--moss);color:var(--bone);font:400 17px/1.6 "Instrument Sans","Noto Sans Georgian","Noto Kufi Arabic",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}
-img{display:block;max-width:100%}
-:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
-.disp{font-family:"Big Shoulders Display","Noto Sans Georgian","Oswald","Noto Kufi Arabic",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:.86}
-/* nav */
-.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:18px 4vw;transition:background .3s,padding .3s}
-.nav.solid{background:rgba(20,35,26,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 4vw}
-.logo{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:26px;text-decoration:none;letter-spacing:.02em}
-.logo{white-space:nowrap}.logo b{color:var(--sig)}
-.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
-.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
-.lang{display:flex;gap:2px;background:rgba(20,35,26,.45);backdrop-filter:blur(10px);border-radius:99px;padding:3px}
-.lang button{all:unset;cursor:pointer;font-size:12px;padding:5px 9px;border-radius:99px;opacity:.75}
-.lang button.on{background:var(--bone);color:var(--ink);opacity:1}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--sig);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:99px;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn svg{width:18px;height:18px}
-/* hero */
-.stage{height:190vh;position:relative}
-.sticky{position:sticky;top:0;height:100vh;overflow:hidden}
-.frame{position:absolute;inset:calc(var(--p,1)*88px) calc(var(--p,1)*4vw) calc(var(--p,1)*28px);border-radius:calc(var(--p,1)*30px);overflow:hidden;background:#223326}
-.frame video,.frame img{width:100%;height:100%;object-fit:cover}
-.frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,19,.35) 0%,rgba(15,26,19,.05) 40%,rgba(15,26,19,.55) 100%)}
-.big{position:absolute;inset:0;z-index:2;pointer-events:none;display:flex;align-items:center;justify-content:space-between;padding:0 6vw}
-.big span{font-size:clamp(84px,17vw,280px);color:var(--bone);opacity:0;transform:translateY(40px);animation:up 1.1s cubic-bezier(.2,.7,.2,1) forwards}
-.big span:last-child{color:var(--sig);animation-delay:.18s}
-@keyframes up{to{opacity:1;transform:none}}
-.intro{position:absolute;z-index:3;left:calc(4vw + 36px);top:calc(88px + 36px);max-width:340px;font-size:20px;line-height:1.4;font-weight:600;text-shadow:0 2px 18px rgba(0,0,0,.55)}
-.scrollhint{position:absolute;z-index:3;left:calc(4vw + 36px);bottom:70px;font-size:13px;opacity:.85;display:flex;flex-direction:column;gap:8px}
-.scrollhint i{display:block;width:1px;height:38px;background:var(--bone);animation:drip 1.8s infinite}
-@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.glass{background:rgba(14,20,20,.38);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(238,234,224,.25);border-radius:18px;padding:14px 18px}
-.cards{position:absolute;z-index:3;right:calc(4vw + 30px);bottom:62px;display:flex;flex-direction:column;gap:10px;width:220px}
-.cards .glass strong{font-family:"Big Shoulders Display",sans-serif;font-size:40px;line-height:1;display:block}
-.cards .glass small{font-size:13px;opacity:.9}
-.stars{color:var(--sig);letter-spacing:2px;font-size:13px}
-/* sections */
-section{padding:120px 4vw}
-.h2{font-size:clamp(54px,8vw,120px);max-width:12ch}
-.lead{max-width:52ch;color:var(--fog);margin-top:18px}
-.rides{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
-.ride{position:relative;border-radius:22px;overflow:hidden;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end;background:#1d2e22}
-.ride img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.ride:hover img{transform:scale(1.05)}
-.ride:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,26,19,0) 35%,rgba(15,26,19,.92) 100%)}
-.ride .in{position:relative;z-index:2;padding:22px}
-.chip{display:inline-block;font-size:12px;padding:5px 10px;border-radius:99px;background:rgba(238,234,224,.16);backdrop-filter:blur(8px);margin-bottom:12px}
-.ride h3{font-family:"Big Shoulders Display","Noto Sans Georgian","Oswald","Noto Kufi Arabic",sans-serif;font-size:40px;line-height:.95;font-weight:800}
-.ride p{font-size:15px;color:#d9dcd2;margin:10px 0 16px}
-.ride a{font-size:14px;font-weight:600;color:var(--sig);text-decoration:none}
-.ride a:hover{text-decoration:underline}
-.day{background:var(--bone);color:var(--ink)}
-.day .lead{color:#4b5a4f}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;border-top:2px solid var(--ink)}
-.step{padding:26px 24px 0 0}
-.step .n{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:72px;line-height:1;color:var(--sig)}
-.step h4{font-size:20px;margin:10px 0 6px}
-.step p{font-size:15px;color:#4b5a4f}
-.rev{display:grid;grid-template-columns:1.1fr 2fr;gap:6vw;align-items:start}
-.score{font-size:clamp(120px,16vw,230px);color:var(--sig)}
-.quotes{display:flex;flex-direction:column;gap:30px}
-.quotes blockquote{font-size:clamp(20px,2.1vw,28px);line-height:1.35;border-left:2px solid var(--sig);padding-left:22px}
-.quotes cite{display:block;font-style:normal;font-size:13px;color:var(--fog);margin-top:8px}
-.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:260px;gap:12px;padding:0 4vw 120px}
-.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px}
-.gal img:first-child{grid-row:span 2}
-.find{display:grid;grid-template-columns:1fr 1.3fr;gap:5vw;align-items:stretch;background:var(--ink)}
-.find iframe{width:100%;min-height:380px;border:0;border-radius:22px;filter:grayscale(.4) contrast(1.05)}
-.info{display:flex;flex-direction:column;gap:18px;margin-top:30px;font-size:17px}
-.info span{color:var(--fog);font-size:13px;display:block}
-footer{padding:30px 4vw;display:flex;justify-content:space-between;font-size:13px;color:var(--fog);background:var(--ink)}
-.fab{position:fixed;right:22px;bottom:22px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.fab svg{width:30px;height:30px;fill:#fff}
-@media(max-width:980px){.rides{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr;row-gap:30px}.links{display:none}}
-@media(max-width:640px){
- .nav{gap:10px;padding:14px 16px}.nav .btn{display:none}.lang{margin-left:auto}
- .frame{inset:calc(var(--p,1)*70px) calc(var(--p,1)*12px) calc(var(--p,1)*16px)}
- .big{flex-direction:column;justify-content:center;gap:4px}
- .intro{left:30px;right:30px;top:96px;max-width:none;font-size:15px}
- .cards{left:30px;right:30px;width:auto;flex-direction:row}.cards .glass{flex:1;padding:10px 12px}.cards .glass strong{font-size:30px}
- .scrollhint{display:none}
- section{padding:80px 18px}.rides{grid-template-columns:1fr}.ride{min-height:420px}
- .steps{grid-template-columns:1fr}.rev,.find{grid-template-columns:1fr}
- .gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px;padding:0 18px 80px}.gal img:first-child{grid-column:span 2;grid-row:auto}
- footer{flex-direction:column;gap:6px}
-}
-@media(max-height:780px) and (min-width:641px){.cards{flex-direction:row;width:auto;bottom:46px}.cards .glass{min-width:150px;padding:10px 16px}.cards .glass strong{font-size:32px}.intro{top:calc(88px + 20px);font-size:18px}}
-.more{display:none}
-@media(max-width:640px){.stage{height:auto}.sticky{position:relative;height:78svh;min-height:520px}.more{display:flex;position:absolute;z-index:4;left:50%;transform:translateX(-50%);bottom:30px;align-items:center;gap:8px;background:var(--bone);color:var(--ink);font-weight:600;font-size:15px;padding:11px 20px;border-radius:99px;text-decoration:none;white-space:nowrap}.more i{width:9px;height:9px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translate(-2px,-2px);animation:nudge 1.4s infinite}.cards{bottom:92px}#rides{padding-top:44px}}
-@keyframes nudge{50%{translate:0 4px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.big span{opacity:1;transform:none}}
-.big span{font-size:min(9.2vw,30vh,280px)}.steps{grid-template-columns:repeat(3,1fr)}@media(max-width:640px){.big span{font-size:17.9vw}.steps{grid-template-columns:1fr}}:root{--moss:#0F2B2A;--ink:#0A1E1E;--sig:#FFB03A;--bone:#F2EDE4;--fog:#C3C6C9}.nav.solid{background:#0F2B2Ae0}[dir=rtl] .quotes blockquote{direction:ltr;text-align:left}[dir=rtl] .links{margin-left:0;margin-right:auto}[dir=rtl] .ride p,[dir=rtl] .step{padding-right:0}</style></head><body>
-<nav class="nav"><a class="logo" href="#top">GEORGIAN <b>CANYONING</b></a>
-<div class="links"><a href="#rides" data-k="nav_rides"></a><a href="#day" data-k="nav_day"></a><a href="#rev" data-k="nav_rev"></a><a href="#find" data-k="nav_find"></a></div>
-<div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ru">RU</button><button data-l="ka">KA</button><button data-l="tr">TR</button></div>
-<a class="btn wa" href="https://wa.me/995598292980" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg><span data-k="cta"></span></a></nav>
-<div class="stage" id="top"><div class="sticky">
-<div class="frame"><video autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1690292005170-c86f1ebe9acc?auto=format&fit=crop&w=1600&q=72"><source src="https://videos.pexels.com/video-files/13157544/13157544-hd_1280_720_30fps.mp4" type="video/mp4"></video></div>
-<div class="big disp" aria-hidden="true"><span>GEORGIAN</span><span>CANYONING</span></div>
-<p class="intro" data-k="intro"></p>
-<a class="more" href="#rides"><span data-k="nav_rides"></span><i></i></a>
-<div class="scrollhint"><span data-k="scroll"></span><i></i></div>
-<div class="cards"><div class="glass"><strong>4.8</strong><div class="stars">★★★★★</div><small>147 <span data-k="c1"></span></small></div>
-<div class="glass"><strong>08:30</strong><small data-k="c2"></small></div></div>
-</div></div>
-<section id="rides"><h2 class="h2 disp" data-k="rides_h"></h2><p class="lead" data-k="rides_p"></p><div class="rides"><article class="ride"><img loading="lazy" src="https://images.unsplash.com/photo-1690291900903-1bf8f6f54c50?auto=format&fit=crop&w=900&q=72" alt=""><div class="in">
-<span class="chip" data-k="a_d"></span><h3 data-k="a_t"></h3><p data-k="a_p"></p>
-<a class="wa" data-w="a_t" href="https://wa.me/995598292980" target="_blank" rel="noopener" data-k="ask"></a></div></article><article class="ride"><img loading="lazy" src="https://images.unsplash.com/photo-1721338752673-91b7603f2ae0?auto=format&fit=crop&w=900&q=72" alt=""><div class="in">
-<span class="chip" data-k="b_d"></span><h3 data-k="b_t"></h3><p data-k="b_p"></p>
-<a class="wa" data-w="b_t" href="https://wa.me/995598292980" target="_blank" rel="noopener" data-k="ask"></a></div></article><article class="ride"><img loading="lazy" src="https://images.unsplash.com/photo-1647259928033-de85f8bfc0ef?auto=format&fit=crop&w=900&q=72" alt=""><div class="in">
-<span class="chip" data-k="c_d"></span><h3 data-k="c_t"></h3><p data-k="c_p"></p>
-<a class="wa" data-w="c_t" href="https://wa.me/995598292980" target="_blank" rel="noopener" data-k="ask"></a></div></article><article class="ride"><img loading="lazy" src="https://images.unsplash.com/photo-1689917216699-f4593d22446c?auto=format&fit=crop&w=900&q=72" alt=""><div class="in">
-<span class="chip" data-k="d_d"></span><h3 data-k="d_t"></h3><p data-k="d_p"></p>
-<a class="wa" data-w="d_t" href="https://wa.me/995598292980" target="_blank" rel="noopener" data-k="ask"></a></div></article></div></section>
-<section class="day" id="day"><h2 class="h2 disp" data-k="day_h"></h2><div class="steps"><div class="step"><div class="n">1</div><h4 data-k="s1"></h4><p data-k="s1p"></p></div><div class="step"><div class="n">2</div><h4 data-k="s2"></h4><p data-k="s2p"></p></div><div class="step"><div class="n">3</div><h4 data-k="s3"></h4><p data-k="s3p"></p></div></div></section>
-<section id="rev" class="rev"><div><div class="score disp">4.8</div><div class="stars" style="font-size:20px">★★★★★</div><p class="lead">147 <span data-k="c1"></span></p></div>
-<div><h2 class="h2 disp" data-k="rev_h" style="margin-bottom:40px"></h2><div class="quotes"><blockquote>“Even though we had no experience, they made it fun, safe, and easy.”<cite data-k="rev_src"></cite></blockquote><blockquote>“The highlight was sliding down a waterfall backwards.”<cite data-k="rev_src"></cite></blockquote><blockquote>“Our guide Giga was fun and always made us feel safe while being adventurous.”<cite data-k="rev_src"></cite></blockquote></div></div></section>
-<div class="gal"><img loading="lazy" src="https://images.unsplash.com/photo-1690292005170-c86f1ebe9acc?auto=format&fit=crop&w=1200&q=72" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1778931951940-c00d26288eed?auto=format&fit=crop&w=700&q=72" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1687681343925-640fbd376949?auto=format&fit=crop&w=700&q=72" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1739425272573-6232e4751991?auto=format&fit=crop&w=700&q=72" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1592299388725-4e418e60bc54?auto=format&fit=crop&w=700&q=72" alt=""></div>
-<section class="find" id="find"><div><h2 class="h2 disp" data-k="find_h"></h2>
-<div class="info"><div><b data-k="addr"></b></div><div><span data-k="hours"></span>08:30–19:00</div>
-<div><span data-k="call"></span><a href="tel:+995598292980">+995 598 29 29 80</a></div>
-<div><span data-k="c3"></span></div>
-<div><a class="btn wa" href="https://wa.me/995598292980" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg><span data-k="cta"></span></a></div></div></div>
-<iframe loading="lazy" title="map" src="https://maps.google.com/maps?q=42.27098,42.71929&z=13&output=embed"></iframe></section>
-<footer><span>© Georgian Canyoning · <span data-k="foot"></span></span><span>+995 598 29 29 80</span></footer>
-<a class="fab wa" href="https://wa.me/995598292980" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg></a>
-<script>
-const T={"en": {"nav_rides": "Services", "nav_day": "How it works", "nav_rev": "Reviews", "nav_find": "Find us", "cta": "Message on WhatsApp", "scroll": "Scroll", "c1": "Google reviews", "c3": "Message us on WhatsApp for times and meeting point", "ask": "Ask on WhatsApp", "day_h": "Three easy steps", "s1": "Message us", "s1p": "Your date, time and number of people.", "s2": "Get a clear price", "s2p": "You know the full price before you book.", "s3": "Enjoy the day", "s3p": "We are ready when you arrive.", "rev_h": "What guests say", "rev_src": "Google review", "find_h": "Find us", "call": "Call", "hours": "Hours", "wa_msg": "Hello! I would like to ask about: ", "intro": "Waterfalls, natural slides and jumps in the canyons near Kutaisi. No experience needed.", "rides_h": "Choose your canyon day", "rides_p": "Guides, wetsuits and safety gear are part of the day. You bring the courage.", "c2": "from Kutaisi", "addr": "Ganatleba Street 42, Kutaisi", "foot": "Kutaisi, Georgia", "a_t": "Tkhopra canyon", "a_d": "Adrenaline", "a_p": "Abseiling, slides and jumps with a guide beside you.", "b_t": "Lekhidari canyon", "b_d": "Varied route", "b_p": "Climbing, ropes, natural slides and wild water.", "c_t": "First time", "c_d": "Beginners welcome", "c_p": "We teach you everything before the first rope.", "d_t": "Groups", "d_d": "Friends, teams, parties", "d_p": "Bachelor parties and families, all ages from teens up."}, "ru": {"nav_rides": "Услуги", "nav_day": "Как это работает", "nav_rev": "Отзывы", "nav_find": "Где мы", "cta": "Написать в WhatsApp", "scroll": "Вниз", "c1": "отзывов в Google", "c3": "Время и место встречи уточняйте в WhatsApp", "ask": "Спросить в WhatsApp", "day_h": "Три простых шага", "s1": "Напишите нам", "s1p": "Дата, время и число гостей.", "s2": "Назовём цену", "s2p": "Полную цену вы знаете до бронирования.", "s3": "Отдыхайте", "s3p": "К вашему приезду всё готово.", "rev_h": "Отзывы гостей", "rev_src": "Отзыв в Google", "find_h": "Где мы", "call": "Позвонить", "hours": "Часы работы", "wa_msg": "Здравствуйте! Хочу узнать: ", "intro": "Водопады, природные горки и прыжки в каньонах под Кутаиси. Опыт не нужен.", "rides_h": "Выберите свой каньон", "rides_p": "Гиды, гидрокостюмы и снаряжение входят в программу. С вас смелость.", "c2": "из Кутаиси", "addr": "Ganatleba Street 42, Kutaisi", "foot": "Кутаиси, Грузия", "a_t": "Каньон Тхопра", "a_d": "Адреналин", "a_p": "Спуск на верёвке, горки и прыжки рядом с гидом.", "b_t": "Каньон Лехидари", "b_d": "Разнообразный маршрут", "b_p": "Скалы, верёвки, природные горки и бурная вода.", "c_t": "Впервые", "c_d": "Для новичков", "c_p": "Всему научим до первого спуска.", "d_t": "Группы", "d_d": "Друзья, команды", "d_p": "Мальчишники и семьи, от подростков и старше."}, "ka": {"nav_rides": "სერვისები", "nav_day": "როგორ მუშაობს", "nav_rev": "შეფასებები", "nav_find": "მისამართი", "cta": "მოგვწერე WhatsApp-ში", "scroll": "ქვემოთ", "c1": "შეფასება Google-ზე", "c3": "დრო და შეხვედრის ადგილი დააზუსტეთ WhatsApp-ში", "ask": "იკითხე WhatsApp-ში", "day_h": "სამი მარტივი ნაბიჯი", "s1": "მოგვწერე", "s1p": "თარიღი, დრო და ადამიანების რაოდენობა.", "s2": "ზუსტი ფასი", "s2p": "სრულ ფასს დაჯავშნამდე გეტყვით.", "s3": "ისიამოვნე", "s3p": "თქვენს მოსვლამდე ყველაფერი მზად არის.", "rev_h": "სტუმრების შეფასებები", "rev_src": "შეფასება Google-ზე", "find_h": "მისამართი", "call": "დარეკვა", "hours": "სამუშაო საათები", "wa_msg": "გამარჯობა! მაინტერესებს: ", "intro": "ჩანჩქერები, ბუნებრივი სრიალა და ნახტომები ქუთაისთან ახლოს. გამოცდილება არ არის საჭირო.", "rides_h": "აირჩიე კანიონი", "rides_p": "გიდი, ჰიდროკოსტიუმი და აღჭურვილობა შედის. შენგან მხოლოდ გამბედაობა.", "c2": "ქუთაისიდან", "addr": "Ganatleba Street 42, Kutaisi", "foot": "ქუთაისი, საქართველო", "a_t": "თხოპრას კანიონი", "a_d": "ადრენალინი", "a_p": "თოკით დაშვება, სრიალი და ნახტომები გიდთან ერთად.", "b_t": "ლეხიდარის კანიონი", "b_d": "მრავალფეროვანი", "b_p": "კლდეები, თოკები და მჩქეფარე წყალი.", "c_t": "პირველად", "c_d": "დამწყებთათვის", "c_p": "ყველაფერს გასწავლით პირველ თოკამდე.", "d_t": "ჯგუფები", "d_d": "მეგობრები, გუნდი", "d_p": "ჯგუფები და ოჯახები, მოზარდებიდან."}, "tr": {"nav_rides": "Hizmetler", "nav_day": "Nasıl çalışır", "nav_rev": "Yorumlar", "nav_find": "Konum", "cta": "WhatsApp'tan yaz", "scroll": "Kaydır", "c1": "Google yorumu", "c3": "Saat ve buluşma yeri için WhatsApp'tan yazın", "ask": "WhatsApp'tan sor", "day_h": "Üç kolay adım", "s1": "Bize yazın", "s1p": "Tarih, saat ve kişi sayısı.", "s2": "Net fiyat alın", "s2p": "Tam fiyatı baştan bilirsiniz.", "s3": "Keyfini çıkarın", "s3p": "Siz geldiğinizde hazırız.", "rev_h": "Misafirler ne diyor", "rev_src": "Google yorumu", "find_h": "Konum", "call": "Ara", "hours": "Çalışma saatleri", "wa_msg": "Merhaba! Bilgi almak istiyorum: ", "intro": "Kutaisi yakınındaki kanyonlarda şelale, doğal kaydırak ve atlayışlar. Deneyim gerekmez.", "rides_h": "Kanyonunu seç", "rides_p": "Rehber, dalgıç kıyafeti ve güvenlik ekipmanı dahil. Cesaret sizden.", "c2": "Kutaisi'den", "addr": "Ganatleba Street 42, Kutaisi", "foot": "Kutaisi, Gürcistan", "a_t": "Tkhopra kanyonu", "a_d": "Adrenalin", "a_p": "Rehber eşliğinde iple iniş, kayma ve atlayış.", "b_t": "Lekhidari kanyonu", "b_d": "Çeşitli rota", "b_p": "Tırmanış, ipler, doğal kaydıraklar ve coşkulu su.", "c_t": "İlk kez", "c_d": "Yeni başlayanlar", "c_p": "İlk ipten önce her şeyi öğretiriz.", "d_t": "Gruplar", "d_d": "Arkadaş, ekip", "d_p": "Bekârlığa veda ve aileler, gençlerden itibaren."}};const WA="https://wa.me/995598292980";
-function setL(l){const t=T[l]||T.en;document.documentElement.lang=l;document.documentElement.dir=l=='ar'?'rtl':'ltr';
-document.querySelectorAll('[data-k]').forEach(el=>{const v=t[el.dataset.k];if(v!==undefined)el.textContent=v});
-document.querySelectorAll('a.wa').forEach(a=>{const w=a.dataset.w?t[a.dataset.w]:'';a.href=WA+'?text='+encodeURIComponent(t.wa_msg+w)});
-document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==l));
-try{localStorage.setItem('lang',l)}catch(e){}}
-document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.l));
-let L='en';try{L=localStorage.getItem('lang')||''}catch(e){}
-if(!T[L]){const n=(navigator.language||'en').slice(0,2);L=T[n]?n:'en'}setL(L);
-const st=document.querySelector('.stage'),root=document.documentElement,nav=document.querySelector('.nav');
-function onS(){const r=st.getBoundingClientRect();const p=Math.min(1,Math.max(0,-r.top/(window.innerHeight*.75)));root.style.setProperty('--p',(1-p).toFixed(3));nav.classList.toggle('solid',r.bottom<innerHeight*.9)}
-addEventListener('scroll',onS,{passive:true});onS();
-</script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Georgian Canyoning, Kutaisi</title><meta name="description" content="Waterfalls, natural slides and jumps in the canyons near Kutaisi. You don’t need any experience."><meta property="og:title" content="Georgian Canyoning, Kutaisi"><meta property="og:description" content="Waterfalls, natural slides and jumps in the canyons near Kutaisi. You don’t need any experience."><meta property="og:image" content="https://tanscofield1-boop.github.io/tbilisi/georgian-canyoning/first.jpg"><meta name="theme-color" content="#12302b"><meta name="robots" content="noindex"><link rel="preload" href="d-l.woff2" as="font" type="font/woff2" crossorigin><style>
+@font-face{font-family:D;src:url(d-l.woff2);font-display:swap;unicode-range:U+0-FF,U+2000-206F}
+@font-face{font-family:D;src:url(d-x.woff2);unicode-range:U+100-24F}
+@font-face{font-family:D;src:url(d-c.woff2);unicode-range:U+400-45F}
+@font-face{font-family:O;src:url(o-l.woff2);font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+2000-206F}
+@font-face{font-family:O;src:url(o-x.woff2);font-weight:100 900;unicode-range:U+100-24F}
+@font-face{font-family:O;src:url(o-c.woff2);font-weight:100 900;unicode-range:U+400-45F}
+@font-face{font-family:G;src:url(g.woff2);font-weight:100 900;unicode-range:U+10A0-10FF,U+1C90-1CBF}
+:root{--deep:#06312f;--pool:#0d8f88;--foam:#eaf7f4;--rope:#ff6a2b;--pad:clamp(20px,5vw,84px)}
+*{box-sizing:border-box;margin:0}html{background:#12302b;scroll-behavior:auto}
+body{font:400 18px/1.5 O,G,system-ui,sans-serif;color:var(--foam);overflow-x:clip}
+h1,h2,h3{font-family:D,G,system-ui,sans-serif;font-weight:400;line-height:1.02;text-wrap:balance}
+:lang(ka) h1,:lang(ka) h2,:lang(ka) h3{font-weight:800;line-height:1.12}
+a{color:inherit}:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:6px}
+header{position:fixed;inset:0 0 auto;z-index:9;display:flex;align-items:center;gap:20px;padding:18px var(--pad)}
+header b{font:400 19px/1 D;margin-right:auto;text-decoration:none;opacity:0;transition:opacity .3s}header.on b{opacity:1}
+header.solid{background:var(--deep)}
+select{font:500 16px O,G;color:inherit;background:rgba(3,28,27,.55);border:0;border-radius:99px;padding:10px 14px;cursor:pointer}option{color:#000;background:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rope);color:#1f0a00;font-weight:650;text-decoration:none;border-radius:99px;padding:15px 24px;white-space:nowrap;transition:background .2s}.btn:hover{background:#ff8a52}
+header .btn{padding:10px 18px;font-size:16px;opacity:0;pointer-events:none;transition:opacity .3s}header.on .btn{opacity:1;pointer-events:auto}
+#descent{position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:#12302b url(first.jpg) center/cover}
+#gl{width:100%;height:100%;display:block;opacity:0;transition:opacity .7s}.ready #gl{opacity:1}
+.stage:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,22,20,.72),rgba(2,22,20,.35) 34%,transparent 58%);pointer-events:none}
+.words{position:relative;margin-top:-100vh;margin-top:-100lvh;padding:0 var(--pad);z-index:2}
+.st{height:135vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;max-width:min(560px,42vw)}
+.st.hero{height:100vh;height:100svh;max-width:none;justify-content:flex-end;padding-bottom:clamp(28px,7vh,72px)}
+.st.last{height:120vh}
+header .s{display:none}h1{font-size:clamp(46px,7.7vw,138px);letter-spacing:-.025em;line-height:.92}h1 span{display:block}
+.hero p{font-size:clamp(18px,1.55vw,23px);max-width:34ch;margin:24px 0 26px}
+.row{display:flex;gap:26px;align-items:center;flex-wrap:wrap}.hint{display:flex;align-items:center;gap:10px}
+.hint i{width:3px;height:34px;background:linear-gradient(var(--rope) 50%,transparent 0) 0 0/3px 200%;animation:r 1.8s linear infinite}@keyframes r{from{background-position:0 100%}to{background-position:0 -100%}}
+.st h2{font-size:clamp(36px,4.9vw,82px);letter-spacing:-.02em}.st:not(.hero) p{font-size:clamp(18px,1.6vw,23px);margin:20px 0 22px;max-width:32ch}
+.lnk{font-weight:600;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--rope)}
+.under{position:relative;z-index:3;background:linear-gradient(#0b7f7a,#0a5f5c 30%,var(--deep) 78%)}
+.under:before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:clamp(28px,5vw,80px);background:#0b7f7a;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 80' preserveAspectRatio='none'%3E%3Cpath d='M0 46c150-40 260-40 400-8s280 44 420 6 250-40 380-6v42H0z'/%3E%3C/svg%3E") 0 0/100% 100%;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 80' preserveAspectRatio='none'%3E%3Cpath d='M0 46c150-40 260-40 400-8s280 44 420 6 250-40 380-6v42H0z'/%3E%3C/svg%3E") 0 0/100% 100%}
+section{padding:clamp(70px,10vw,150px) var(--pad)}
+section>h2{font-size:clamp(36px,5.6vw,92px);letter-spacing:-.02em;max-width:14ch}
+.day{padding-bottom:clamp(40px,5vw,80px)}
+ol{list-style:none;padding:0;margin-top:clamp(40px,5vw,76px);display:grid;grid-template-columns:repeat(3,1fr);position:relative}
+ol:before{content:"";position:absolute;left:calc(var(--pad)*-1);right:calc(var(--pad)*-1);top:14px;height:5px;background:repeating-linear-gradient(115deg,var(--rope) 0 9px,#c9410c 9px 12px)}
+li{position:relative;padding:54px 40px 0 0}li:before{content:"";position:absolute;left:0;top:1px;width:32px;height:32px;border-radius:50%;border:8px solid var(--rope);background:#0a6d69}
+h3{font-size:clamp(23px,2.1vw,34px)}li p{margin-top:12px;max-width:30ch}
+.pics{display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:1fr 1fr;gap:clamp(8px,1vw,16px);padding-top:0;height:clamp(520px,64vw,980px)}
+.pics img{min-width:0;width:100%;height:100%;object-fit:cover;min-height:0;background:#0a4a47}.pics img:first-child{grid-row:span 2}
+.rev blockquote{margin:0;font:400 clamp(25px,3.3vw,54px)/1.14 D,sans-serif;letter-spacing:-.01em;max-width:24ch}
+.rev .q{display:grid;gap:clamp(40px,5vw,84px);margin:clamp(40px,5vw,76px) 0}.rev blockquote:nth-child(2){justify-self:end;color:#8fe3d6}.rev{padding-top:clamp(40px,6vw,90px)}
+.find{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,90px);align-items:stretch;background:var(--foam);color:#06312f}
+.find h2{font-size:clamp(36px,5vw,82px);letter-spacing:-.02em}.find p{margin-top:22px;font-size:20px}.find .row{margin-top:30px}
+iframe{border:0;width:100%;min-height:420px;height:100%;display:block}
+@media(max-width:760px){body{font-size:17px}header{padding:12px 20px}header b{font-size:16px}header .btn{padding:9px 14px}header .btn svg,header .btn [data-t]{display:none}header .s{display:inline}select{padding:9px 10px;max-width:112px}header{gap:10px}
+.stage:after{background:linear-gradient(transparent 42%,rgba(2,22,20,.5) 62%,rgba(2,22,20,.86))}
+.st{max-width:none;justify-content:flex-end;height:130vh;padding-bottom:0}.st:not(.hero){justify-content:center;padding-top:62vh;height:150vh}.st.last{height:130vh}h1{font-size:13.6vw}.hero p{margin:16px 0 20px}
+ol{grid-template-columns:1fr;gap:38px}ol:before{left:14px;right:auto;top:0;width:5px;height:100%}li{padding:0 0 0 56px}
+.pics{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto;height:auto}.pics img{aspect-ratio:1}.pics img:first-child{grid-row:auto;grid-column:span 2;aspect-ratio:4/3}
+.find{grid-template-columns:1fr}iframe{min-height:320px}}
+@media(prefers-reduced-motion:reduce){.hint i{animation:none}}
+</style></head><body>
+<header><b>Georgian Canyoning</b><a class="btn" data-wa href="https://wa.me/995598292980"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.800-.8 1-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300a.5.5 0 0 0 0-.400l-.800-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.700 11.800 11.800 0 0 0 4.500 4c1.700.7 2.300.8 3.200.6a2.700 2.700 0 0 0 1.800-1.200 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.3Z"/></svg><span data-t="cta">Message on WhatsApp</span><span class="s">WhatsApp</span></a><select aria-label="Language"><option value="en">English</option><option value="ka">ქართული</option><option value="ru">Русский</option><option value="tr">Türkçe</option></select></header>
+<main><div id="descent"><div class="stage"><canvas id="gl" aria-hidden="true"></canvas></div><div class="words">
+<div class="st hero"><h1><span>Georgian</span><span>Canyoning</span></h1><p data-t="sub">Waterfalls, natural slides and jumps in the canyons near Kutaisi. You don’t need any experience.</p><div class="row"><a class="btn" data-wa href="https://wa.me/995598292980"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.800-.8 1-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300a.5.5 0 0 0 0-.400l-.800-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.700 11.800 11.800 0 0 0 4.500 4c1.700.7 2.300.8 3.200.6a2.700 2.700 0 0 0 1.800-1.200 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.3Z"/></svg><span data-t="cta">Message on WhatsApp</span></a><span class="hint"><i></i><span data-t="hint">Scroll to go down</span></span></div></div>
+<div class="st"><h2 data-t="a_t">Tkhopra canyon</h2><p data-t="a_p">Rope descents, slides and jumps, with a guide beside you the whole way.</p><a class="lnk" data-wa href="https://wa.me/995598292980"><span data-t="ask">Ask about this canyon</span></a></div>
+<div class="st"><h2 data-t="b_t">Lekhidari canyon</h2><p data-t="b_p">A mixed route: climbing, ropes, natural slides and wild water.</p><a class="lnk" data-wa href="https://wa.me/995598292980"><span data-t="ask">Ask about this canyon</span></a></div>
+<div class="st"><h2 data-t="c_t">Your first time?</h2><p data-t="c_p">No experience needed. We teach you everything before the first rope.</p></div>
+<div class="st last"><h2 data-t="d_t">Then you’re in the water.</h2></div></div></div>
+<div class="under"><section class="day"><h2 data-t="day">How a day works</h2><ol><li><h3 data-t="s1">Send your date</h3><p data-t="s1p">Tell us the day and how many of you are coming.</p></li><li><h3 data-t="s2">Get the plan</h3><p data-t="s2p">We reply with the canyon, the price, the meeting place and what to bring.</p></li><li><h3 data-t="s3">Gear up and go</h3><p data-t="s3p">Wetsuit, helmet and harness on, a short lesson, then the first rope.</p></li></ol></section>
+<section class="pics"><img loading="lazy" alt="" src="https://images.unsplash.com/photo-1690292005170-c86f1ebe9acc?auto=format&fit=crop&w=1500&h=1300&q=78"><img loading="lazy" alt="" src="https://images.unsplash.com/photo-1690291900903-1bf8f6f54c50?auto=format&fit=crop&w=1000&h=760&q=78"><img loading="lazy" alt="" src="https://images.unsplash.com/photo-1687681343925-640fbd376949?auto=format&fit=crop&w=1000&h=760&q=78"></section>
+<section class="rev"><h2 data-t="rev">What people say afterwards</h2><div class="q"><blockquote lang="en">“Even though we had no experience, they made it fun, safe, and easy.”</blockquote><blockquote lang="en">“The highlight was sliding down a waterfall backwards.”</blockquote><blockquote lang="en">“Our guide Giga was fun and always made us feel safe while being adventurous.”</blockquote></div><p data-t="rate">4.8 on Google from 147 reviews</p></section></div>
+<section class="find"><div><h2 data-t="find">Start in Kutaisi</h2><p data-t="addr">Ganatleba Street 42, Kutaisi</p><p data-t="open">Open 08:30 to 19:00</p><div class="row"><a class="btn" data-wa href="https://wa.me/995598292980"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.800-.8 1-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300a.5.5 0 0 0 0-.400l-.800-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.700 11.800 11.800 0 0 0 4.500 4c1.700.7 2.300.8 3.200.6a2.700 2.700 0 0 0 1.800-1.200 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.3Z"/></svg><span data-t="cta">Message on WhatsApp</span></a><a class="lnk" href="tel:+995598292980"><span data-t="call">Call</span> +995 598 29 29 80</a><a class="lnk" href="https://www.google.com/maps/search/?api=1&query=42.27098,42.71929"><span data-t="map">Open in Google Maps</span></a></div></div><iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=42.27098,42.71929&z=15&output=embed"></iframe></section></main>
+<script>const T={"en": {"title": "Georgian Canyoning, Kutaisi", "sub": "Waterfalls, natural slides and jumps in the canyons near Kutaisi. You don’t need any experience.", "cta": "Message on WhatsApp", "hint": "Scroll to go down", "a_t": "Tkhopra canyon", "a_p": "Rope descents, slides and jumps, with a guide beside you the whole way.", "b_t": "Lekhidari canyon", "b_p": "A mixed route: climbing, ropes, natural slides and wild water.", "c_t": "Your first time?", "c_p": "No experience needed. We teach you everything before the first rope.", "d_t": "Then you’re in the water.", "ask": "Ask about this canyon", "day": "How a day works", "s1": "Send your date", "s1p": "Tell us the day and how many of you are coming.", "s2": "Get the plan", "s2p": "We reply with the canyon, the price, the meeting place and what to bring.", "s3": "Gear up and go", "s3p": "Wetsuit, helmet and harness on, a short lesson, then the first rope.", "rev": "What people say afterwards", "rate": "4.8 on Google from 147 reviews", "find": "Start in Kutaisi", "addr": "Ganatleba Street 42, Kutaisi", "open": "Open 08:30 to 19:00", "map": "Open in Google Maps", "call": "Call", "msg": "Hello! I would like to go canyoning.", "cta2": "Message on WhatsApp"}, "ru": {"title": "Georgian Canyoning, Кутаиси", "sub": "Водопады, природные горки и прыжки в каньонах под Кутаиси. Опыт не нужен.", "cta": "Написать в WhatsApp", "hint": "Листайте, чтобы спуститься", "a_t": "Каньон Тхопра", "a_p": "Спуски на верёвке, горки и прыжки. Гид рядом на всём пути.", "b_t": "Каньон Лехидари", "b_p": "Разнообразный маршрут: скалы, верёвки, природные горки и бурная вода.", "c_t": "Вы впервые?", "c_p": "Опыт не нужен. Всему научим до первой верёвки.", "d_t": "И вот вы в воде.", "ask": "Спросить об этом каньоне", "day": "Как проходит день", "s1": "Напишите дату", "s1p": "Сообщите день и сколько вас будет.", "s2": "Получите план", "s2p": "Ответим: какой каньон, цена, место встречи и что взять с собой.", "s3": "Снаряжение и вперёд", "s3p": "Гидрокостюм, каска, обвязка, короткий урок и первая верёвка.", "rev": "Что говорят после", "rate": "4,8 в Google, 147 отзывов", "find": "Старт в Кутаиси", "addr": "ул. Ганатлеба 42, Кутаиси", "open": "Открыто с 08:30 до 19:00", "map": "Открыть в Google Maps", "call": "Позвонить", "msg": "Здравствуйте! Хочу на каньонинг.", "cta2": "Написать в WhatsApp"}, "ka": {"title": "Georgian Canyoning, ქუთაისი", "sub": "ჩანჩქერები, ბუნებრივი სრიალა და ნახტომები ქუთაისთან ახლოს. გამოცდილება არ არის საჭირო.", "cta": "მოგვწერე WhatsApp-ზე", "hint": "ჩამოდი ქვემოთ", "a_t": "თხოპრას კანიონი", "a_p": "თოკით დაშვება, სრიალი და ნახტომები გიდთან ერთად.", "b_t": "ლეხიდარის კანიონი", "b_p": "მრავალფეროვანი მარშრუტი: კლდეები, თოკები და მჩქეფარე წყალი.", "c_t": "პირველად მოდიხარ?", "c_p": "ყველაფერს გასწავლით პირველ თოკამდე.", "d_t": "და უკვე წყალში ხარ.", "ask": "იკითხე ამ კანიონზე", "day": "როგორ მიდის დღე", "s1": "მოგვწერე თარიღი", "s1p": "გვითხარი დღე და რამდენი იქნებით.", "s2": "მიიღე გეგმა", "s2p": "გიპასუხებთ: კანიონი, ფასი, შეხვედრის ადგილი და რა წამოიღო.", "s3": "აღიჭურვე და წავედით", "s3p": "ჰიდროკოსტიუმი, ჩაფხუტი, მოკლე გაკვეთილი და პირველი თოკი.", "rev": "რას ამბობენ შემდეგ", "rate": "4.8 Google-ზე, 147 შეფასება", "find": "ვიწყებთ ქუთაისში", "addr": "განათლების ქუჩა 42, ქუთაისი", "open": "ღიაა 08:30-დან 19:00-მდე", "map": "გახსენი Google Maps-ში", "call": "დარეკვა", "msg": "გამარჯობა! მინდა კანიონინგი.", "cta2": "მოგვწერე WhatsApp-ზე"}, "tr": {"title": "Georgian Canyoning, Kutaisi", "sub": "Kutaisi yakınındaki kanyonlarda şelale, doğal kaydırak ve atlayışlar. Deneyim gerekmez.", "cta": "WhatsApp'tan yaz", "hint": "İnmek için kaydır", "a_t": "Tkhopra kanyonu", "a_p": "İple iniş, kayma ve atlayış. Rehber yol boyunca yanında.", "b_t": "Lekhidari kanyonu", "b_p": "Karışık rota: tırmanış, ipler, doğal kaydıraklar ve coşkulu su.", "c_t": "İlk kez mi?", "c_p": "Deneyim gerekmez. İlk ipten önce her şeyi öğretiriz.", "d_t": "Ve artık sudasın.", "ask": "Bu kanyonu sor", "day": "Gün nasıl geçiyor", "s1": "Tarihini yaz", "s1p": "Hangi gün geleceğini ve kaç kişi olduğunuzu söyle.", "s2": "Planı al", "s2p": "Kanyonu, fiyatı, buluşma yerini ve yanına alacaklarını yazarız.", "s3": "Giyin ve başla", "s3p": "Dalgıç kıyafeti, kask, emniyet kemeri, kısa ders ve ilk ip.", "rev": "Dönenler ne diyor", "rate": "Google'da 147 yorumla 4,8", "find": "Kutaisi'den başlıyoruz", "addr": "Ganatleba Caddesi 42, Kutaisi", "open": "08:30 - 19:00 arası açık", "map": "Google Maps'te aç", "call": "Ara", "msg": "Merhaba! Kanyon turuna katılmak istiyorum.", "cta2": "WhatsApp'tan yaz"}};const S=document.querySelector('select');function L(l){document.documentElement.lang=l;S.value=l;document.title=T[l].title;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[l][e.dataset.t]);document.querySelectorAll('[data-wa]').forEach(e=>e.href='https://wa.me/995598292980?text='+encodeURIComponent(T[l].msg))}
+S.onchange=()=>L(S.value);const n=(navigator.language||'en').slice(0,2);L(T[n]?n:'en');
+const h=document.querySelector('header'),u=document.querySelector('.under');const f=()=>{h.classList.toggle('on',scrollY>innerHeight*.7);h.classList.toggle('solid',u.getBoundingClientRect().top<60)};addEventListener('scroll',f,{passive:true});f()</script>
+<script src="app.js" defer></script></body></html>
