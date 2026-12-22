@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rent a car with driver in Tbilisi — Tbilisi, Georgia</title>
+<meta name="description" content="A car with a driver for all of Georgia. You look at the view, we look at the road.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1577701122197-c9607038bd90?auto=format&fit=crop&w=1200&q=72">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+Georgian:wght@400;700;800&family=Oswald:wght@600;700&family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--moss:#14231A;--bone:#EEEAE0;--fog:#B7C2B3;--mud:#7A4E2E;--sig:#F2622E;--ink:#0F1A13}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--moss);color:var(--bone);font:400 17px/1.6 "Instrument Sans","Noto Sans Georgian","Noto Kufi Arabic",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
+.disp{font-family:"Big Shoulders Display","Noto Sans Georgian","Oswald","Noto Kufi Arabic",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:.86}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:18px 4vw;transition:background .3s,padding .3s}
+.nav.solid{background:rgba(20,35,26,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 4vw}
+.logo{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:26px;text-decoration:none;letter-spacing:.02em}
+.logo{white-space:nowrap}.logo b{color:var(--sig)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
+.lang{display:flex;gap:2px;background:rgba(20,35,26,.45);backdrop-filter:blur(10px);border-radius:99px;padding:3px}
+.lang button{all:unset;cursor:pointer;font-size:12px;padding:5px 9px;border-radius:99px;opacity:.75}
+.lang button.on{background:var(--bone);color:var(--ink);opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--sig);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:99px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+/* hero */
+.stage{height:190vh;position:relative}
+.sticky{position:sticky;top:0;height:100vh;overflow:hidden}
+.frame{position:absolute;inset:calc(var(--p,1)*88px) calc(var(--p,1)*4vw) calc(var(--p,1)*28px);border-radius:calc(var(--p,1)*30px);overflow:hidden;background:#223326}
+.frame video,.frame img{width:100%;height:100%;object-fit:cover}
+.frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,19,.35) 0%,rgba(15,26,19,.05) 40%,rgba(15,26,19,.55) 100%)}
+.big{position:absolute;inset:0;z-index:2;pointer-events:none;display:flex;align-items:center;justify-content:space-between;padding:0 6vw}
+.big span{font-size:clamp(84px,17vw,280px);color:var(--bone);opacity:0;transform:translateY(40px);animation:up 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.big span:last-child{color:var(--sig);animation-delay:.18s}
+@keyframes up{to{opacity:1;transform:none}}
+.intro{position:absolute;z-index:3;left:calc(4vw + 36px);top:calc(88px + 36px);max-width:340px;font-size:20px;line-height:1.4;font-weight:600;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.scrollhint{position:absolute;z-index:3;left:calc(4vw + 36px);bottom:70px;font-size:13px;opacity:.85;display:flex;flex-direction:column;gap:8px}
+.scrollhint i{display:block;width:1px;height:38px;background:var(--bone);animation:drip 1.8s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.glass{background:rgba(14,20,20,.38);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(238,234,224,.25);border-radius:18px;padding:14px 18px}
+.cards{position:absolute;z-index:3;right:calc(4vw + 30px);bottom:62px;display:flex;flex-direction:column;gap:10px;width:220px}
+.cards .glass strong{font-family:"Big Shoulders Display",sans-serif;font-size:40px;line-height:1;display:block}
+.cards .glass small{font-size:13px;opacity:.9}
+.stars{color:var(--sig);letter-spacing:2px;font-size:13px}
+/* sections */
+section{padding:120px 4vw}
+.h2{font-size:clamp(54px,8vw,120px);max-width:12ch}
+.lead{max-width:52ch;color:var(--fog);margin-top:18px}
+.rides{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.ride{position:relative;border-radius:22px;overflow:hidden;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end;background:#1d2e22}
+.ride img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.ride:hover img{transform:scale(1.05)}
+.ride:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,26,19,0) 35%,rgba(15,26,19,.92) 100%)}
+.ride .in{position:relative;z-index:2;padding:22px}
+.chip{display:inline-block;font-size:12px;padding:5px 10px;border-radius:99px;background:rgba(238,234,224,.16);backdrop-filter:blur(8px);margin-bottom:12px}
+.ride h3{font-family:"Big Shoulders Display","Noto Sans Georgian","Oswald","Noto Kufi Arabic",sans-serif;font-size:40px;line-height:.95;font-weight:800}
+.ride p{font-size:15px;color:#d9dcd2;margin:10px 0 16px}
+.ride a{font-size:14px;font-weight:600;color:var(--sig);text-decoration:none}
+.ride a:hover{text-decoration:underline}
+.day{background:var(--bone);color:var(--ink)}
+.day .lead{color:#4b5a4f}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;border-top:2px solid var(--ink)}
+.step{padding:26px 24px 0 0}
+.step .n{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:72px;line-height:1;color:var(--sig)}
+.step h4{font-size:20px;margin:10px 0 6px}
+.step p{font-size:15px;color:#4b5a4f}
+.rev{display:grid;grid-template-columns:1.1fr 2fr;gap:6vw;align-items:start}
+.score{font-size:clamp(120px,16vw,230px);color:var(--sig)}
+.quotes{display:flex;flex-direction:column;gap:30px}
+.quotes blockquote{font-size:clamp(20px,2.1vw,28px);line-height:1.35;border-left:2px solid var(--sig);padding-left:22px}
+.quotes cite{display:block;font-style:normal;font-size:13px;color:var(--fog);margin-top:8px}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:260px;gap:12px;padding:0 4vw 120px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.gal img:first-child{grid-row:span 2}
+.find{display:grid;grid-template-columns:1fr 1.3fr;gap:5vw;align-items:stretch;background:var(--ink)}
+.find iframe{width:100%;min-height:380px;border:0;border-radius:22px;filter:grayscale(.4) contrast(1.05)}
+.info{display:flex;flex-direction:column;gap:18px;margin-top:30px;font-size:17px}
+.info span{color:var(--fog);font-size:13px;display:block}
+footer{padding:30px 4vw;display:flex;justify-content:space-between;font-size:13px;color:var(--fog);background:var(--ink)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.fab svg{width:30px;height:30px;fill:#fff}
+@media(max-width:980px){.rides{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr;row-gap:30px}.links{display:none}}
+@media(max-width:640px){
+ .nav{gap:10px;padding:14px 16px}.nav .btn{display:none}.lang{margin-left:auto}
+ .frame{inset:calc(var(--p,1)*70px) calc(var(--p,1)*12px) calc(var(--p,1)*16px)}
+ .big{flex-direction:column;justify-content:center;gap:4px}
+ .intro{left:30px;right:30px;top:96px;max-width:none;font-size:15px}
+ .cards{left:30px;right:30px;width:auto;flex-direction:row}.cards .glass{flex:1;padding:10px 12px}.cards .glass strong{font-size:30px}
+ .scrollhint{display:none}
+ section{padding:80px 18px}.rides{grid-template-columns:1fr}.ride{min-height:420px}
+ .steps{grid-template-columns:1fr}.rev,.find{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px;padding:0 18px 80px}.gal img:first-child{grid-column:span 2;grid-row:auto}
+ footer{flex-direction:column;gap:6px}
+}
+@media(max-height:780px) and (min-width:641px){.cards{flex-direction:row;width:auto;bottom:46px}.cards .glass{min-width:150px;padding:10px 16px}.cards .glass strong{font-size:32px}.intro{top:calc(88px + 20px);font-size:18px}}
+.more{display:none}
+@media(max-width:640px){.stage{height:auto}.sticky{position:relative;height:78svh;min-height:520px}.more{display:flex;position:absolute;z-index:4;left:50%;transform:translateX(-50%);bottom:30px;align-items:center;gap:8px;background:var(--bone);color:var(--ink);font-weight:600;font-size:15px;padding:11px 20px;border-radius:99px;text-decoration:none;white-space:nowrap}.more i{width:9px;height:9px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translate(-2px,-2px);animation:nudge 1.4s infinite}.cards{bottom:92px}#rides{padding-top:44px}}
+@keyframes nudge{50%{translate:0 4px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.big span{opacity:1;transform:none}}
+.big span{font-size:min(12.0vw,30vh,280px)}.steps{grid-template-columns:repeat(3,1fr)}@media(max-width:640px){.big span{font-size:23.1vw}.steps{grid-template-columns:1fr}}:root{--moss:#1A2530;--ink:#111A22;--sig:#E8873A;--bone:#F2EDE4;--fog:#C3C6C9}.nav.solid{background:#1A2530e0}[dir=rtl] .quotes blockquote{direction:ltr;text-align:left}[dir=rtl] .links{margin-left:0;margin-right:auto}[dir=rtl] .ride p,[dir=rtl] .step{padding-right:0}</style></head><body>
+<nav class="nav"><a class="logo" href="#top">GEORGIA <b>DRIVER</b></a>
+<div class="links"><a href="#rides" data-k="nav_rides"></a><a href="#day" data-k="nav_day"></a><a href="#rev" data-k="nav_rev"></a><a href="#find" data-k="nav_find"></a></div>
+<div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ru">RU</button><button data-l="ka">KA</button><button data-l="tr">TR</button></div>
+<a class="btn wa" href="https://wa.me/995598162016" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg><span data-k="cta"></span></a></nav>
+<div class="stage" id="top"><div class="sticky">
+<div class="frame"><video autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1577701122197-c9607038bd90?auto=format&fit=crop&w=1600&q=72"><source src="https://videos.pexels.com/video-files/7592184/7592184-hd_1366_658_30fps.mp4" type="video/mp4"></video></div>
+<div class="big disp" aria-hidden="true"><span>GEORGIA</span><span>DRIVER</span></div>
+<p class="intro" data-k="intro"></p>
+<a class="more" href="#rides"><span data-k="nav_rides"></span><i></i></a>
+<div class="scrollhint"><span data-k="scroll"></span><i></i></div>
+<div class="cards"><div class="glass"><strong>4.9</strong><div class="stars">★★★★★</div><small>78 <span data-k="c1"></span></small></div>
+<div class="glass"><strong>24/7</strong><small data-k="c2"></small></div></div>
+</div></div>
+<section id="rides"><h2 class="h2 disp" data-k="rides_h"></h2><p class="lead" data-k="rides_p"></p><div class="rides"><article class="ride"><img loading="lazy" src="https://images.unsplash.com/photo-1577701122197-c9607038bd90?auto=format&fit=crop&w=900&q=72" alt=""><div class="in">
+<span class="chip" data-k="a_d"></span><h3 data-k="a_t"></h3><p data-k="a_p"></p>
+<a class="wa" data-w="a_t" href="https://wa.me/995598162016" target="_blank" rel="noopener" data-k="ask"></a></div></article><article class="ride"><img loading="lazy" src="https://images.unsplash.com/photo-1776966892405-84252c273e7e?auto=format&fit=crop&w=900&q=72" alt=""><div class="in">
+<span class="chip" data-k="b_d"></span><h3 data-k="b_t"></h3><p data-k="b_p"></p>
+<a class="wa" data-w="b_t" href="https://wa.me/995598162016" target="_blank" rel="noopener" data-k="ask"></a></div></article><article class="ride"><img loading="lazy" src="https://images.unsplash.com/photo-1692384558663-4949f82b5925?auto=format&fit=crop&w=900&q=72" alt=""><div class="in">
+<span class="chip" data-k="c_d"></span><h3 data-k="c_t"></h3><p data-k="c_p"></p>
+<a class="wa" data-w="c_t" href="https://wa.me/995598162016" target="_blank" rel="noopener" data-k="ask"></a></div></article><article class="ride"><img loading="lazy" src="https://images.unsplash.com/photo-1608499781813-44bd498ed089?auto=format&fit=crop&w=900&q=72" alt=""><div class="in">
+<span class="chip" data-k="d_d"></span><h3 data-k="d_t"></h3><p data-k="d_p"></p>
+<a class="wa" data-w="d_t" href="https://wa.me/995598162016" target="_blank" rel="noopener" data-k="ask"></a></div></article></div></section>
+<section class="day" id="day"><h2 class="h2 disp" data-k="day_h"></h2><div class="steps"><div class="step"><div class="n">1</div><h4 data-k="s1"></h4><p data-k="s1p"></p></div><div class="step"><div class="n">2</div><h4 data-k="s2"></h4><p data-k="s2p"></p></div><div class="step"><div class="n">3</div><h4 data-k="s3"></h4><p data-k="s3p"></p></div></div></section>
+<section id="rev" class="rev"><div><div class="score disp">4.9</div><div class="stars" style="font-size:20px">★★★★★</div><p class="lead">78 <span data-k="c1"></span></p></div>
+<div><h2 class="h2 disp" data-k="rev_h" style="margin-bottom:40px"></h2><div class="quotes"><blockquote>“Car very nice and clean with safe driving.”<cite data-k="rev_src"></cite></blockquote><blockquote>“We are glad to have reached out to Natia for our first trip to Georgia.”<cite data-k="rev_src"></cite></blockquote><blockquote>“Very cooperative, clear and transparent in the dealings.”<cite data-k="rev_src"></cite></blockquote></div></div></section>
+<div class="gal"><img loading="lazy" src="https://images.unsplash.com/photo-1594766722982-fb4cd139ee7c?auto=format&fit=crop&w=1200&q=72" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1761414299347-16e4911f1611?auto=format&fit=crop&w=700&q=72" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1563413613822-2e335ab72e74?auto=format&fit=crop&w=700&q=72" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1577986696086-c96095524959?auto=format&fit=crop&w=700&q=72" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1695562306302-4e28f84a6cc7?auto=format&fit=crop&w=700&q=72" alt=""></div>
+<section class="find" id="find"><div><h2 class="h2 disp" data-k="find_h"></h2>
+<div class="info"><div><b data-k="addr"></b></div><div><span data-k="hours"></span>24/7</div>
+<div><span data-k="call"></span><a href="tel:+995598162016">+995 598 16 20 16</a></div>
+<div><span data-k="c3"></span></div>
+<div><a class="btn wa" href="https://wa.me/995598162016" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg><span data-k="cta"></span></a></div></div></div>
+<iframe loading="lazy" title="map" src="https://maps.google.com/maps?q=41.69285,44.8017&z=13&output=embed"></iframe></section>
+<footer><span>© Rent a car with driver in Tbilisi · <span data-k="foot"></span></span><span>+995 598 16 20 16</span></footer>
+<a class="fab wa" href="https://wa.me/995598162016" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg></a>
+<script>
+const T={"en": {"nav_rides": "Services", "nav_day": "How it works", "nav_rev": "Reviews", "nav_find": "Find us", "cta": "Message on WhatsApp", "scroll": "Scroll", "c1": "Google reviews", "c3": "Message us on WhatsApp for times and meeting point", "ask": "Ask on WhatsApp", "day_h": "Three easy steps", "s1": "Message us", "s1p": "Your date, time and number of people.", "s2": "Get a clear price", "s2p": "You know the full price before you book.", "s3": "Enjoy the day", "s3p": "We are ready when you arrive.", "rev_h": "What guests say", "rev_src": "Google review", "find_h": "Find us", "call": "Call", "hours": "Hours", "wa_msg": "Hello! I would like to ask about: ", "intro": "A car with a driver for all of Georgia. You look at the view, we look at the road.", "rides_h": "Where shall we drive?", "rides_p": "Private car, your own pace, one driver for the whole trip.", "c2": "car with driver", "addr": "Freedom Square 2, Tbilisi", "foot": "Tbilisi, Georgia", "a_t": "Kazbegi and Gudauri", "a_d": "Full day", "a_p": "The Georgian Military Road, Ananuri and Gergeti church.", "b_t": "Airport transfer", "b_d": "Day or night", "b_p": "We meet you at arrivals and take you to your hotel.", "c_t": "Multi-day trips", "c_d": "Your route", "c_p": "Kakheti, Kutaisi, Batumi, Svaneti with the same driver.", "d_t": "Tbilisi by car", "d_d": "A few hours", "d_p": "Old town, viewpoints and Mtskheta without the walking."}, "ru": {"nav_rides": "Услуги", "nav_day": "Как это работает", "nav_rev": "Отзывы", "nav_find": "Где мы", "cta": "Написать в WhatsApp", "scroll": "Вниз", "c1": "отзывов в Google", "c3": "Время и место встречи уточняйте в WhatsApp", "ask": "Спросить в WhatsApp", "day_h": "Три простых шага", "s1": "Напишите нам", "s1p": "Дата, время и число гостей.", "s2": "Назовём цену", "s2p": "Полную цену вы знаете до бронирования.", "s3": "Отдыхайте", "s3p": "К вашему приезду всё готово.", "rev_h": "Отзывы гостей", "rev_src": "Отзыв в Google", "find_h": "Где мы", "call": "Позвонить", "hours": "Часы работы", "wa_msg": "Здравствуйте! Хочу узнать: ", "intro": "Машина с водителем по всей Грузии. Вы смотрите на виды, мы на дорогу.", "rides_h": "Куда поедем?", "rides_p": "Отдельная машина, ваш темп, один водитель на всю поездку.", "c2": "авто с водителем", "addr": "Freedom Square 2, Tbilisi", "foot": "Тбилиси, Грузия", "a_t": "Казбеги и Гудаури", "a_d": "Весь день", "a_p": "Военно-Грузинская дорога, Ананури и церковь Гергети.", "b_t": "Трансфер из аэропорта", "b_d": "Днём и ночью", "b_p": "Встретим в зале прилёта и довезём до отеля.", "c_t": "Поездки на несколько дней", "c_d": "Ваш маршрут", "c_p": "Кахетия, Кутаиси, Батуми, Сванетия с одним водителем.", "d_t": "Тбилиси на машине", "d_d": "Несколько часов", "d_p": "Старый город, смотровые и Мцхета без долгой ходьбы."}, "ka": {"nav_rides": "სერვისები", "nav_day": "როგორ მუშაობს", "nav_rev": "შეფასებები", "nav_find": "მისამართი", "cta": "მოგვწერე WhatsApp-ში", "scroll": "ქვემოთ", "c1": "შეფასება Google-ზე", "c3": "დრო და შეხვედრის ადგილი დააზუსტეთ WhatsApp-ში", "ask": "იკითხე WhatsApp-ში", "day_h": "სამი მარტივი ნაბიჯი", "s1": "მოგვწერე", "s1p": "თარიღი, დრო და ადამიანების რაოდენობა.", "s2": "ზუსტი ფასი", "s2p": "სრულ ფასს დაჯავშნამდე გეტყვით.", "s3": "ისიამოვნე", "s3p": "თქვენს მოსვლამდე ყველაფერი მზად არის.", "rev_h": "სტუმრების შეფასებები", "rev_src": "შეფასება Google-ზე", "find_h": "მისამართი", "call": "დარეკვა", "hours": "სამუშაო საათები", "wa_msg": "გამარჯობა! მაინტერესებს: ", "intro": "მანქანა მძღოლით მთელ საქართველოში. თქვენ ხედებს უყურეთ, ჩვენ კი გზას.", "rides_h": "სად წავიდეთ?", "rides_p": "ცალკე მანქანა, თქვენი ტემპი, ერთი მძღოლი მთელი მოგზაურობისთვის.", "c2": "მანქანა მძღოლით", "addr": "Freedom Square 2, Tbilisi", "foot": "თბილისი, საქართველო", "a_t": "ყაზბეგი და გუდაური", "a_d": "მთელი დღე", "a_p": "საქართველოს სამხედრო გზა, ანანური და გერგეტი.", "b_t": "აეროპორტის ტრანსფერი", "b_d": "დღე და ღამე", "b_p": "დაგხვდებით აეროპორტში და მიგიყვანთ სასტუმრომდე.", "c_t": "რამდენიმედღიანი ტურები", "c_d": "თქვენი მარშრუტი", "c_p": "კახეთი, ქუთაისი, ბათუმი, სვანეთი ერთ მძღოლთან ერთად.", "d_t": "თბილისი მანქანით", "d_d": "რამდენიმე საათი", "d_p": "ძველი ქალაქი, ხედები და მცხეთა."}, "tr": {"nav_rides": "Hizmetler", "nav_day": "Nasıl çalışır", "nav_rev": "Yorumlar", "nav_find": "Konum", "cta": "WhatsApp'tan yaz", "scroll": "Kaydır", "c1": "Google yorumu", "c3": "Saat ve buluşma yeri için WhatsApp'tan yazın", "ask": "WhatsApp'tan sor", "day_h": "Üç kolay adım", "s1": "Bize yazın", "s1p": "Tarih, saat ve kişi sayısı.", "s2": "Net fiyat alın", "s2p": "Tam fiyatı baştan bilirsiniz.", "s3": "Keyfini çıkarın", "s3p": "Siz geldiğinizde hazırız.", "rev_h": "Misafirler ne diyor", "rev_src": "Google yorumu", "find_h": "Konum", "call": "Ara", "hours": "Çalışma saatleri", "wa_msg": "Merhaba! Bilgi almak istiyorum: ", "intro": "Tüm Gürcistan için şoförlü araç. Siz manzaraya bakın, yola biz bakalım.", "rides_h": "Nereye gidelim?", "rides_p": "Özel araç, sizin temponuz, tüm gezi boyunca aynı şoför.", "c2": "şoförlü araç", "addr": "Freedom Square 2, Tbilisi", "foot": "Tiflis, Gürcistan", "a_t": "Kazbegi ve Gudauri", "a_d": "Tam gün", "a_p": "Askeri Yol, Ananuri ve Gergeti Kilisesi.", "b_t": "Havalimanı transferi", "b_d": "Gece gündüz", "b_p": "Sizi çıkışta karşılar, otelinize bırakırız.", "c_t": "Çok günlü geziler", "c_d": "Sizin rotanız", "c_p": "Kaheti, Kutaisi, Batum, Svaneti aynı şoförle.", "d_t": "Arabayla Tiflis", "d_d": "Birkaç saat", "d_p": "Eski şehir, seyir noktaları ve Mtsheta."}};const WA="https://wa.me/995598162016";
+function setL(l){const t=T[l]||T.en;document.documentElement.lang=l;document.documentElement.dir=l=='ar'?'rtl':'ltr';
+document.querySelectorAll('[data-k]').forEach(el=>{const v=t[el.dataset.k];if(v!==undefined)el.textContent=v});
+document.querySelectorAll('a.wa').forEach(a=>{const w=a.dataset.w?t[a.dataset.w]:'';a.href=WA+'?text='+encodeURIComponent(t.wa_msg+w)});
+document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==l));
+try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.l));
+let L='en';try{L=localStorage.getItem('lang')||''}catch(e){}
+if(!T[L]){const n=(navigator.language||'en').slice(0,2);L=T[n]?n:'en'}setL(L);
+const st=document.querySelector('.stage'),root=document.documentElement,nav=document.querySelector('.nav');
+function onS(){const r=st.getBoundingClientRect();const p=Math.min(1,Math.max(0,-r.top/(window.innerHeight*.75)));root.style.setProperty('--p',(1-p).toFixed(3));nav.classList.toggle('solid',r.bottom<innerHeight*.9)}
+addEventListener('scroll',onS,{passive:true});onS();
+</script></body></html>
