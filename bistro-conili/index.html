@@ -89,7 +89,7 @@ footer{padding:30px 4vw;display:flex;justify-content:space-between;font-size:13p
  .frame{inset:calc(var(--p,1)*70px) calc(var(--p,1)*12px) calc(var(--p,1)*16px)}
  .big{flex-direction:column;justify-content:center;gap:4px}
  .intro{left:30px;right:30px;top:96px;max-width:none;font-size:15px}
- .cards{left:30px;right:30px;width:auto;bottom:96px;flex-direction:row}.cards .glass{flex:1;padding:10px 12px}.cards .glass strong{font-size:30px}
+ .cards{left:30px;right:30px;width:auto;flex-direction:row}.cards .glass{flex:1;padding:10px 12px}.cards .glass strong{font-size:30px}
  .scrollhint{display:none}
  section{padding:80px 18px}.rides{grid-template-columns:1fr}.ride{min-height:420px}
  .steps{grid-template-columns:1fr}.rev,.find{grid-template-columns:1fr}
@@ -97,6 +97,9 @@ footer{padding:30px 4vw;display:flex;justify-content:space-between;font-size:13p
  footer{flex-direction:column;gap:6px}
 }
 @media(max-height:780px) and (min-width:641px){.cards{flex-direction:row;width:auto;bottom:46px}.cards .glass{min-width:150px;padding:10px 16px}.cards .glass strong{font-size:32px}.intro{top:calc(88px + 20px);font-size:18px}}
+.more{display:none}
+@media(max-width:640px){.stage{height:auto}.sticky{position:relative;height:78svh;min-height:520px}.more{display:flex;position:absolute;z-index:4;left:50%;transform:translateX(-50%);bottom:30px;align-items:center;gap:8px;background:var(--bone);color:var(--ink);font-weight:600;font-size:15px;padding:11px 20px;border-radius:99px;text-decoration:none;white-space:nowrap}.more i{width:9px;height:9px;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg) translate(-2px,-2px);animation:nudge 1.4s infinite}.cards{bottom:92px}#rides{padding-top:44px}}
+@keyframes nudge{50%{translate:0 4px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.big span{opacity:1;transform:none}}
 .big span{font-size:min(13.0vw,30vh,280px)}.steps{grid-template-columns:repeat(3,1fr)}@media(max-width:640px){.big span{font-size:26.0vw}.steps{grid-template-columns:1fr}}</style></head><body>
 <nav class="nav"><a class="logo" href="#top">BISTRO <b>CONILI</b></a>
@@ -107,6 +110,7 @@ footer{padding:30px 4vw;display:flex;justify-content:space-between;font-size:13p
 <div class="frame"><video autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1790498943034-4bc40b444032?auto=format&fit=crop&w=1600&q=72"><source src="https://videos.pexels.com/video-files/3209799/3209799-hd_1280_720_25fps.mp4" type="video/mp4"></video></div>
 <div class="big disp" aria-hidden="true"><span>BISTRO</span><span>CONILI</span></div>
 <p class="intro" data-k="intro"></p>
+<a class="more" href="#rides"><span data-k="nav_rides"></span><i></i></a>
 <div class="scrollhint"><span data-k="scroll"></span><i></i></div>
 <div class="cards"><div class="glass"><strong>4.9</strong><div class="stars">★★★★★</div><small>1045 <span data-k="c1"></span></small></div>
 <div class="glass"><strong>11–23</strong><small data-k="c2"></small></div></div>
