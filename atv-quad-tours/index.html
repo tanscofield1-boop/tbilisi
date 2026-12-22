@@ -18,7 +18,7 @@ img{display:block;max-width:100%}
 .nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:18px 4vw;transition:background .3s,padding .3s}
 .nav.solid{background:rgba(20,35,26,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 4vw}
 .logo{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:26px;text-decoration:none;letter-spacing:.02em}
-.logo b{color:var(--sig)}
+.logo{white-space:nowrap}.logo b{color:var(--sig)}
 .links{display:flex;gap:22px;margin-left:auto;font-size:15px}
 .links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
 .lang{display:flex;gap:2px;background:rgba(20,35,26,.45);backdrop-filter:blur(10px);border-radius:99px;padding:3px}
@@ -41,7 +41,7 @@ img{display:block;max-width:100%}
 .scrollhint{position:absolute;z-index:3;left:calc(4vw + 36px);bottom:70px;font-size:13px;opacity:.85;display:flex;flex-direction:column;gap:8px}
 .scrollhint i{display:block;width:1px;height:38px;background:var(--bone);animation:drip 1.8s infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.glass{background:rgba(238,234,224,.14);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(238,234,224,.25);border-radius:18px;padding:14px 18px}
+.glass{background:rgba(14,20,20,.38);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(238,234,224,.25);border-radius:18px;padding:14px 18px}
 .cards{position:absolute;z-index:3;right:calc(4vw + 30px);bottom:62px;display:flex;flex-direction:column;gap:10px;width:220px}
 .cards .glass strong{font-family:"Big Shoulders Display",sans-serif;font-size:40px;line-height:1;display:block}
 .cards .glass small{font-size:13px;opacity:.9}
@@ -89,15 +89,16 @@ footer{padding:30px 4vw;display:flex;justify-content:space-between;font-size:13p
  .frame{inset:calc(var(--p,1)*70px) calc(var(--p,1)*12px) calc(var(--p,1)*16px)}
  .big{flex-direction:column;justify-content:center;gap:4px}
  .intro{left:30px;right:30px;top:96px;max-width:none;font-size:15px}
- .cards{left:30px;right:30px;width:auto;bottom:40px;flex-direction:row}.cards .glass{flex:1;padding:10px 12px}.cards .glass strong{font-size:30px}
+ .cards{left:30px;right:30px;width:auto;bottom:96px;flex-direction:row}.cards .glass{flex:1;padding:10px 12px}.cards .glass strong{font-size:30px}
  .scrollhint{display:none}
  section{padding:80px 18px}.rides{grid-template-columns:1fr}.ride{min-height:420px}
  .steps{grid-template-columns:1fr}.rev,.find{grid-template-columns:1fr}
  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px;padding:0 18px 80px}.gal img:first-child{grid-column:span 2;grid-row:auto}
  footer{flex-direction:column;gap:6px}
 }
+@media(max-height:780px) and (min-width:641px){.cards{flex-direction:row;width:auto;bottom:46px}.cards .glass{min-width:150px;padding:10px 16px}.cards .glass strong{font-size:32px}.intro{top:calc(88px + 20px);font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.big span{opacity:1;transform:none}}
-.big span{font-size:clamp(60px,15.6vw,280px)}.steps{grid-template-columns:repeat(4,1fr)}@media(max-width:640px){.big span{font-size:26.0vw}.steps{grid-template-columns:1fr}}</style></head><body>
+.big span{font-size:min(15.6vw,30vh,280px)}.steps{grid-template-columns:repeat(4,1fr)}@media(max-width:640px){.big span{font-size:26.0vw}.steps{grid-template-columns:1fr}}</style></head><body>
 <nav class="nav"><a class="logo" href="#top">TEMO&#x27;S <b>QUAD</b></a>
 <div class="links"><a href="#rides" data-k="nav_rides"></a><a href="#day" data-k="nav_day"></a><a href="#rev" data-k="nav_rev"></a><a href="#find" data-k="nav_find"></a></div>
 <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ru">RU</button><button data-l="ka">KA</button><button data-l="tr">TR</button></div>

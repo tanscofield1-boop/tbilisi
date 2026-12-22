@@ -4,21 +4,21 @@
 <meta name="description" content="Restaurant Check-In Garden — Georgian food and wine in Mtskheta. Book a table on WhatsApp.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1786654735791-0c5e83a47eb7?auto=format&fit=crop&w=1200&q=72">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+Georgian:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Instrument+Sans:wght@400;600&family=Noto+Sans+Georgian:wght@400;700;800&family=Oswald:wght@600;700&family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--moss:#14231A;--bone:#EEEAE0;--fog:#B7C2B3;--mud:#7A4E2E;--sig:#F2622E;--ink:#0F1A13}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--moss);color:var(--bone);font:400 17px/1.6 "Instrument Sans","Noto Sans Georgian",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--moss);color:var(--bone);font:400 17px/1.6 "Instrument Sans","Noto Sans Georgian","Noto Kufi Arabic",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 img{display:block;max-width:100%}
 :focus-visible{outline:2px solid var(--sig);outline-offset:3px}
-.disp{font-family:"Big Shoulders Display","Noto Sans Georgian",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:.86}
+.disp{font-family:"Big Shoulders Display","Noto Sans Georgian","Oswald","Noto Kufi Arabic",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:.86}
 /* nav */
 .nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:28px;padding:18px 4vw;transition:background .3s,padding .3s}
 .nav.solid{background:rgba(20,35,26,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:12px 4vw}
 .logo{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:26px;text-decoration:none;letter-spacing:.02em}
-.logo b{color:var(--sig)}
+.logo{white-space:nowrap}.logo b{color:var(--sig)}
 .links{display:flex;gap:22px;margin-left:auto;font-size:15px}
 .links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
 .lang{display:flex;gap:2px;background:rgba(20,35,26,.45);backdrop-filter:blur(10px);border-radius:99px;padding:3px}
@@ -41,7 +41,7 @@ img{display:block;max-width:100%}
 .scrollhint{position:absolute;z-index:3;left:calc(4vw + 36px);bottom:70px;font-size:13px;opacity:.85;display:flex;flex-direction:column;gap:8px}
 .scrollhint i{display:block;width:1px;height:38px;background:var(--bone);animation:drip 1.8s infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.glass{background:rgba(238,234,224,.14);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(238,234,224,.25);border-radius:18px;padding:14px 18px}
+.glass{background:rgba(14,20,20,.38);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(238,234,224,.25);border-radius:18px;padding:14px 18px}
 .cards{position:absolute;z-index:3;right:calc(4vw + 30px);bottom:62px;display:flex;flex-direction:column;gap:10px;width:220px}
 .cards .glass strong{font-family:"Big Shoulders Display",sans-serif;font-size:40px;line-height:1;display:block}
 .cards .glass small{font-size:13px;opacity:.9}
@@ -57,7 +57,7 @@ section{padding:120px 4vw}
 .ride:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,26,19,0) 35%,rgba(15,26,19,.92) 100%)}
 .ride .in{position:relative;z-index:2;padding:22px}
 .chip{display:inline-block;font-size:12px;padding:5px 10px;border-radius:99px;background:rgba(238,234,224,.16);backdrop-filter:blur(8px);margin-bottom:12px}
-.ride h3{font-family:"Big Shoulders Display","Noto Sans Georgian",sans-serif;font-size:40px;line-height:.95;font-weight:800}
+.ride h3{font-family:"Big Shoulders Display","Noto Sans Georgian","Oswald","Noto Kufi Arabic",sans-serif;font-size:40px;line-height:.95;font-weight:800}
 .ride p{font-size:15px;color:#d9dcd2;margin:10px 0 16px}
 .ride a{font-size:14px;font-weight:600;color:var(--sig);text-decoration:none}
 .ride a:hover{text-decoration:underline}
@@ -89,15 +89,16 @@ footer{padding:30px 4vw;display:flex;justify-content:space-between;font-size:13p
  .frame{inset:calc(var(--p,1)*70px) calc(var(--p,1)*12px) calc(var(--p,1)*16px)}
  .big{flex-direction:column;justify-content:center;gap:4px}
  .intro{left:30px;right:30px;top:96px;max-width:none;font-size:15px}
- .cards{left:30px;right:30px;width:auto;bottom:40px;flex-direction:row}.cards .glass{flex:1;padding:10px 12px}.cards .glass strong{font-size:30px}
+ .cards{left:30px;right:30px;width:auto;bottom:96px;flex-direction:row}.cards .glass{flex:1;padding:10px 12px}.cards .glass strong{font-size:30px}
  .scrollhint{display:none}
  section{padding:80px 18px}.rides{grid-template-columns:1fr}.ride{min-height:420px}
  .steps{grid-template-columns:1fr}.rev,.find{grid-template-columns:1fr}
  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px;padding:0 18px 80px}.gal img:first-child{grid-column:span 2;grid-row:auto}
  footer{flex-direction:column;gap:6px}
 }
+@media(max-height:780px) and (min-width:641px){.cards{flex-direction:row;width:auto;bottom:46px}.cards .glass{min-width:150px;padding:10px 16px}.cards .glass strong{font-size:32px}.intro{top:calc(88px + 20px);font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.big span{opacity:1;transform:none}}
-.big span{font-size:clamp(60px,11.1vw,280px)}.steps{grid-template-columns:repeat(3,1fr)}@media(max-width:640px){.big span{font-size:20.2vw}.steps{grid-template-columns:1fr}}</style></head><body>
+.big span{font-size:min(11.1vw,30vh,280px)}.steps{grid-template-columns:repeat(3,1fr)}@media(max-width:640px){.big span{font-size:20.2vw}.steps{grid-template-columns:1fr}}</style></head><body>
 <nav class="nav"><a class="logo" href="#top">CHECK-IN <b>GARDEN</b></a>
 <div class="links"><a href="#rides" data-k="nav_rides"></a><a href="#day" data-k="nav_day"></a><a href="#rev" data-k="nav_rev"></a><a href="#find" data-k="nav_find"></a></div>
 <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ru">RU</button><button data-l="ka">KA</button><button data-l="tr">TR</button></div>
@@ -133,7 +134,7 @@ footer{padding:30px 4vw;display:flex;justify-content:space-between;font-size:13p
 <a class="fab wa" href="https://wa.me/995598907706" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.4-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg></a>
 <script>
 const T={"en": {"nav_rides": "Menu", "nav_day": "Book", "nav_rev": "Reviews", "nav_find": "Find us", "cta": "Book a table", "intro": "Georgian food, wine and a warm table in Mtskheta. Book on WhatsApp in one tap.", "scroll": "Scroll", "c1": "Google reviews", "c2": "open every day", "c3": "Groups and celebrations welcome", "rides_h": "At the table", "rides_p": "Home-style Georgian cooking, local wine and friendly service. Ask us what's fresh today.", "atv_t": "From the kitchen", "atv_d": "Khinkali · khachapuri · mtsvadi", "atv_p": "Classic Georgian dishes made fresh every day.", "horse_t": "Wine & chacha", "horse_d": "Georgian wine", "horse_p": "Local wines by the glass or bottle, and house chacha.", "cook_t": "Garden by the river", "cook_d": "Outdoor tables", "cook_p": "Big garden in nature — good for families and large groups.", "stay_t": "Groups & supra", "stay_d": "Birthdays, teams, families", "stay_p": "Tell us the date and number of guests — we prepare the table.", "ask": "Ask on WhatsApp", "day_h": "Book a table", "s1": "Message us", "s1p": "Date, time and number of guests.", "s2": "We confirm", "s2p": "We reply on WhatsApp and hold your table.", "s3": "Come hungry", "s3p": "Portions are generous — order step by step.", "rev_h": "What guests say", "rev_src": "Google review", "find_h": "Find us", "addr": "Gamsakhurdia St, Mtskheta", "hours": "Every day", "call": "Call", "wa_msg": "Hello! I'd like to book a table: ", "foot": "Mtskheta, Georgia"}, "ru": {"nav_rides": "Меню", "nav_day": "Бронь", "nav_rev": "Отзывы", "nav_find": "Где мы", "cta": "Забронировать стол", "intro": "Грузинская кухня, вино и тёплый стол в Мцхете. Бронь в WhatsApp в одно касание.", "scroll": "Вниз", "c1": "отзывов в Google", "c2": "открыто каждый день", "c3": "Принимаем группы и торжества", "rides_h": "За столом", "rides_p": "Домашняя грузинская кухня, местное вино и приветливый сервис. Спросите, что сегодня самое свежее.", "atv_t": "С кухни", "atv_d": "Хинкали · хачапури · мцвади", "atv_p": "Классические грузинские блюда, свежие каждый день.", "horse_t": "Вино и чача", "horse_d": "Грузинское вино", "horse_p": "Местные вина бокалами и бутылками, домашняя чача.", "cook_t": "Сад у реки", "cook_d": "Столы на улице", "cook_p": "Большой сад на природе — для семей и больших компаний.", "stay_t": "Группы и застолья", "stay_d": "Дни рождения, компании, семьи", "stay_p": "Напишите дату и число гостей — мы подготовим стол.", "ask": "Спросить в WhatsApp", "day_h": "Бронь стола", "s1": "Напишите нам", "s1p": "Дата, время и число гостей.", "s2": "Подтверждаем", "s2p": "Ответим в WhatsApp и придержим стол.", "s3": "Приходите голодными", "s3p": "Порции большие — заказывайте постепенно.", "rev_h": "Отзывы гостей", "rev_src": "Отзыв в Google", "find_h": "Где мы", "addr": "Gamsakhurdia St, Mtskheta", "hours": "Каждый день", "call": "Позвонить", "wa_msg": "Здравствуйте! Хочу забронировать стол: ", "foot": "Мцхета, Грузия"}, "ka": {"nav_rides": "მენიუ", "nav_day": "ჯავშანი", "nav_rev": "შეფასებები", "nav_find": "მისამართი", "cta": "მაგიდის დაჯავშნა", "intro": "ქართული სამზარეულო, ღვინო და თბილი სუფრა მცხეთაში. დაჯავშნე WhatsApp-ით ერთი შეხებით.", "scroll": "ქვემოთ", "c1": "შეფასება Google-ზე", "c2": "ღიაა ყოველდღე", "c3": "ვიღებთ ჯგუფებს და ზეიმებს", "rides_h": "სუფრასთან", "rides_p": "ქართული საოჯახო კერძები, ადგილობრივი ღვინო და თბილი მომსახურება. გვკითხე, რა არის დღეს ყველაზე ახალი.", "atv_t": "სამზარეულოდან", "atv_d": "ხინკალი · ხაჭაპური · მწვადი", "atv_p": "კლასიკური ქართული კერძები, ყოველდღე ახალი.", "horse_t": "ღვინო და ჭაჭა", "horse_d": "ქართული ღვინო", "horse_p": "ადგილობრივი ღვინო ჭიქით და ბოთლით, საოჯახო ჭაჭა.", "cook_t": "ბაღი მდინარესთან", "cook_d": "გარე მაგიდები", "cook_p": "დიდი ბაღი ბუნებაში — ოჯახებისა და დიდი ჯგუფებისთვის.", "stay_t": "ჯგუფები და სუფრა", "stay_d": "დაბადების დღეები, მეგობრები, ოჯახები", "stay_p": "მოგვწერე თარიღი და სტუმრების რაოდენობა — სუფრას მოვამზადებთ.", "ask": "მოგვწერე WhatsApp-ში", "day_h": "მაგიდის დაჯავშნა", "s1": "მოგვწერე", "s1p": "თარიღი, დრო და სტუმრების რაოდენობა.", "s2": "ვადასტურებთ", "s2p": "გიპასუხებთ WhatsApp-ში და მაგიდას შეგინახავთ.", "s3": "მოდი მშიერი", "s3p": "პორციები დიდია — შეუკვეთე თანდათან.", "rev_h": "სტუმრების შეფასებები", "rev_src": "შეფასება Google-ზე", "find_h": "მისამართი", "addr": "Gamsakhurdia St, Mtskheta", "hours": "ყოველდღე", "call": "დარეკვა", "wa_msg": "გამარჯობა! მინდა მაგიდის დაჯავშნა: ", "foot": "მცხეთა, საქართველო"}, "tr": {"nav_rides": "Menü", "nav_day": "Rezervasyon", "nav_rev": "Yorumlar", "nav_find": "Konum", "cta": "Masa ayırt", "intro": "Mtskheta'da Gürcü yemekleri, şarap ve sıcak bir sofra. WhatsApp'tan tek dokunuşla rezervasyon.", "scroll": "Kaydır", "c1": "Google yorumu", "c2": "her gün açık", "c3": "Gruplar ve kutlamalar için uygun", "rides_h": "Sofrada", "rides_p": "Ev usulü Gürcü mutfağı, yerel şarap ve güler yüzlü servis. Bugün neyin taze olduğunu sorun.", "atv_t": "Mutfaktan", "atv_d": "Hinkali · haçapuri · mtsvadi", "atv_p": "Her gün taze hazırlanan klasik Gürcü yemekleri.", "horse_t": "Şarap ve çaça", "horse_d": "Gürcü şarabı", "horse_p": "Kadeh ya da şişe yerel şaraplar ve ev yapımı çaça.", "cook_t": "Nehir kenarında bahçe", "cook_d": "Açık hava masaları", "cook_p": "Doğanın içinde geniş bahçe — aileler ve kalabalık gruplar için.", "stay_t": "Gruplar ve sofralar", "stay_d": "Doğum günü, arkadaşlar, aileler", "stay_p": "Tarihi ve kişi sayısını yazın — sofrayı hazırlayalım.", "ask": "WhatsApp'tan sor", "day_h": "Masa ayırt", "s1": "Bize yazın", "s1p": "Tarih, saat ve kişi sayısı.", "s2": "Onaylıyoruz", "s2p": "WhatsApp'tan yanıtlar, masanızı ayırırız.", "s3": "Aç gelin", "s3p": "Porsiyonlar büyük — yavaş yavaş sipariş verin.", "rev_h": "Misafirler ne diyor", "rev_src": "Google yorumu", "find_h": "Konum", "addr": "Gamsakhurdia St, Mtskheta", "hours": "Her gün", "call": "Ara", "wa_msg": "Merhaba! Masa ayırtmak istiyorum: ", "foot": "Mtskheta, Gürcistan"}};const WA="https://wa.me/995598907706";
-function setL(l){const t=T[l]||T.en;document.documentElement.lang=l;
+function setL(l){const t=T[l]||T.en;document.documentElement.lang=l;document.documentElement.dir=l=='ar'?'rtl':'ltr';
 document.querySelectorAll('[data-k]').forEach(el=>{const v=t[el.dataset.k];if(v!==undefined)el.textContent=v});
 document.querySelectorAll('a.wa').forEach(a=>{const w=a.dataset.w?t[a.dataset.w]:'';a.href=WA+'?text='+encodeURIComponent(t.wa_msg+w)});
 document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==l));
